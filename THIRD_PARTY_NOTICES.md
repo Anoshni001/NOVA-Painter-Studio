@@ -1,0 +1,56 @@
+# Third-Party Notices
+
+This repository preserves available upstream license
+and notice documents in:
+
+    painter-studio-v02/notices/
+
+These documents must not be replaced by summaries.
+
+## Locally verified upstream documents
+
+- Bonsai Image model: Apache License 2.0.
+- Bonsai Image Demo: Apache License 2.0.
+- Prism Image Studio backend: Apache License 2.0.
+- AUTOMATIC1111 Stable Diffusion WebUI: GNU AGPL version 3.
+- ControlNet WebUI extension: GNU GPL version 3.
+
+The original license and notice files are retained.
+
+## Rust dependencies
+
+The Windows-target dependency audit identified 82
+reachable dependency packages, excluding the NOVA
+application itself.
+
+All 82 dependencies were covered by the existing
+notice inventory.
+
+See the preserved Rust notices and rust.csv inventory.
+
+## Model artifacts
+
+Software licenses and model-specific terms are tracked
+separately.
+
+Model weights are excluded from this repository.
+
+Some face-processing model artifacts carry additional
+usage conditions or have unresolved provenance.
+
+The AniThing V3 checkpoint also requires further
+provenance and terms verification.
+
+No model redistribution authorization is asserted.
+
+## Original NOVA code
+
+The original application license remains undecided.
+
+A final review is planned before public distribution.
+This includes the relationship between original code,
+upstream-derived code, external engines, and bundled
+components.
+
+Incomplete license metadata is an unresolved review
+item, not evidence that a dependency has no license.

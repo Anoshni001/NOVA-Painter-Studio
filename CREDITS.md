@@ -1,0 +1,97 @@
+# Credits and Acknowledgments
+
+NOVA Painter Studio is an independent integration project.
+
+Its development benefits from the work of numerous
+open-source developers, researchers, and maintainers.
+
+## Image generation
+
+### Prism ML
+
+Bonsai Image Demo and Bonsai Image model technology.
+
+https://github.com/PrismML-Eng/Bonsai-Image-Demo
+
+https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit
+
+Created using Bonsai Image by Prism ML.
+
+### Black Forest Labs
+
+FLUX.2 [klein] 4B, the upstream model foundation
+identified in the Bonsai Image notice.
+
+https://huggingface.co/black-forest-labs/FLUX.2-klein-4B
+
+### AUTOMATIC1111 and contributors
+
+Stable Diffusion WebUI, used through the local
+Indrema-based inference environment.
+
+https://github.com/AUTOMATIC1111/stable-diffusion-webui
+
+The original Indrema distribution and its maintainers
+are also acknowledged. Exact distribution provenance
+remains to be documented.
+
+## Image conditioning and facial processing
+
+### ControlNet WebUI contributors
+
+https://github.com/Mikubill/sd-webui-controlnet
+
+### Tencent AI Lab and IP-Adapter contributors
+
+https://github.com/tencent-ailab/IP-Adapter
+
+### InsightFace contributors
+
+https://github.com/deepinsight/insightface
+
+## Image segmentation
+
+### MobileSAM authors and contributors
+
+https://github.com/ChaoningZhang/MobileSAM
+
+### Acly
+
+MobileSAM ONNX model export.
+
+https://huggingface.co/Acly/MobileSAM
+
+## Runtime and application infrastructure
+
+- Python and the Python Software Foundation.
+- PyTorch developers and contributors.
+- Hugging Face and its open-source contributors.
+- GemLite developers.
+- HQQ developers.
+- Triton and Triton-Windows contributors.
+- ONNX and ONNX Runtime contributors.
+- NumPy, Pillow, and OpenCV contributors.
+- Rust developers and contributors.
+- Tao and Wry contributors.
+- Microsoft WebView2.
+- SQLite developers.
+
+Additional Rust dependency attributions are preserved
+in painter-studio-v02/notices/.
+
+## Research and experimentation
+
+The development process also benefited from experiments
+with WanGP and existing local AI environments.
+
+These acknowledgments do not imply that every experimental
+project is a direct runtime dependency.
+
+## NOVA project
+
+Project development, experimentation, integration,
+and testing: Ard / NOVA.
+
+Development assistance: ChatGPT and Codex.
+
+No upstream endorsement or affiliation is implied.

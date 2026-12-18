@@ -1,0 +1,71 @@
+# Python environments and generated files
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Rust and application build artifacts
+target/
+*.exe
+*.dll
+*.pdb
+
+# Private user data and runtime workspaces
+gallery/
+jobs/
+studio-requests/
+studio-requests-private/
+references/
+mask-exports/
+outputs/
+snapshot/
+freeze/
+git-staging/
+webview/
+runtime-cache/
+.cache/
+.triton_cache/
+.gemlite_cache/
+
+# Database and temporary files
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.tmp
+*.part
+*.pid
+
+# AI model weights and archives
+*.safetensors
+*.gguf
+*.ckpt
+*.onnx
+*.pth
+*.pt
+*.bin
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Credentials and private configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+credentials.json
+secrets.json
+
+# IDE and operating system
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

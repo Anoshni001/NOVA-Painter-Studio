@@ -1,0 +1,44 @@
+# Changelog
+
+## P17 - 2026-12-18
+
+- Added Emerald Mask Studio.
+- Added manual mask editing and Smart Select.
+- Integrated MobileSAM-assisted selection.
+- Added mask expansion, shrinking, feathering, and inversion.
+- Added inpainting and two outpainting methods.
+- Integrated editing results into Gallery and Compare.
+- Verified graceful Stop during actual sampling.
+- Completed backend and GUI regression review.
+- Preserved the accepted P17 baseline.
+
+## P16-HF01
+
+- Added animated generation activity indicators.
+- Added elapsed time and phase feedback.
+- Added side-by-side and slider comparison.
+
+## P16
+
+- Added image-to-image transformation.
+- Added D25, D50, and D75 presets.
+- Added sequential All Presets generation.
+- Integrated transformation results into Gallery.
+
+## P15
+
+- Added persistent SQLite gallery.
+- Added filtering, sorting, favorites, and metadata.
+- Added image reuse and comparison.
+
+## P14
+
+- Added the Emerald Canvas desktop interface.
+- Introduced dark and light themes.
+- Added Smart Seed selection.
+
+## P11-P13
+
+- Established local inference engine foundations.
+- Integrated Bonsai and Indrema through a common adapter.
+- Established the initial desktop application.

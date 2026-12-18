@@ -1,0 +1,64 @@
+{
+    "schema_version":  1,
+    "project":  "NOVA Painter Studio",
+    "baseline":  "P17",
+    "includes_model_weights":  false,
+    "automatic_download":  false,
+    "models":  [
+                   {
+                       "name":  "Bonsai Image Ternary 4B GemLite 2-bit",
+                       "publisher":  "Prism ML",
+                       "repository":  "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit",
+                       "purpose":  "Image generation",
+                       "provenance":  "Local upstream license and notice preserved",
+                       "upstream_license":  "Apache-2.0",
+                       "revision":  null
+                   },
+                   {
+                       "name":  "FLUX.2 klein 4B",
+                       "publisher":  "Black Forest Labs",
+                       "repository":  "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+                       "purpose":  "Upstream Bonsai model foundation",
+                       "provenance":  "Identified in Bonsai upstream notice",
+                       "separate_download_required":  false
+                   },
+                   {
+                       "name":  "MobileSAM",
+                       "repository":  "https://github.com/ChaoningZhang/MobileSAM",
+                       "model_export":  "https://huggingface.co/Acly/MobileSAM",
+                       "purpose":  "Smart Select",
+                       "artifacts":  [
+                                         "mobile_sam_image_encoder.onnx",
+                                         "sam_mask_decoder_single.onnx"
+                                     ],
+                       "provenance":  "Local artifacts verified; exact revision pending manifest reconciliation"
+                   },
+                   {
+                       "name":  "AniThing V3.0-Pruned",
+                       "purpose":  "Indrema checkpoint",
+                       "artifact":  "AniThing V3.0-Pruned.safetensors",
+                       "provenance":  "Exact upstream source and terms require review"
+                   },
+                   {
+                       "name":  "IP-Adapter FaceID Plus V2 SD15",
+                       "repository":  "https://github.com/tencent-ailab/IP-Adapter",
+                       "purpose":  "Optional face consistency",
+                       "artifacts":  [
+                                         "ip-adapter-faceid-plusv2_sd15.bin",
+                                         "ip-adapter-faceid-plusv2_sd15_lora.safetensors",
+                                         "clip_h.pth"
+                                     ],
+                       "provenance":  "Exact artifact sources and model terms require verification"
+                   },
+                   {
+                       "name":  "InsightFace and InSwapper",
+                       "repository":  "https://github.com/deepinsight/insightface",
+                       "purpose":  "Optional CPU face processing",
+                       "artifacts":  [
+                                         "buffalo_l.zip",
+                                         "inswapper_128.onnx"
+                                     ],
+                       "provenance":  "Exact model provenance and usage conditions require verification"
+                   }
+               ]
+}

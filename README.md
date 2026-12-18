@@ -1,0 +1,126 @@
+# NOVA Painter Studio
+
+A local-first image generation and editing application for Windows.
+
+NOVA Painter Studio is an independent exploratory software
+project combining existing image generation technologies
+through a unified desktop interface.
+
+## Project philosophy
+
+Built out of curiosity, shared in the spirit of discovery.
+
+This project is developed as a personal, non-commercial
+learning and experimentation activity.
+
+Its roadmap is intentionally flexible. Development may be
+paused, resumed, redirected, or discontinued at any time.
+
+## Features
+
+- Local image generation using Bonsai and Indrema engines.
+- Sequential low-VRAM model loading.
+- Seed selection and reproducible generation settings.
+- Persistent SQLite image gallery.
+- Original and final image comparison.
+- Side-by-side and slider comparison.
+- Image-to-image transformation.
+- D25, D50, and D75 transformation presets.
+- Manual mask editing.
+- MobileSAM-assisted Smart Select.
+- Inpainting.
+- Emerald Fast outpainting.
+- Emerald MK2 outpainting.
+- Optional face consistency processing.
+- Generation activity indicators.
+- Graceful local Stop behavior.
+
+## Architecture
+
+The desktop application uses Rust, Tao, Wry, and WebView2.
+
+Python adapters coordinate external inference engines,
+image processing, model access, and gallery operations.
+
+Inference engines and model weights remain separate from
+the application source.
+
+## Development hardware
+
+Primary development and validation hardware:
+
+- NVIDIA GeForce RTX 3050 Laptop GPU
+- 4 GiB dedicated VRAM
+- Windows
+- CUDA-enabled Python environments
+
+Performance and compatibility may differ on other systems.
+
+## Development status
+
+Version: 0.2
+Accepted checkpoint: P17
+Status: Experimental development baseline
+
+This repository is not yet a self-contained portable release.
+
+Existing source contains environment-specific integration
+assumptions that must be resolved before general deployment.
+
+## Source layout
+
+- painter-studio-v02/src/ - desktop application and interface
+- painter-studio-v02/ - Python adapters and build files
+- painter-studio-v02/notices/ - upstream license notices
+- tester/ - development and regression testing tools
+
+## Build
+
+A previously configured Rust toolchain, Windows development
+environment, WebView2 runtime, and compatible dependencies
+are required.
+
+From the painter-studio-v02 directory:
+
+    cargo build --release --offline
+
+This command assumes the required Rust dependencies are
+already cached locally.
+
+Building the desktop host does not install inference engines,
+download models, or configure the Python environments.
+
+A complete clean-machine installation procedure is planned
+for the final portable release.
+
+## Model downloads
+
+Model weights are not included in this repository.
+
+See MODEL_MANIFEST.json for known upstream references and
+model provenance status.
+
+## Credits
+
+This project acknowledges the original developers and
+maintainers of the technologies it integrates.
+
+See CREDITS.md and THIRD_PARTY_NOTICES.md.
+
+## Licensing status
+
+The license for original NOVA application code has not yet
+been selected.
+
+Upstream software and model terms remain separate and
+are not replaced by this project's documentation.
+
+No general redistribution permission for model weights
+is implied by this repository.
+
+## Disclaimer
+
+This is an experimental personal software project.
+
+It is not presented as a production service, commercial
+product, or officially supported distribution.

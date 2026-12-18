@@ -1,0 +1,60 @@
+# Project Roadmap
+
+The roadmap is a voluntary development guide.
+
+It is not a release commitment, delivery schedule,
+or commercial obligation.
+
+## Completed
+
+- P11-P13: Local engine and integration foundations.
+- P14: Emerald Canvas.
+- P15: Emerald Gallery.
+- P16: Emerald Transformation and Compare.
+- P17: Emerald Mask Studio.
+
+## Planned
+
+### P18 - Emerald Enhancement
+
+- Quick image resizing and upscaling.
+- AI-assisted upscaling, subject to runtime validation.
+- Enhancement without resizing.
+- Optional denoising, sharpening, detail, and color controls.
+- Before-and-after comparison.
+
+### P19 - Face Restoration
+
+- Optional facial restoration.
+- Identity-preservation evaluation.
+- Non-destructive processing.
+- Separation from face consistency operations.
+
+### P20 - Model Manager
+
+- Checkpoint inventory.
+- LoRA inventory and selection.
+- Compatibility validation.
+- External model storage.
+- Model provenance tracking.
+
+### P21 - User Guide and Portable Release
+
+- Integrated usage instructions.
+- Clean end-user interface.
+- Portable Windows application packaging.
+- External model configuration.
+- Dependency recovery instructions.
+- Empty initial gallery.
+- Third-party attribution and license review.
+- Clean-environment acceptance testing.
+
+## Development boundaries
+
+Living Bonsai remains a separate project.
+
+The standalone Painter Studio is not dependent on the
+completion of another NOVA application.
+
+New features may be deferred or abandoned whenever
+they no longer serve the learning objectives.
