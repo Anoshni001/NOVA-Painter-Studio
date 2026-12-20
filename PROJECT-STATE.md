@@ -66,3 +66,19 @@ development environments are excluded.
 
 Publication and release decisions remain separate
 from technical acceptance.
+
+## Integration work in progress — 2026-12-20
+
+The accepted P17 baseline remains unchanged. P18–P21 integration is an isolated local candidate, not an accepted release. This repository still contains the P17 source baseline, not the integrated candidate.
+
+P18, P19 and P20 integration gates passed in the local candidate. P20 included verified real LoRA activations with and without FaceID; some registry checks were simulated.
+
+P21 Help & Guide and About were exercised in GUI tests, including light/dark themes and cleanup. The full documentation and attribution gate remains open.
+
+Final cumulative acceptance is incomplete. Regression evidence includes historical fixtures and simulations, not only fresh inference.
+
+Recovery probes restored fixture files and Gallery previews, but favorites did not follow a changed root. Full recovery and rollback remain unverified; the historical rollback snapshot was absent.
+
+Standalone dependency closure, relocation, licensing/provenance and redistribution permissions remain open. A local candidate EXE exists; a portable RC has not been verified.
+
+Human UAT and freeze have not been performed. No production replacement or release was made. Local evidence and working drafts remain in outputs/Unified_20261220_205143; they are not included in this repository.
