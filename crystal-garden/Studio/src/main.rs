@@ -112,10 +112,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     if std::env::var_os("WEBVIEW2_USER_DATA_FOLDER").is_none(){
         std::env::set_var("WEBVIEW2_USER_DATA_FOLDER",root.join("Profile"));
     }
-    if std::env::var_os("NOVA_BONSAI_CACHE").is_none(){
-        let cache=PathBuf::from(r"C:\NOVA\WORKSPACE\NOVA-Painter-Lab\source\Bonsai-Image-Demo-main\outputs");
-        if cache.join(".triton_cache").is_dir(){std::env::set_var("NOVA_BONSAI_CACHE",cache);}
-    }
     let event_loop = EventLoopBuilder::<UiEvent>::with_user_event().build();
     let mut size = tao::dpi::LogicalSize::new(1330.0_f64, 840.0_f64);
     if let Some(m) = event_loop.primary_monitor() {

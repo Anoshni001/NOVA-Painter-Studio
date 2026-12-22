@@ -40,7 +40,7 @@ for(const id of ['fsource','ftarget'])$(id).onchange=async()=>{
 function beginExtra(kind){
  if(busy)return false
  unRun=kind;busy=true;start=Date.now();error='';body.classList.add('active')
- $('nav').inert=true;$('fpanel').inert=true;$('fgallery').disabled=true
+ jobNavigation(true);$('go').disabled=true;$('fpanel').inert=true;$('fgallery').disabled=true
  $('fstatus').textContent='Preparing';fUI();return true
 }
 setInterval(()=>{if(unRun)$('ftime').textContent=clockText(Date.now()-start)},250)
@@ -173,13 +173,18 @@ function drawModels(){
  }
  modelSummary()
 }
-function openModels(add=null){
- if(busy)return
- openExtra('models','Model Studio');beginExtra('scan');scanning=true
+let registryReady=false
+function openModels(add=null,refresh=false){
+ if(busy||scanning)return
+ openExtra('models','Model Studio')
+ if(registryReady&&!add&&!refresh)return
+ scanning=true;registryReady=false;beginExtra('scan')
+ $('models').querySelector('.collection').inert=true
+ $('mfooter').inert=$('mscan').disabled=true
  $('mstatus').textContent='Reading local registry';$('mpanel').inert=$('catalog').inert=true
  send('generate',{job:{operation:'model_scan',engine:'models',add:typeof add==='string'?add:null}})
 }
-$('mscan').onclick=openModels
+$('mscan').onclick=()=>openModels(null,true)
 $('muse').onclick=()=>{saveModels();workspace(false);choose('indrema')}
 function modelEvent(d){
  if(d.event==='preferences'){
@@ -187,10 +192,14 @@ function modelEvent(d){
  modelHint();fUI();return true
  }
  if(!scanning)return false
- if(d.event==='model_rows'){modelRows=d.rows;prefs.names=Object.fromEntries(modelRows.map(r=>[r.id,r.display_name]));drawModels();$('mstatus').textContent=d.imports?JSON.stringify(d.imports):modelRows.filter(x=>x.model_type==='LORA').length+' adapters discovered';return true}
+ if(d.event==='model_rows'){modelRows=d.rows;registryReady=true;prefs.names=Object.fromEntries(modelRows.map(r=>[r.id,r.display_name]));drawModels();$('mstatus').textContent=d.imports?JSON.stringify(d.imports):modelRows.filter(x=>x.model_type==='LORA').length+' adapters discovered';return true}
  if(d.event==='phase')$('mstatus').textContent=d.phase
  if(d.event==='studio_error'||d.event==='notice')$('mstatus').textContent=d.error||d.message
- if(d.event==='task_exit'){scanning=false;endExtra();$('mpanel').inert=$('catalog').inert=false;return true}
+ if(d.event==='task_exit'){scanning=false
+ if(d.code||!registryReady){registryReady=false;$('mstatus').textContent='Scan failed · Refresh to retry'}
+ $('models').querySelector('.collection').inert=false
+ $('mfooter').inert=!registryReady;$('mscan').disabled=false
+ endExtra();$('mpanel').inert=$('catalog').inert=false;return true}
  return ['phase','studio_error'].includes(d.event)
 }
 send('preferences')

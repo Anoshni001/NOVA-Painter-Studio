@@ -1,5 +1,34 @@
 # Current Project State
 
+## V0.2 Emerald Studio - 2026-12-22
+
+Current checkpoint: TC03.
+
+Status: Technically accepted and owner UAT passed.
+Official freeze and repository promotion remain pending.
+
+- TC01 technical acceptance: 11/11 PASS.
+- TC02 technical acceptance: 18/18 PASS.
+- TC03 technical acceptance: 18/18 PASS.
+- Owner Human UAT: 10/10 PASS, including native Open Image Cancel.
+- Eleven application workspaces accepted.
+- Same-PC local packaging and source recovery verified.
+- Gallery, History and favorite recovery verified.
+- Independent final NOVA visual review remains outstanding.
+
+The repository is a source archive, not a standalone installer.
+External models, runtimes and verified Bonsai cache assets
+must be supplied separately.
+
+Cross-PC portability is not verified.
+Third-party redistribution rights remain OPEN.
+No public distribution is authorized.
+
+## Historical documentation
+
+The following records describe earlier checkpoints.
+Their pending items are not the current release status.
+
 ## Review checkpoint · 2026-12-21
 
 | Area | Evidence | Remaining work |

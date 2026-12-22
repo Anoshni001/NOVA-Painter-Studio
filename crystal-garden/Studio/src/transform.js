@@ -17,7 +17,7 @@ function transformLock(v){
  $('tfields').disabled=disabled;$('trun').disabled=disabled;$('tall').disabled=disabled||!tc?.all_presets
  $('tstop').hidden=!operation
  $('tgallery').disabled=disabled
- $('nav').inert=!!operation
+ if(!ownerTab)$('nav').inert=!!operation
  $('gtransform').disabled=v||!picked
 }
 function setupTransform(){

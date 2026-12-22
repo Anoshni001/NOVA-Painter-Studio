@@ -1,6 +1,6 @@
 function sections(title,topics,search=false){
- modal(title,'')
- $('content').innerHTML='<div class=manager><div><input type=search id=helpSearch placeholder="Search topics"><div id=sections></div></div><div id=reading></div></div>'
+ if(!openDesk(title))return
+ $('deskBody').innerHTML='<div class=manager><div><input type=search id=helpSearch placeholder="Search topics"><div id=sections></div></div><div id=reading></div></div>'
  const list=$('sections'),page=$('reading'),q=$('helpSearch');q.hidden=!search
  q.oninput=()=>{
  list.replaceChildren();page.textContent='No matching topics'
@@ -28,20 +28,20 @@ function helpCenter(){
  sections('Help & Guide',topics,true)
 }
 function creditsCenter(){
- sections('About',{Application:'NOVA Painter Studio 0.2 · Modern Emerald\nLocal integration candidate',Contributors:'Ard · NOVA · Codex · Skydive\nTencent ARC and Xintao Wang · GFPGAN\nShangchen Zhou and contributors · CodeFormer',Dependencies:about,'Model authors':'Tencent AI Lab · IP-Adapter FaceID\nInsightFace · InSwapper and buffalo_l\nPrismML · Bonsai\nAniThing and user LoRA authors require provenance review.',Sources:about.split('\n').filter(s=>s.includes('/')).join('\n'),Licenses:'See notices and SOURCES_AND_LICENSES.md. Code licenses and model terms are separate. No redistribution clearance.',Research:'Face models remain restricted. Research references and upstream product names do not imply endorsement.'})
+ sections('About',{Application:'NOVA Painter Studio 0.2 · Emerald Studio\nCrystal Garden · Local integration candidate\n\nWindows · Rust · Tao · Wry · WebView2 · Python',Contributors:'Ard · NOVA · Codex · Skydive\nTencent ARC and Xintao Wang · GFPGAN\nShangchen Zhou and contributors · CodeFormer',Dependencies:about,'Model authors':'Tencent AI Lab · IP-Adapter FaceID\nInsightFace · InSwapper and buffalo_l\nPrismML · Bonsai\nAniThing and user LoRA authors require provenance review.',Sources:about.split('\n').filter(s=>s.includes('/')).join('\n'),Licenses:'See notices and SOURCES_AND_LICENSES.md. Code licenses and model terms are separate. No redistribution clearance.',Research:'Face models remain restricted. Research references and upstream product names do not imply endorsement.'})
 }
 function readableHistory(){
- modal('Recent history','')
- if(!items.length)$('content').textContent='No completed works yet'
+ if(!openDesk('History'))return
+ if(!items.length)$('deskBody').textContent='No completed works yet'
  for(const i of items){
- const a=i.meta,r=document.createElement('div');r.className='historyRow row';$('content').append(r)
+ const a=i.meta,r=document.createElement('div');r.className='historyRow row';$('deskBody').append(r)
  const im=new Image;im.src=i.thumb;im.width=60;r.append(im)
  const label=document.createElement('div');label.textContent=[a.operation,a.engine,a.created_at?.replace('T',' '),a.wall_seconds!=null?a.wall_seconds+' s':'—',a.status].join(' · ');r.append(label)
- btn(r,'Open',()=>{$('close').click();workspace(true);openViewer(i)})
- btn(r,'Settings',()=>{$('close').click();picked=i;restoreSettings()}).disabled=a.engine==='face'
+ btn(r,'Open',()=>{if(!busy)workspace(true);openViewer(i)})
+ btn(r,'Settings',()=>{workspace(false);picked=i;restoreSettings()}).disabled=busy||a.engine==='face'
  btn(r,'Copy',()=>navigator.clipboard.writeText(JSON.stringify(a)).catch(()=>label.textContent='Clipboard unavailable'))
  }
- if(prefs.retry)btn($('content'),'Review failed Original job',()=>{$('close').click();workspace(false);const j=prefs.retry;choose(j.engine);$('prompt').value=j.prompt;$('negative').value=j.negative_prompt||'';$('size').value=[j.width,j.height].join(',');$('steps').value=j.steps;$('seedmode').value='fixed';$('seed').value=j.seed;seedUI();status('Review settings, then Generate a new job')})
+ if(!busy&&prefs.retry)btn($('deskBody'),'Review failed Original job',()=>{workspace(false);const j=prefs.retry;choose(j.engine);$('prompt').value=j.prompt;$('negative').value=j.negative_prompt||'';$('size').value=[j.width,j.height].join(',');$('steps').value=j.steps;$('seedmode').value='fixed';$('seed').value=j.seed;seedUI();status('Review settings, then Generate a new job')})
 }
 function settingsCenter(){
  function select(p,key,values){

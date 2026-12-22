@@ -18,7 +18,7 @@ $('undoRemove').onclick=()=>batch('restore')
 const viewerPair=compareCanvas($('vstage'),$('vfit'),[$('vfit'),$('vactual')],true)
 let viewing=null,vfullOn=false
 function openViewer(i,dest='viewer'){
- if(!i||busy)return
+ if(!i||(busy&&dest!=='viewer'))return
  pick(i);viewerPair.close();viewing={i,dest}
  if(dest==='viewer'){
  if(!$('viewer').open)$('viewer').showModal()

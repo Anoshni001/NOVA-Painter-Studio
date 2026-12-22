@@ -147,7 +147,7 @@ function beginActivity(job){
  const t=job.operation==='img2img',bar=activityBars[isUp(job)?3:editingJob(job)?2:+t]
  activeRun={bar,since:start,up:isUp(job),engine:isUp(job)?upNames[job.mode]:job.engine==='bonsai'?'Bonsai':'Indrema',preset:t&&!job.all_presets?dcode(job.denoising_strength):'',t}
  bar.el.hidden=false;bar.stop.disabled=true
- $('nav').inert=true;$('fields').inert=true
+ $('fields').inert=true
  activityText('Preparing');activityTick()
 }
 function endActivity(){

@@ -1,5 +1,5 @@
 """From AUTOMATIC1111 networks.py and NOVA PRE04 inspect_lora.py. See SOURCES_AND_LICENSES.md."""
-import re,torch
+import re
 from safetensors import safe_open
 re_digits = re.compile(r"\d+")
 re_x_proj = re.compile(r"(.*)_([qkv]_proj)$")
@@ -84,7 +84,16 @@ def convert_diffusers_name_to_compvis(key, is_sd2):
     return key
 
 
+_threads = None
+
+def set_num_threads(count):
+    global _threads
+    _threads = count
+
 def inspect(p,targets):
+    import torch
+    if _threads is not None and torch.get_num_threads() != _threads:
+        torch.set_num_threads(_threads)
     row=dict(path=str(p),valid=False)
     try:
         tensors={};groups={};modules={};errors=[]

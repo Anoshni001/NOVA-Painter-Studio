@@ -249,6 +249,6 @@ if __name__=='__main__':
     parser.add_argument('--state',required=True,type=Path)
     parser.add_argument('--verify',action='store_true')
     args=parser.parse_args()
-    tc.torch.set_num_threads(2)
+    tc.set_num_threads(2)
     registry=Registry(read(args.config),args.state)
     print(json.dumps(registry.scan(args.verify),indent=2))

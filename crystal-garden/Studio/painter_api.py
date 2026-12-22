@@ -318,6 +318,10 @@ def run_worker(python, script, args, log, phase):
     emit("phase", phase=phase, status="running")
 
     env = os.environ.copy()
+    if phase == 'bonsai_generation':
+        import bonsai_cache
+        bonsai_cache.configure(env)
+        emit('bonsai_compiler', compiler=env.get('CC','runtime default'))
     env["HF_HUB_OFFLINE"] = "1"
     env["TRANSFORMERS_OFFLINE"] = "1"
 
@@ -418,19 +422,9 @@ def bonsai_generate(job, folder, release):
     write_worker(worker, code)
 
     with compiler_cache() as cache:
-        seed=os.environ.get('NOVA_BONSAI_CACHE')
-        if seed:
-            source=Path(seed)
-            if not source.is_absolute() or source.drive.startswith(chr(92)) or not source.is_dir():
-                raise ValueError('Use an absolute local NOVA_BONSAI_CACHE')
-            for n,h in read_json(ROOT/'cache_pins.json').items():
-                src=source/n
-                dst=Path(cache)/'outputs'/n
-                if not dst.resolve().is_relative_to(Path(cache).resolve()) or not src.resolve().is_relative_to(source.resolve()):
-                    raise ValueError('Unexpected cache path')
-                dst.parent.mkdir(parents=True,exist_ok=True)
-                shutil.copyfile(src,dst)
-                if sha256(dst).lower()!=h:raise ValueError('Bonsai cache fingerprint changed')
+        import bonsai_cache
+        info = bonsai_cache.prepare(cache, os.environ.get('NOVA_BONSAI_CACHE'))
+        emit('bonsai_cache', **info)
         return run_worker(
             BONSAI,
             worker,

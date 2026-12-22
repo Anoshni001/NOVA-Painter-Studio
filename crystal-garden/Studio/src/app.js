@@ -86,7 +86,7 @@ $('random').onclick=()=>$('seed').value=randomSeed()
 $('useseed').onclick=()=>{if(validSeed(selected?.meta.seed)){$('seedmode').value='fixed';$('seed').value=selected.meta.seed;seedUI();status('Seed copied to Fixed Seed')}}
 seedUI()
 function status(s){if(transforming())transformStatus(s);$('state').textContent=s;$('state').title=s}
-function lock(v){busy=v;transformLock(v);$('go').disabled=v||!caps;body.classList.toggle('active',v);if(activeRun)$('nav').inert=true}
+function lock(v){busy=v;transformLock(v);$('go').disabled=v||!caps;body.classList.toggle('active',v);jobNavigation(v)}
 $('go').onclick=async()=>{
  if(busy)return
  const prompt=$('prompt').value.trim(),[width,height]=$('size').value.split(',').map(Number)
@@ -134,7 +134,7 @@ stage.onpointerdown=e=>stage.setPointerCapture(e.pointerId)
 stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId)){fitting=false;x+=e.movementX;y+=e.movementY;paint()}}
 $('full').onclick=()=>{body.classList.toggle('full');send('fullscreen')}
 document.onkeydown=e=>{
- if($('dialog').open||browsing()||body.classList.contains('extra'))return
+ if(ownerTab&&body.dataset.reading||$('dialog').open||browsing()||body.classList.contains('extra'))return
  if(upVisible()){if(e.ctrlKey&&e.key==='Enter')$('uapply').click();return}
  if(editing()){editKeys(e);return}
  if(transforming()){if(e.ctrlKey&&e.key==='Enter')$('trun').click();return}

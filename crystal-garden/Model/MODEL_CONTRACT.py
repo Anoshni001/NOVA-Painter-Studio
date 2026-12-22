@@ -26,7 +26,7 @@ def live(row,registry):
 class Contract:
     def __init__(self,state,roots=None,config=None):
         self.cfg=copy.deepcopy(config or read(H/'DEFAULT_CONFIG.json'))
-        mr.tc.torch.set_num_threads(2)
+        mr.tc.set_num_threads(2)
 
         self.reg=mr.Registry(roots or read(REG/'REGISTRY_CONFIG.json'),state)
         self.reg.scan()
