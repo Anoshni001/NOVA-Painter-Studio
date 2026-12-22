@@ -1,0 +1,24 @@
+# Crystal Garden owner review
+
+## Before starting
+
+Use a disposable copy and non-sensitive test images. Close other Studio sessions.
+Keep production data and private paths out of issue reports.
+
+## Review checklist
+
+- [ ] Launch the configured candidate directly. Verify an empty Gallery on first use.
+- [ ] Switch themes, restart and verify persistence. Inspect all workspaces at normal and compact sizes.
+- [ ] Check keyboard focus, scrolling and readable labels at the display scaling you normally use.
+- [ ] Inspect five Model Studio categories. Save, clear and reload a LoRA preset without starting inference.
+- [ ] Run Quick scaling on an authorized sample. Compare images in the viewer and inspect recorded metadata.
+- [ ] Test Favorite, clipboard, Save As and export in a disposable folder. Check favorites after restart and relocation separately.
+- [ ] During an authorized GPU generation, observe progress and timer updates. Record any stalls separately from intentionally locked navigation.
+- [ ] Exit and confirm workers release resources. Keep logs private.
+
+## Record the result
+
+For each item record PASS, FAIL, BLOCKED or NOT TESTED with the build commit,
+theme, window size, display scaling, expected result and observed behavior.
+Report the smallest reproducible sequence. Redact personal images and paths.
+Owner approval is pending. A completed checklist does not publish a release.

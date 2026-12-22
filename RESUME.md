@@ -1,5 +1,15 @@
 # Project Resumption Guide
 
+## Continue from UX-V01F
+
+1. Check out development/crystal-garden and confirm a clean working tree.
+2. Read [current status](PROJECT-STATE.md), [setup](DEPENDENCIES.md) and [validation](crystal-garden/VALIDATION.md).
+3. For a changed snapshot, run `python -B tester/check_crystal_snapshot.py` at the repository root.
+4. For desktop changes, build in crystal-garden/Studio with `cargo build --release --locked --offline`.
+5. Record [owner UAT](crystal-garden/HUMAN_UAT.md) separately. Reuse valid evidence and retest affected paths only.
+
+Keep main, personal work and the P17 baseline intact. No merge, freeze or release is authorized by this checklist.
+
 ## V0.2 · UX-V01F development snapshot
 
 P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with

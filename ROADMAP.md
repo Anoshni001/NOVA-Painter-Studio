@@ -1,5 +1,11 @@
 # Project Roadmap
 
+## Next decision · UX-V01F
+
+Complete [owner review](crystal-garden/HUMAN_UAT.md), address reproducible defects,
+and verify favorites after relocation. Review external dependencies and licensing
+before considering a release candidate. No publication date is set.
+
 The roadmap is a voluntary development guide.
 
 It is not a release commitment, delivery schedule,

@@ -1,5 +1,13 @@
 # NOVA Painter Studio
 
+**V0.2 · Crystal Garden · Development preview · Awaiting owner UAT**
+
+[Changes](CHANGELOG.md) | [Project status](PROJECT-STATE.md) | [UAT checklist](crystal-garden/HUMAN_UAT.md) | [Resume development](RESUME.md)
+
+Use the development/crystal-garden branch for this review. The snapshot
+contains source and notices. Model weights, personal galleries and a Windows
+installer are outside this repository.
+
 A local-first image generation and editing application for Windows.
 
 NOVA Painter Studio is an independent exploratory software

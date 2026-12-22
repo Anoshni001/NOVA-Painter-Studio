@@ -1,5 +1,18 @@
 # Current Project State
 
+## Review checkpoint · 2026-12-21
+
+| Area | Evidence | Remaining work |
+| --- | --- | --- |
+| UX-V01F | 83 local checks passed, 0 failed, 0 blocked, 0 simulated | 3 untested areas and 1 out of scope |
+| Git snapshot | Offline Windows release build and static checks across 232 files | Owner review |
+| Recovery | Source archive and local checksums verified | Recheck favorites after relocation |
+| Distribution | Existing upstream notices retained | Runtime closure, provenance and rights review |
+
+See [validation scope](crystal-garden/VALIDATION.md). The figures describe
+the local candidate. They do not certify a clean installation or GPU capacity.
+The December 20 entry below records the repository before the source update.
+
 ## V0.2 · UX-V01F development snapshot
 
 P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with

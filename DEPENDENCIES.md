@@ -1,5 +1,14 @@
 # Development Dependencies
 
+## Crystal Garden development setup
+
+- Windows host with WebView2, Rust and the packages pinned by [Cargo.lock](crystal-garden/Studio/Cargo.lock).
+- Python 3.11+ and Node.js for the static snapshot check. Inference uses separately provisioned Python environments.
+- Configure [face worker paths](crystal-garden/Face/LOCAL_PATHS.example.json) and [registry roots](crystal-garden/Registry/REGISTRY_CONFIG.example.json) as described in [setup](crystal-garden/VALIDATION.md).
+- Consult the [face runtime inventory](crystal-garden/Face/RUNTIME_MANIFEST.json) and [registry reference](crystal-garden/Registry/REFERENCE.json). Verify licenses before obtaining any model.
+
+An offline host build assumes a populated Cargo cache. The application also needs external model storage and compatible worker environments.
+
 This document records selected dependencies from the
 accepted development environment.
 

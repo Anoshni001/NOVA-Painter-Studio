@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-21 · Unreleased · Crystal Garden
+
+- Integrated Enhancement, Face Studio, checkpoint discovery and LoRA presets.
+- Added Crystal Garden and Emerald Night across eleven workspaces and the viewer.
+- Corrected title encoding, resolution separators and checkpoint lookup by recorded digest.
+- Fixed truncated Enhancement actions and shrinking Generate thumbnails.
+- Added a static source check and example runtime configuration files.
+- Preserved the historical P17 source and the December 20 integration report.
+
+The offline host build passed. [Human review](crystal-garden/HUMAN_UAT.md) remains open.
+
 ## V0.2 · UX-V01F development snapshot
 
 P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with
