@@ -1,5 +1,35 @@
 # Crystal Garden · V0.2 development handoff
 
+## TC03 final validation - 2026-12-22
+
+| Acceptance gate | Result |
+|---|---|
+| TC01 GUI and runtime stability | 11/11 PASS |
+| TC02 performance and compliance | 18/18 PASS |
+| TC03 final technical acceptance | 18/18 PASS |
+| Owner Human UAT | 10/10 PASS |
+| Final local manifest | 545/545 PASS |
+| Compiler cache verification | 220/220 PASS |
+| Eleven workspaces | PASS |
+| Same-PC local package | PASS |
+| Source recovery and rebuild | PASS |
+| Gallery, History and favorite recovery | PASS |
+| Clean shutdown | PASS |
+
+Model Studio first navigation: 84.9 ms in TC02.
+Repeat navigation: 15.4-17.8 ms.
+Registry scanning runs asynchronously.
+
+TC03 actual Bonsai inference completed in 84.39 seconds,
+with sampled peak VRAM of 3361 MiB and zero residual GPU usage.
+
+Independent final NOVA visual review remains outstanding.
+Cross-PC portability and redistribution clearance remain open.
+
+The earlier UX-V01F record below is historical evidence.
+
+## Historical reference
+
 The local UX-V01F review recorded 83 passing checks, zero failures and zero
 blocks. No simulations were counted. Eleven workspaces ran at four viewport
 sizes and the viewer ran in both themes. A real CPU Quick 4× job exercised

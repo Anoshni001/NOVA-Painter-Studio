@@ -1,5 +1,28 @@
 # Credits and Acknowledgments
 
+## TC03 final acknowledgments
+
+Additional acknowledgments for the accepted integration:
+
+- facexlib: Xintao Wang and contributors.
+  https://github.com/xinntao/facexlib
+- ReActor: Gourieff and contributors, external local runtime.
+  https://github.com/Gourieff/ReActor
+- FaceID: h94, Tencent AI Lab and contributors.
+- OpenAI CLIP and OpenCLIP contributors.
+- NVIDIA CUDA and Microsoft MSVC toolchain contributors.
+- Real-ESRGAN: https://github.com/xinntao/Real-ESRGAN
+- GFPGAN: https://github.com/TencentARC/GFPGAN
+- CodeFormer: https://github.com/sczhou/CodeFormer
+- Spandrel: https://github.com/chaiNNer-org/spandrel
+
+Original checkpoint and adapter authors retain their rights.
+Unverified authorship and provenance remain open review items.
+
+All earlier acknowledgments and upstream notices are retained.
+
+## Historical reference
+
 NOVA Painter Studio is an independent integration project.
 
 Its development benefits from the work of numerous

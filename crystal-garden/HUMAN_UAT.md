@@ -1,5 +1,33 @@
 # Crystal Garden owner review
 
+## TC03 owner acceptance - 2026-12-22
+
+Owner: Ard.
+
+| Human acceptance item | Result |
+|---|---|
+| Application startup | PASS |
+| Eleven workspaces | PASS |
+| Workspace header consistency | PASS |
+| Light and dark themes | PASS |
+| Model Studio without UI freezing | PASS |
+| Navigation during generation | PASS |
+| Gallery and universal viewer | PASS |
+| Native Open Image and Cancel | PASS |
+| Output and favorite persistence | PASS |
+| Clean shutdown | PASS |
+
+Owner Human UAT: 10/10 PASS.
+
+Native dialog Cancel is no longer an outstanding owner UAT item.
+
+The checklist below is retained as a historical review template.
+Its unchecked boxes do not represent the current TC03 result.
+
+This record does not authorize public distribution or official freeze.
+
+## Historical reference
+
 ## Before starting
 
 Use a disposable copy and non-sensitive test images. Close other Studio sessions.

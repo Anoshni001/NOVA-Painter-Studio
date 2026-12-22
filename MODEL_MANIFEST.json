@@ -60,5 +60,19 @@
                                      ],
                        "provenance":  "Exact model provenance and usage conditions require verification"
                    }
-               ]
+               ],
+    "tc03_acceptance":  {
+                            "checkpoint":  "TC03",
+                            "date":  "2026-12-22",
+                            "technical_acceptance":  "47/47 PASS",
+                            "owner_uat":  "10/10 PASS",
+                            "model_inventory_scope":  "Historical repository inventory",
+                            "current_inventory":  "External local TC03 manifest",
+                            "current_inventory_included":  false,
+                            "model_weights_included":  false,
+                            "bonsai_native_only":  true,
+                            "indrema_lora_dynamic_discovery":  true,
+                            "redistribution_clearance":  "OPEN",
+                            "automatic_download":  false
+                        }
 }

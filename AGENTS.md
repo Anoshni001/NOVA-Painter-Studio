@@ -1,5 +1,23 @@
 # Development Agent Instructions
 
+## TC03 maintenance workflow
+
+- Manual first, Codex when necessary.
+- Reuse first, build last.
+- Automated test first.
+- Test changes and automate regression.
+- Preserve accepted checkpoints.
+- Maintain PROGRESS.md and EXECUTION_STATE.json for active work.
+- Resume from verified checkpoints after interruption.
+- Never repeat accepted benchmarks without a technical reason.
+- Never mark interrupted or unexecuted tests as PASS.
+- Require owner authorization for new development and final freeze.
+
+TC03 technical acceptance and owner UAT are complete.
+Official freeze remains a separate owner decision.
+
+## Historical reference
+
 ## Project objective
 
 Maintain NOVA Painter Studio as a local-first,

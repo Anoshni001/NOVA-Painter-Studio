@@ -1,5 +1,32 @@
 # Development Dependencies
 
+## TC03 accepted runtime configuration
+
+The accepted application uses external, isolated environments.
+
+- NOVA_CPU: face processing Python environment.
+- NOVA_BONSAI: Bonsai inference environment.
+- NOVA_INDREMA: Indrema inference environment.
+- NOVA_MODELS: external model storage.
+- NOVA_BUFFALO: external face recognition models.
+- NOVA_UPSCALE_PYTHON: compatible enhancement environment.
+
+Bonsai compiler recovery was verified using the existing
+Microsoft MSVC toolchain and a pinned local compiler cache.
+
+Studio/cache_pins.json records expected cache fingerprints.
+Studio/bonsai_cache.py handles cache preparation.
+The compiled cache itself is not included in Git.
+
+TC03 same-PC packaging and source recovery passed.
+Fresh-machine installation and cross-PC portability
+remain unverified.
+
+Do not disable Windows security protections or automatically
+replace accepted dependencies.
+
+## Historical reference
+
 ## Crystal Garden development setup
 
 - Windows host with WebView2, Rust and the packages pinned by [Cargo.lock](crystal-garden/Studio/Cargo.lock).

@@ -1,5 +1,26 @@
 # Third-Party Notices
 
+## TC03 compliance boundary
+
+Local technical acceptance does not establish redistribution rights.
+
+Additional references:
+
+- crystal-garden/Studio/notices/TC02.md
+- crystal-garden/Studio/notices/Acly-card.md
+- crystal-garden/Studio/notices/Prism-NOTICE.md
+
+Preserve original license texts and copyright notices.
+
+Software licenses, pretrained model terms, checkpoint provenance,
+adapter permissions, portrait consent and commercial use
+require separate consideration.
+
+Third-party redistribution clearance remains OPEN.
+Public distribution of the combined application is not authorized.
+
+## Historical reference
+
 This repository preserves available upstream license
 and notice documents in:
 
