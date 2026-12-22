@@ -1,0 +1,28 @@
+<div id=trans>
+<div class="row thead"><strong>✧　Emerald Transformation</strong><small>Image-to-Image</small><span class="pill push">Indrema　·　Original</span></div>
+<section id=tcontrol>
+<fieldset id=tfields disabled>
+<div class="row"><b>Input image</b><button class=push id=tremove title="Remove input">✕</button></div>
+<div class="row"><button id=tbrowse>Open Image…</button><button id=tgallery>From Gallery</button><input hidden id=tfile type=file accept="image/png,image/jpeg"></div>
+<small id=tname>PNG or JPEG · up to 15 MiB</small>
+<label for=tprompt>Prompt</label><textarea id=tprompt rows=3 maxlength=2000 placeholder="Describe the result you want…"></textarea>
+<label for=tnegative>Negative prompt</label><textarea id=tnegative rows=2 maxlength=2000 placeholder="Optional · details to avoid"></textarea>
+<label for=tsize>Resolution</label><select id=tsize></select>
+<label id=tpadrow hidden><input type=checkbox id=tpad> Fit a copy to size with dark padding. No cropping.</label>
+<div class=row><label>Denoising strength</label><b id=tvalue class=push>0.50</b></div>
+<div id=tpresets class="row equal"></div>
+<input id=tslider type=range step=0.01 disabled><small id=tdesc></small>
+<label>Smart Seed</label><div id=tseedrow><select id=tseedmode><option value=random>Random every generation</option><option value=fixed>Fixed Seed</option><option value=reuse>Reuse Last Seed</option><option value=metadata>Use Seed from Metadata</option></select>
+<div class=row hidden id=tfixed><input type=number id=tseed value=42 min=0 max=4294967295 step=1><button id=tdice title="Randomize fixed seed">⚄ Random</button></div></div><small id=tseedhint></small>
+</fieldset>
+<div class="row equal" id=tactions><button id=trun disabled>Generate</button><button id=tall disabled>Generate All Presets</button></div>
+</section>
+<div id=tvisual>
+<section id=tcanvas><div class=tframe><span>Before</span><small id=tempty>Choose an input image</small><img id=tbefore hidden></div>
+<div class=tframe id=tstage><span id=tafterlabel>After</span><small id=twait>Result preview</small><img hidden id=tafter draggable=false></div></section>
+<div class=row id=ttools><button id=tminus>−</button><button id=tzoom>＋</button><button id=tfit>Fit</button><button id=tactual>1:1</button><button id=tinfo class=push>Job info</button><button id=topen>Folder</button><button id=tsave>Save As</button></div>
+<section id=tstrip><div class=row><b id=tresultlabel>Results</b><small class=push id=tbatch></small></div><div class="row equal" id=tresults></div></section>
+</div>
+<div class="row tfoot"><b id=tstatus>Ready</b><small id=ttime class=push></small><button hidden id=tstop title="Allow the current job to finish and skip remaining presets">Stop after current</button><button id=tlogs>Diagnostics</button></div>
+</div>
+

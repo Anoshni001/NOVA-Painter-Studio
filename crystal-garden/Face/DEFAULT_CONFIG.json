@@ -1,0 +1,55 @@
+{
+  "recommended": true,
+  "requests": {
+    "gfpgan_v14": {
+      "model": "gfpgan_v14",
+      "device": "auto",
+      "strength": 100,
+      "precision": "fp32"
+    },
+    "codeformer": {
+      "model": "codeformer",
+      "device": "auto",
+      "strength": 100,
+      "precision": "fp32",
+      "fidelity": 1.0
+    },
+    "inswapper_128": {
+      "model": "inswapper_128",
+      "device": "cpu",
+      "strength": 100
+    },
+    "faceid": {
+      "prompt": "Portrait in a garden",
+      "negative_prompt": "",
+      "width": 512,
+      "height": 512,
+      "seed": 42,
+      "steps": 24,
+      "cfg": 5.5,
+      "sampler": "Euler",
+      "faceid_weight": 0.8,
+      "lora_weight": 0.6
+    },
+    "hybrid": {
+      "prompt": "Portrait in a garden",
+      "negative_prompt": "",
+      "width": 512,
+      "height": 512,
+      "seed": 42,
+      "steps": 24,
+      "cfg": 5.5,
+      "sampler": "Euler",
+      "faceid_weight": 0.8,
+      "lora_weight": 0.6,
+      "strength": 100
+    }
+  },
+  "restore_model": "gfpgan_v14",
+  "automatic_restoration": false,
+  "hybrid": false,
+  "combined": false,
+  "preserve_original": true,
+  "output_format": "PNG",
+  "note": "Prompt is an example only. D01 validation remains authoritative."
+}

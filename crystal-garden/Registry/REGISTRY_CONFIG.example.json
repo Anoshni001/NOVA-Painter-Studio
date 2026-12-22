@@ -1,0 +1,73 @@
+{
+  "checkpoint_id": "sha256:d5946614cdef5c34587726d77a0230a0c193e1162f904ce7bc1e9634b37a2d7d",
+  "profile": "PRE04_SD15_FP32_LOWVRAM",
+  "roots": [
+    {
+      "key": "collection",
+      "path": "D:\\ExampleStudio\\MODELS\\LoRA\\SD15",
+      "role": "LORA"
+    },
+    {
+      "key": "internal",
+      "path": "D:\\ExampleStudio\\WORKSPACE\\Indrema_FaceID_Lab\\webui\\models\\Lora",
+      "role": "LORA"
+    },
+    {
+      "key": "checkpoints",
+      "path": "D:\\ExampleStudio\\WORKSPACE\\Indrema_FaceID_Lab\\webui\\models\\Stable-diffusion",
+      "role": "CHECKPOINT"
+    },
+    {
+      "key": "native",
+      "path": "D:\\ExampleStudio\\MODELS\\Bonsai-Image",
+      "role": "BONSAI"
+    },
+    {
+      "key": "restoration",
+      "path": "D:\\ExampleStudio\\MODELS\\Face-Restoration",
+      "role": "RESTORATION"
+    },
+    {
+      "key": "upscale",
+      "path": "D:\\ExampleStudio\\MODELS\\Upscale",
+      "role": "UPSCALE"
+    },
+    {
+      "key": "face",
+      "path": "D:\\ExampleStudio\\MODELS\\Face-Consistency\\FaceID",
+      "role": "FACEID"
+    },
+    {
+      "key": "vision",
+      "path": "D:\\ExampleStudio\\MODELS\\Face-Consistency\\CLIP-Vision",
+      "role": "VISION"
+    },
+    {
+      "key": "swap",
+      "path": "D:\\ExampleStudio\\MODELS\\Face-Consistency\\ReActor",
+      "role": "SWAP"
+    },
+    {
+      "key": "buffalo",
+      "path": "D:\\ExampleStudio\\WORKSPACE\\NOVA-Painter-Lab\\face-models\\buffalo_l",
+      "role": "ANALYSIS"
+    },
+    {
+      "key": "control",
+      "path": "D:\\ExampleStudio\\WORKSPACE\\Indrema_FaceID_Lab\\webui\\extensions\\sd-webui-controlnet\\models",
+      "role": "FACEID"
+    },
+    {
+      "key": "annotator",
+      "path": "D:\\ExampleStudio\\WORKSPACE\\Indrema_FaceID_Lab\\webui\\extensions\\sd-webui-controlnet\\annotator\\downloads\\insightface\\models\\buffalo_l",
+      "role": "ANALYSIS"
+    },
+    {
+      "key": "clip",
+      "path": "D:\\ExampleStudio\\WORKSPACE\\Indrema_FaceID_Lab\\webui\\extensions\\sd-webui-controlnet\\annotator\\downloads\\clip_vision",
+      "role": "VISION"
+    }
+  ],
+  "runtime_root": "D:\\ExampleStudio\\WORKSPACE\\Indrema_FaceID_Lab",
+  "schema_version": 1
+}

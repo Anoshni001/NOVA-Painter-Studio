@@ -1,0 +1,24 @@
+body{--bg:#101315;--p:#191e21;--c:#232a2d;--edge:#343e41;--fg:#f1f5f5;--mut:#adbdbe;--gold:#83e9c9;--mint:#64e5ba;--on:#153e35;--rail:188px;font:14px/1.38 'Segoe UI',sans-serif;grid-template-rows:66px minmax(0,1fr)}
+body.light{--bg:#eef2f3;--p:#fff;--c:#f4f7f8;--edge:#ccd6d8;--fg:#16262b;--mut:#52676b;--gold:#00694e;--on:#daf4eb;--mint:#006b50}
+*{scrollbar-color:var(--edge) transparent;scrollbar-width:thin;accent-color:var(--mint)}
+body.fold{--rail:60px}body:not(.full) main{grid-template-columns:var(--rail) minmax(0,1fr) clamp(300px,28vw,400px);gap:12px;padding:12px 12px 12px 0}
+body:is(.editing,.extra,.browse,.upview,.transform):not(.full) main{grid-template-columns:var(--rail) minmax(0,1fr)}
+body #nav{width:var(--rail);border:none;border-right:1px solid var(--edge);border-radius:0;margin:-12px 0;background:var(--p);padding:10px 8px;overflow:auto}
+.group{font-size:10px;font-weight:650;letter-spacing:1.6px;color:var(--mut);text-transform:uppercase;padding:15px 11px 5px}
+#nav>button{padding:8px 9px;font-size:13px;gap:8px;color:var(--mut);border-radius:8px;min-height:35px}#nav>button i{color:inherit;font-size:16px}#nav>button:is(.on,:hover){background:var(--on);color:var(--mint);box-shadow:none;border-color:transparent}
+.fold .group{display:none}header,body :is(.ghead,.unHead){background:var(--p);border-color:var(--edge)}header strong,.ghead strong{font-size:19px;font-weight:600}.ghead i{font:13px 'Segoe UI';color:var(--mut)}
+body :is(article,section,aside,dialog,.panel,.collection){background:var(--p);border-radius:12px;border-color:var(--edge)}
+button,input,select,textarea{border-radius:8px}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--mint);outline-offset:1px}
+dialog{max-height:88vh;max-width:92vw;overflow:auto;box-shadow:0 16px 68px #0005}dialog::backdrop{background:#0711159e}
+body :is(#go,.primary){background:#76ecc1;color:#08291f;border:1px solid transparent;box-shadow:none;font-weight:650}
+@media(max-width:1120px){body{--rail:60px}#nav span,#nav .group,#recent{display:none}body:not(.full) main{gap:6px;padding-right:6px}#gpu{display:none}.gfilters{overflow:auto}.gactions{overflow:auto}#gallery{overflow:auto}}
+@media(max-height:720px){.group{padding-top:7px}#nav>button{min-height:30px;padding-block:4px}#recent{display:none}aside,.panel{overflow:auto}}
+.uxrow,.gactions{overflow:auto;flex-shrink:0;padding:4px}.uxrow>*{flex-shrink:0}.uxrow button,.uxrow select{font-size:12px;padding:6px 9px}.uxrow select{max-width:145px}#thumb{width:85px}.batch{position:absolute;top:6px;left:7px;z-index:2;width:18px;height:18px}#cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--thumb,157px)),1fr))}.browse #gallery.slim{grid-template-columns:minmax(0,1fr)}.slim #details{display:none}#viewer[open]{display:grid;width:96vw;height:94vh;max-width:100vw;max-height:100vh;grid-template-rows:auto minmax(0,1fr) auto}#viewer.wide{width:100vw;height:100vh;border-radius:0}#vstage{position:relative;overflow:hidden;background:var(--bg)}#vmeta{overflow:auto;max-height:12vh;padding:9px;overflow-wrap:anywhere}#gnotice{overflow-wrap:anywhere;max-height:55px;overflow:auto}#collection{overflow:auto}#cards{min-height:115px}.manager{display:grid;grid-template-columns:210px minmax(0,1fr);width:min(75vw,920px);height:58vh;gap:18px;font:14px/1.6 Segoe UI}.manager>div{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}.manager button{white-space:normal;margin:3px}#sections button,#helpSearch{width:95%;text-align:left}.historyRow{white-space:normal;padding:8px;border-bottom:1px solid var(--edge)}.historyRow div{flex:1}
+
+#dialog:has(.manager){width:min(980px,92vw)}#dialog .manager{width:100%;min-width:0;grid-template-columns:clamp(150px,19vw,218px) minmax(0,1fr)}
+.manager #reading{padding:0 16px 20px;line-height:1.72}.manager h2{font-size:19px;color:var(--mint);margin:0 0 13px}
+#models .uxrow,#viewer .uxrow{flex-wrap:wrap}#searchModels{flex:1 1 120px;min-width:100px;width:140px}
+#categories{margin-bottom:8px}#addLo{background:var(--on);color:var(--mint)}#catalog{padding-top:14px}
+#models .adapter{grid-template-columns:minmax(130px,1fr) 78px minmax(145px,34%);gap:9px}
+#models .adapter button{font-size:12px;padding:7px}
+@media(max-width:1080px){#models .adapter{display:flex;flex-wrap:wrap}#models .adapter>div{width:100%}.adapter input[type=number]{max-width:80px}}

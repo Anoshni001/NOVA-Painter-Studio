@@ -1,0 +1,29 @@
+<div id="editing">
+<div class="row ehead"><strong>Editing</strong><small id=efilename class=grow>Emerald Mask Studio</small><input id=esource type=file hidden accept="image/png,image/jpeg"><button id=eopen>＋ Open Image</button><button id=egallery>▧ Gallery</button></div>
+<article id=evisual>
+<div class="row ebar" id=eviews><button id=ecanvas class=on>Edit</button><span class=push id=escale></span><button id=efit>Fit</button><button id=eone title="Actual size">1:1</button><button id=eminus title="Zoom out">−</button><button id=eplus title="Zoom in">＋</button><button id=epan title="Pan · drag with middle mouse">Pan</button><button id=efull title="Fullscreen · F11">⛶</button></div>
+<div id=esurface><canvas id=eraster></canvas><div id=eempty><em>◩</em><strong>Choose an image</strong><p>Open a PNG or JPEG, or select a work from Gallery.</p><small>Generation requires a 512 × 512 source.</small></div></div>
+<div class="row ebar"><small id=edims class=grow>Indrema · Original</small><button id=efolder disabled>Open Folder</button><button id=esave disabled>Save As</button></div>
+</article>
+<section id=eside>
+<div id=efields>
+<div id=emodes class=row><button id=esmart>Smart Select</button><button id=emanual>Manual Mask</button><button id=eout>Outpainting</button></div>
+<div id=emask>
+<div class="row equal" id=etools><button id=einclude title="Include the area under a positive point">＋ Include</button><button id=eexclude title="Exclude the area under a negative point">− Exclude</button><button id=ebrush title="Paint selected pixels in white">Brush</button><button id=eerase title="Protect pixels by painting black">Eraser</button></div>
+<div id=ebrsize><label>Brush radius <output id=eradiusval></output></label><input id=eradius type=range min=1 max=128 value=14></div>
+<label>Mask opacity <output id=ealphaval></output></label><input id=ealpha type=range min=0 max=100 value=52>
+<div class="row equal"><button id=eundo>↶ Undo</button><button id=eredo>↷ Redo</button><button id=eclear>Clear Mask</button></div>
+<div class="row equal"><button id=eimport>Import Mask</button><input id=emaskfile type=file hidden accept="image/png"><button id=eexport>Export Mask</button></div>
+<div class="row"><b>Refine mask</b><button class=push id=einvert title="Swap protected and selected areas">Invert</button></div>
+<div id=erefine></div></div>
+<div id=eexpansion hidden><div class="row equal"><button id=efast title="Extend edges and render both sides together">Emerald Fast</button><button id=emk2 title="Native multi-pass expansion takes longer">Emerald MK2</button></div><p id=emethodnote></p><b>Horizontal expansion</b><div class="row equal"><button disabled>← 128 px</button><button disabled>128 px →</button></div><small>768 × 512 output · Vertical expansion unavailable</small></div>
+<hr><label for=eprompt>Prompt</label><textarea rows=3 id=eprompt maxlength=16000 placeholder="Describe the result you want…"></textarea>
+<label for=eneg>Negative prompt</label><textarea rows=2 id=eneg maxlength=16000 placeholder="Details to avoid"></textarea>
+<label title="Higher strength allows larger changes to the selected area">Denoising strength <output id=estrength></output></label>
+<div id=epresets class="row equal"><button disabled title="D25 is only available in Transformation">D25</button><button disabled title="D50 is only available in Transformation">D50</button><button class=on disabled title="Validated inpainting strength">D75</button></div>
+<small id=eprofile></small>
+<label for=eseedmode>Seed</label><div class=row><select id=eseedmode><option value=random>Random</option><option value=fixed>Fixed Seed</option><option value=reuse>Reuse Last Seed</option><option value=metadata>Image Seed</option></select><input type=number id=eseed value=42 min=0 max=4294967295 step=1></div><small id=eseedhint></small>
+</div><div id=eaction><button id=erun disabled>✧　Inpaint</button></div></section>
+<div class="row efoot"><span id=estatus role=status>Ready</span><small class=push id=etime></small></div>
+</div>
+

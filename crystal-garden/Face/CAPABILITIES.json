@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "component": "emerald_face_studio",
+  "implementation_status": "ISOLATED_RUNTIME",
+  "operations": {
+    "restore": {
+      "models": [
+        "gfpgan_v14",
+        "codeformer"
+      ],
+      "devices": [
+        "auto",
+        "cpu",
+        "cuda"
+      ],
+      "precision": [
+        "fp32"
+      ],
+      "default_model": "gfpgan_v14",
+      "default_device": "auto",
+      "default_strength": 100,
+      "codeformer_default_fidelity": 1.0,
+      "runtime": "indrema",
+      "requires_prompt": false
+    },
+    "swap": {
+      "models": [
+        "inswapper_128"
+      ],
+      "devices": [
+        "cpu"
+      ],
+      "default_strength": 100,
+      "runtime": "face_cpu",
+      "requires_prompt": false,
+      "face_policy": "single_face"
+    },
+    "faceid": {
+      "models": [
+        "ip_adapter_faceid_plus_v2"
+      ],
+      "runtime": "indrema",
+      "resolution": [
+        512,
+        512
+      ],
+      "requires_prompt": true,
+      "faceid_weight": 0.8,
+      "lora_weight": 0.6
+    },
+    "hybrid": {
+      "models": [
+        "ip_adapter_faceid_plus_v2",
+        "inswapper_128"
+      ],
+      "runtime": "indrema_then_face_cpu",
+      "resolution": [
+        512,
+        512
+      ],
+      "requires_prompt": true,
+      "faceid_weight": 0.8,
+      "lora_weight": 0.6,
+      "default_strength": 100
+    }
+  },
+  "input_formats": [
+    "PNG",
+    "JPEG",
+    "WEBP"
+  ],
+  "output_format": "PNG",
+  "preserve_original": true,
+  "execution_available": true,
+  "runtime_acceptance": "D03_ACCEPTED_NOVA_VISUAL_REVIEW",
+  "production_enabled": false,
+  "auto_policy": "cuda_if_available_else_cpu",
+  "timeout_scope": "per_subprocess",
+  "platform": "Windows x64"
+}

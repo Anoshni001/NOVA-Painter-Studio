@@ -69,3 +69,14 @@ secrets.json
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+/crystal-garden/Face/LOCAL_PATHS.json
+/crystal-garden/Registry/REGISTRY_CONFIG.json
+/crystal-garden/Model/Library/
+/crystal-garden/Model/state.json
+/crystal-garden/Studio/Profile/
+/crystal-garden/Studio/*.json
+!/crystal-garden/Studio/cache_pins.json
+/crystal-garden/**/state.json
+/crystal-garden/**/*.lock
+!/crystal-garden/Studio/Cargo.lock

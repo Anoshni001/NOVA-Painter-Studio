@@ -1,0 +1,249 @@
+[
+  {
+    "name": "GFPGAN",
+    "version": "v1.4 / v1.3.0",
+    "author": "Tencent ARC",
+    "source": "https://github.com/TencentARC/GFPGAN/releases/download/v1.3.0/GFPGANv1.4.pth",
+    "filename": "GFPGANv1.4.pth",
+    "root": "models",
+    "relative": "Face-Restoration/GFPGANv1.4.pth",
+    "size": 348632874,
+    "sha256": "e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad",
+    "routes": [
+      "restore"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "CodeFormer",
+    "version": "v0.1.0",
+    "author": "Shangchen Zhou and contributors",
+    "source": "https://github.com/sczhou/CodeFormer/releases/download/v0.1.0/codeformer.pth",
+    "filename": "codeformer.pth",
+    "root": "models",
+    "relative": "Face-Restoration/codeformer.pth",
+    "size": 376637898,
+    "sha256": "1009e537e0c2a07d4cabce6355f53cb66767cd4b4297ec7a4a64ca4b8a5684b7",
+    "routes": [
+      "restore"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "RetinaFace ResNet50",
+    "version": "v0.1.0",
+    "author": "Xintao Wang / facexlib",
+    "source": "https://github.com/xinntao/facexlib/releases/download/v0.1.0/detection_Resnet50_Final.pth",
+    "filename": "detection_Resnet50_Final.pth",
+    "root": "models",
+    "relative": "Face-Restoration/detection_Resnet50_Final.pth",
+    "size": 109497761,
+    "sha256": "6d1de9c2944f2ccddca5f5e010ea5ae64a39845a86311af6fdf30841b0a5a16d",
+    "routes": [
+      "restore"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "ParseNet",
+    "version": "v0.2.2",
+    "author": "Xintao Wang / facexlib",
+    "source": "https://github.com/xinntao/facexlib/releases/download/v0.2.2/parsing_parsenet.pth",
+    "filename": "parsing_parsenet.pth",
+    "root": "models",
+    "relative": "Face-Restoration/parsing_parsenet.pth",
+    "size": 85331193,
+    "sha256": "3d558d8d0e42c20224f13cf5a29c79eba2d59913419f945545d8cf7b72920de2",
+    "routes": [
+      "restore"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "InSwapper",
+    "version": "128 / ONNX revision unverified",
+    "author": "InsightFace",
+    "source": "InsightFace, local ReActor copy / Gourieff ReActor. Original checkpoint publication unconfirmed",
+    "filename": "inswapper_128.onnx",
+    "root": "models",
+    "relative": "Face-Consistency/ReActor/inswapper_128.onnx",
+    "size": 554253681,
+    "sha256": "e4a3f08c753cb72d04e10aa0f7dbe3deebbf39567d4ead6dce08e98aa49e16af",
+    "routes": [
+      "swap"
+    ],
+    "runtime": "Face CPU",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "InsightFace det_10g",
+    "version": "buffalo_l / local revision",
+    "author": "InsightFace",
+    "source": "https://github.com/deepinsight/insightface/tree/master/model_zoo",
+    "filename": "det_10g.onnx",
+    "root": "buffalo",
+    "relative": "det_10g.onnx",
+    "size": 16923827,
+    "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+    "routes": [
+      "swap"
+    ],
+    "runtime": "Face CPU",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "InsightFace det_10g",
+    "version": "buffalo_l / local revision",
+    "author": "InsightFace",
+    "source": "https://github.com/deepinsight/insightface/tree/master/model_zoo",
+    "filename": "det_10g.onnx",
+    "root": "indrema",
+    "relative": "webui/extensions/sd-webui-controlnet/annotator/downloads/insightface/models/buffalo_l/det_10g.onnx",
+    "size": 16923827,
+    "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+    "routes": [
+      "faceid"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "InsightFace w600k_r50",
+    "version": "buffalo_l / local revision",
+    "author": "InsightFace",
+    "source": "https://github.com/deepinsight/insightface/tree/master/model_zoo",
+    "filename": "w600k_r50.onnx",
+    "root": "buffalo",
+    "relative": "w600k_r50.onnx",
+    "size": 174383860,
+    "sha256": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43",
+    "routes": [
+      "swap"
+    ],
+    "runtime": "Face CPU",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "InsightFace w600k_r50",
+    "version": "buffalo_l / local revision",
+    "author": "InsightFace",
+    "source": "https://github.com/deepinsight/insightface/tree/master/model_zoo",
+    "filename": "w600k_r50.onnx",
+    "root": "indrema",
+    "relative": "webui/extensions/sd-webui-controlnet/annotator/downloads/insightface/models/buffalo_l/w600k_r50.onnx",
+    "size": 174383860,
+    "sha256": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43",
+    "routes": [
+      "faceid"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "IP-Adapter FaceID",
+    "version": "Plus V2 SD15",
+    "author": "Tencent AI Lab / h94",
+    "source": "https://huggingface.co/h94/IP-Adapter-FaceID",
+    "filename": "ip-adapter-faceid-plusv2_sd15.bin",
+    "root": "indrema",
+    "relative": "webui/extensions/sd-webui-controlnet/models/ip-adapter-faceid-plusv2_sd15.bin",
+    "size": 156558509,
+    "sha256": "26d0d86a1d60d6cc811d3b8862178b461e1eeb651e6fe2b72ba17aa95411e313",
+    "routes": [
+      "faceid"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "IP-Adapter FaceID LoRA",
+    "version": "Plus V2 SD15",
+    "author": "Tencent AI Lab / h94",
+    "source": "https://huggingface.co/h94/IP-Adapter-FaceID",
+    "filename": "ip-adapter-faceid-plusv2_sd15_lora.safetensors",
+    "root": "indrema",
+    "relative": "webui/models/Lora/ip-adapter-faceid-plusv2_sd15_lora.safetensors",
+    "size": 51059544,
+    "sha256": "8abff87a15a049f3e0186c2e82c1c8e77783baf2cfb63f34c412656052eb57b0",
+    "routes": [
+      "faceid"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "CLIP Vision",
+    "version": "ViT-H / exact publisher revision unverified",
+    "author": "OpenCLIP contributors / h94 distribution",
+    "source": "https://huggingface.co/h94/IP-Adapter/resolve/main/models/image_encoder/pytorch_model.bin",
+    "filename": "clip_h.pth",
+    "root": "indrema",
+    "relative": "webui/extensions/sd-webui-controlnet/annotator/downloads/clip_vision/clip_h.pth",
+    "size": 2528481905,
+    "sha256": "3d3ec1e66737f77a4f3bc2df3c52eacefc69ce7825e2784183b1d4e9877d9193",
+    "routes": [
+      "faceid"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  },
+  {
+    "name": "AniThing",
+    "version": "V3.0-Pruned SD1.5",
+    "author": "Unknown / OPEN",
+    "source": "Existing Indrema FaceID Lab checkpoint d5946614cd. Original distribution unverified.",
+    "filename": "AniThing V3.0-Pruned.safetensors",
+    "root": "indrema",
+    "relative": "webui/models/Stable-diffusion/AniThing V3.0-Pruned.safetensors",
+    "size": 2132626066,
+    "sha256": "d5946614cdef5c34587726d77a0230a0c193e1162f904ce7bc1e9634b37a2d7d",
+    "routes": [
+      "faceid"
+    ],
+    "runtime": "Indrema",
+    "publisher_checksum_verified": false,
+    "license": "OPEN / review required",
+    "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+    "redistribution": "Excluded. No public distribution until rights and provenance cleared."
+  }
+]

@@ -95,3 +95,15 @@ and testing: Ard / NOVA.
 Development assistance: ChatGPT and Codex.
 
 No upstream endorsement or affiliation is implied.
+## Crystal Garden additions
+
+Integration by Ard, NOVA, Codex and Skydive. Crystal landscape vectors and
+navigation icons were created for this UI from Ard's design direction.
+See [Studio notices](crystal-garden/Studio/notices/), [Prism credits](crystal-garden/components/ATTRIBUTIONS.md),
+[Prism license](crystal-garden/components/LICENSE), [face backend credits](crystal-garden/Face/SOURCES_AND_LICENSES.md)
+and [registry references](crystal-garden/Registry/REFERENCE.json).
+Real-ESRGAN by Xintao Wang and contributors. Spandrel by the chaiNNer team.
+GFPGAN by Tencent ARC, CodeFormer by Shangchen Zhou and contributors,
+InsightFace by the InsightFace team and IP-Adapter by Tencent AI Lab.
+Model permissions, provenance, portrait consent and redistribution rights
+require separate review. No model weights accompany the source.

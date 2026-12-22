@@ -1,0 +1,2953 @@
+{
+  "catalog": {
+    "0304bb42819790cf63f4125ac70cee60fda682cc5aa4bfb512bb9e3b1746e9b0": {
+      "author": "neonforestmist",
+      "display_name": "Storybook Anime",
+      "evidence": [
+        "story"
+      ],
+      "license": "creativeml-openrail-m",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://huggingface.co/neonforestmist/sd15-storybook-anime-lora",
+      "suggested_strength": 0.85,
+      "trigger_words": [
+        "storybook anime illustration"
+      ]
+    },
+    "1009e537e0c2a07d4cabce6355f53cb66767cd4b4297ec7a4a64ca4b8a5684b7": {
+      "author": "Shangchen Zhou and contributors",
+      "display_name": "CodeFormer",
+      "license": "OPEN / review required",
+      "model_type": "RESTORATION",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://github.com/sczhou/CodeFormer/releases/download/v0.1.0/codeformer.pth"
+    },
+    "18623a88fe42c00b391586da0d8cb31232eba405d7f2ced6aab17c8ee597f2f4": {
+      "author": "skewbed",
+      "display_name": "Realism Slider V2",
+      "evidence": [
+        "realism"
+      ],
+      "license": "OPEN",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://civitai.com/models/207130?modelVersionId=238897",
+      "suggested_strength": 0.7,
+      "trigger_words": "UNKNOWN"
+    },
+    "1fead5422d1033d67702c54e910a01d780d4ac57b4bc631e71e30d4b360aa29f": {
+      "author": "lorenzomega",
+      "display_name": "Giada Moretti",
+      "evidence": [
+        "gm"
+      ],
+      "license": "openrail++",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://huggingface.co/lorenzomega/giada_moretti_lora",
+      "suggested_strength": 0.8,
+      "trigger_words": [
+        "gm_char"
+      ]
+    },
+    "26d0d86a1d60d6cc811d3b8862178b461e1eeb651e6fe2b72ba17aa95411e313": {
+      "author": "Tencent AI Lab / h94",
+      "display_name": "IP-Adapter FaceID",
+      "license": "OPEN / review required",
+      "model_type": "FACEID",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://huggingface.co/h94/IP-Adapter-FaceID"
+    },
+    "2a34be3767e63676626422ce76df2e898a536aa431198e6fe5cccca473b724d9": {
+      "author": "Stable Yogi",
+      "display_name": "Detailed Dress",
+      "evidence": [
+        "dress"
+      ],
+      "license": "other",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://huggingface.co/Stableyogi/Detailed-Dress",
+      "suggested_strength": 0.7,
+      "trigger_words": [
+        "detailed long dress"
+      ]
+    },
+    "3d3ec1e66737f77a4f3bc2df3c52eacefc69ce7825e2784183b1d4e9877d9193": {
+      "author": "OpenCLIP contributors / h94 distribution",
+      "display_name": "CLIP Vision",
+      "license": "OPEN / review required",
+      "model_type": "VISION",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://huggingface.co/h94/IP-Adapter/resolve/main/models/image_encoder/pytorch_model.bin"
+    },
+    "3d558d8d0e42c20224f13cf5a29c79eba2d59913419f945545d8cf7b72920de2": {
+      "author": "Xintao Wang / facexlib",
+      "display_name": "ParseNet",
+      "license": "OPEN / review required",
+      "model_type": "RESTORATION",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://github.com/xinntao/facexlib/releases/download/v0.2.2/parsing_parsenet.pth"
+    },
+    "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/tokenizer/tokenizer_config.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "47aaaf0d2945ca937151d61304946dd229b3f072140b85484bc93e38f2a6e2f7": {
+      "author": "CyberAIchemist",
+      "display_name": "Detail Tweaker",
+      "evidence": [
+        "half",
+        "full"
+      ],
+      "license": "cdla-permissive-2.0",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://huggingface.co/EvilEngine/add_detail",
+      "suggested_strength": 0.7,
+      "trigger_words": "UNKNOWN"
+    },
+    "49fafd45f8fd7aa8d31ab2a22d14d91b536c34494a5cfe31eb5d89c2fa266abb": {
+      "author": "Xintao Wang / Real-ESRGAN",
+      "display_name": "RealESRGAN_x2plus",
+      "model_type": "UPSCALE",
+      "provenance": "OFFICIAL_RELEASE_SIZE_AND_LOCAL_SHA256",
+      "source": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth"
+    },
+    "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43": {
+      "author": "InsightFace",
+      "display_name": "InsightFace w600k_r50",
+      "license": "OPEN / review required",
+      "model_type": "ANALYSIS",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://github.com/deepinsight/insightface/tree/master/model_zoo"
+    },
+    "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1": {
+      "author": "Xintao Wang / Real-ESRGAN",
+      "display_name": "RealESRGAN_x4plus",
+      "model_type": "UPSCALE",
+      "provenance": "OFFICIAL_RELEASE_SIZE_AND_LOCAL_SHA256",
+      "source": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth"
+    },
+    "57ecb803e88313f896b24f2f6fedddcb2966c174801f8d89115f4fbae99be48a": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/qmodel.pt",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91": {
+      "author": "InsightFace",
+      "display_name": "InsightFace det_10g",
+      "license": "OPEN / review required",
+      "model_type": "ANALYSIS",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://github.com/deepinsight/insightface/tree/master/model_zoo"
+    },
+    "6847ecb93765973c0f4c28baee6f265dc66405be3401d1fd5b28496c0aeb0037": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "transformer-gemlite-int2/gemlite_autotune.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "69849221bfb90053de2134ef5e6d540287b4b98062326492f1f96f5da685524b": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "LICENSE",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "6d1de9c2944f2ccddca5f5e010ea5ae64a39845a86311af6fdf30841b0a5a16d": {
+      "author": "Xintao Wang / facexlib",
+      "display_name": "RetinaFace ResNet50",
+      "license": "OPEN / review required",
+      "model_type": "RESTORATION",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://github.com/xinntao/facexlib/releases/download/v0.1.0/detection_Resnet50_Final.pth"
+    },
+    "742dbbcc4ecb979e11f8377bdadfb312a2b1437c5b4950d7a3fb155f71c82f20": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "README.md",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/tokenizer/special_tokens_map.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/tokenizer/merges.txt",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "889c48a7f55a1630ec97ea5e050fd81df32c8a4a31c44434377a44f449a471fa": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "transformer-gemlite-int2/quantization_config.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "8abff87a15a049f3e0186c2e82c1c8e77783baf2cfb63f34c412656052eb57b0": {
+      "author": "Tencent AI Lab / h94",
+      "display_name": "IP-Adapter FaceID LoRA",
+      "license": "OPEN / review required",
+      "model_type": "FACEID",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://huggingface.co/h94/IP-Adapter-FaceID"
+    },
+    "8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05bece96292": {
+      "author": "Xintao Wang / Real-ESRGAN",
+      "display_name": "General_x4v3",
+      "model_type": "UPSCALE",
+      "provenance": "OFFICIAL_RELEASE_SIZE_AND_LOCAL_SHA256",
+      "source": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth"
+    },
+    "979b4d6b42dfae3c6dece91da5fe139926dee4a1a244a1cf129d2025c2a60064": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/config.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "a1cb2ba54a569913eca375d9ee3afe683ba680bd9f64a49d86ec2bd14f304409": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "vae/config.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "a3a7df8a90374fea24afce3b36f00b4c728d0254717143d61f912a7b3070e7ac": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "transformer-gemlite-int2/state_dict.pt",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/tokenizer/chat_template.jinja",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "ad0e9db6815fb74cda34ae93ba99be932b0fe3ca67a769c056c88b58eec8a12b": {
+      "author": "Stable Yogi",
+      "display_name": "Detail Slider V3",
+      "evidence": [
+        "slider"
+      ],
+      "license": "other",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://huggingface.co/Stableyogi/Detailers",
+      "suggested_strength": 0.7,
+      "trigger_words": "UNKNOWN"
+    },
+    "ad54ea1cc79131d0c361af18c1e2f62f7cb15971ac708d488e31824e1663883a": {
+      "author": "TangBohu",
+      "display_name": "Light 6 in 1 V3",
+      "evidence": [
+        "light"
+      ],
+      "license": "OPEN",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://civitai.com/models/51300?modelVersionId=102044",
+      "suggested_strength": 0.7,
+      "trigger_words": [
+        "cinematic_light"
+      ]
+    },
+    "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/tokenizer/tokenizer.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "bbefa4a26b836efc040c1a0f155a425d1d833eae1b2534ffc414b1eada3cd922": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "NOTICE.md",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/tokenizer/added_tokens.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "text_encoder-hqq-4bit/tokenizer/vocab.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "ca70d2202afe6415bdbcb8793ba8cd99fd159cfe6192381504d6c4d3036e0f04": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "vae/diffusion_pytorch_model.safetensors",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "cfb1b39fb6638b82f33e9da9e3dc25bea0b05786e999dce47e5dd20525861956": {
+      "author": "Stable Yogi",
+      "display_name": "Detailed Colorful Fashion",
+      "evidence": [
+        "fashion"
+      ],
+      "license": "other",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://huggingface.co/Stableyogi/Detailed-Colorful-Fashion",
+      "suggested_strength": 0.7,
+      "trigger_words": [
+        "Detailed Colorful Fashion"
+      ]
+    },
+    "d5946614cdef5c34587726d77a0230a0c193e1162f904ce7bc1e9634b37a2d7d": {
+      "author": "Unknown / OPEN",
+      "display_name": "AniThing",
+      "license": "OPEN / review required",
+      "model_type": "CHECKPOINT",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "Existing Indrema FaceID Lab checkpoint d5946614cd. Original distribution unverified."
+    },
+    "dc9de8c8bae899466df0340a29ff79cf86765a8be77975ee57eb438bbcfea433": {
+      "author": "zenafey",
+      "display_name": "Pixel M",
+      "evidence": [
+        "pixel"
+      ],
+      "license": "mit",
+      "model_type": "LORA",
+      "provenance": "PRE03_PUBLISHER_HASH",
+      "source": "https://huggingface.co/zenafey/pixel_f2",
+      "suggested_strength": 0.5,
+      "trigger_words": [
+        "pixel"
+      ]
+    },
+    "e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad": {
+      "author": "Tencent ARC",
+      "display_name": "GFPGAN",
+      "license": "OPEN / review required",
+      "model_type": "RESTORATION",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "https://github.com/TencentARC/GFPGAN/releases/download/v1.3.0/GFPGANv1.4.pth"
+    },
+    "e4a3f08c753cb72d04e10aa0f7dbe3deebbf39567d4ead6dce08e98aa49e16af": {
+      "author": "InsightFace",
+      "display_name": "InSwapper",
+      "license": "OPEN / review required",
+      "model_type": "SWAP",
+      "provenance": "Local SHA256 verified against accepted inventory. Publisher chain OPEN.",
+      "source": "InsightFace, local ReActor copy / Gourieff ReActor. Original checkpoint publication unconfirmed"
+    },
+    "ecb4735e37691a8733f62957fd6c548f841af40624905bb24fa639756153c8a1": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "model_index.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    },
+    "f4c11e406efb84b36ada1a4287423d4aff2092d74bf15774455f88a7e4888a02": {
+      "architecture": "Flux2KleinPipeline component",
+      "author": "prism-ml",
+      "display_name": "transformer-gemlite-int2/config.json",
+      "license": "apache-2.0",
+      "model_type": "BONSAI",
+      "provenance": "LOCAL_MANIFEST",
+      "source": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-gemlite-2bit"
+    }
+  },
+  "checkpoint": "d5946614cdef5c34587726d77a0230a0c193e1162f904ce7bc1e9634b37a2d7d",
+  "evidence_manifest": "3f5ed0e9c5fb557e6a9842e31918971414ff63856f73ac606b174f382e9a938f",
+  "profile": "PRE04_SD15_FP32_LOWVRAM",
+  "runtime": {
+    "system/python/Lib/site-packages/GitPython-3.1.32.dist-info/METADATA": "b1bd1b48c8961c7e52d374bb93f2179c63d775e8eb2680e3ce0549c11ef196b0",
+    "system/python/Lib/site-packages/GitPython-3.1.32.dist-info/RECORD": "c8a9e1dc180b9acaa9d12451d8e40170133fe74fd434bd15e1d59015c29e6fbf",
+    "system/python/Lib/site-packages/MarkupSafe-2.1.5.dist-info/METADATA": "89c3656a7895ed821067505270256a35a46d9bb30081fc3c7773819a8495c806",
+    "system/python/Lib/site-packages/MarkupSafe-2.1.5.dist-info/RECORD": "cbeb48edc028d031e19b742fef430214979951c7e722ec933d0404860fa000b9",
+    "system/python/Lib/site-packages/Pillow-9.5.0.dist-info/METADATA": "13567f4cdb22332fff191012656ef0b12461f70708786fd11c88ccf2a4b6a531",
+    "system/python/Lib/site-packages/Pillow-9.5.0.dist-info/RECORD": "c808833b43399c8d3eb24e62b895f4eb934d8c923019b00ff22f4f63556fe1d3",
+    "system/python/Lib/site-packages/PyYAML-6.0.1.dist-info/METADATA": "8b71a820d549d119e680804b10550803be4fb5118085001919e58935914aa207",
+    "system/python/Lib/site-packages/PyYAML-6.0.1.dist-info/RECORD": "9f960542c57025d69a539ed7cf00479a8a3641214712f95ddb0ca41c863efea5",
+    "system/python/Lib/site-packages/absl_py-2.1.0.dist-info/METADATA": "093a793882e012362fe18edda421f35b9426339ee197eda2f808b3c059674580",
+    "system/python/Lib/site-packages/absl_py-2.1.0.dist-info/RECORD": "a89d3fe5ca49f90a31ff422c99e38212f20dc6b7e33898f958d2247f865e7ac6",
+    "system/python/Lib/site-packages/accelerate-0.21.0.dist-info/METADATA": "0e629c1fadae1007ca391c7434b2ef3024dfb3c0d6c8a59a5394f0f35302da19",
+    "system/python/Lib/site-packages/accelerate-0.21.0.dist-info/RECORD": "09177d16620230228adf5139857d6b431928def5f634bef5091bd34ca923d921",
+    "system/python/Lib/site-packages/addict-2.4.0.dist-info/METADATA": "66320967996f85fa211f1216a7bf5f921d13b41b0de5db97f389daddbc54eaf4",
+    "system/python/Lib/site-packages/addict-2.4.0.dist-info/RECORD": "ff97ff4582bb6a46b97faa8c1a369cf8ddb4443e0007dc2589a0fed5c9cf104d",
+    "system/python/Lib/site-packages/aenum-3.1.15.dist-info/METADATA": "c01e60f5a6e1d29c71c960d3db059fcbc55689e348bc5ec6f17c08374b8bfe0e",
+    "system/python/Lib/site-packages/aenum-3.1.15.dist-info/RECORD": "b587305f736efbbb83c02a7f8e66613aeb749988a397da8e588cff3c4c3562f6",
+    "system/python/Lib/site-packages/aiofiles-23.2.1.dist-info/METADATA": "728b76f29fcf363765fcc2befa5f50bb67ba40ebfd3b1747aca6e32e661ff54c",
+    "system/python/Lib/site-packages/aiofiles-23.2.1.dist-info/RECORD": "934d0335cf77ea0c95608b1b88efc7410323b049ca2f4ef5ea783a0830b6a6ef",
+    "system/python/Lib/site-packages/aiohttp-3.9.5.dist-info/METADATA": "90a8902f6a9287d38f453474a75f0f0c0fde22bdd154363918251ce84c0df488",
+    "system/python/Lib/site-packages/aiohttp-3.9.5.dist-info/RECORD": "9c7c88c6e55a314ba616d65f4737d5036da03f35f941e93fe21eb1b503d21893",
+    "system/python/Lib/site-packages/aiosignal-1.3.1.dist-info/METADATA": "7341d19e56337d72b3b593d314394f7f2822cd385eae11b959dc1796f728d148",
+    "system/python/Lib/site-packages/aiosignal-1.3.1.dist-info/RECORD": "35f07839f7cfc84c43cf8a45a60ef832d56b97e948d8c9869dc4a294539e8d34",
+    "system/python/Lib/site-packages/albumentations-1.4.3.dist-info/METADATA": "06a46abc7c84701915df2a6af9f89dd844f4e36af93da34c4fae04b8ba887463",
+    "system/python/Lib/site-packages/albumentations-1.4.3.dist-info/RECORD": "3263cf75f8fccafc12fc6d069e6bd956b8634893e6f1c65d8429e5946a510a5c",
+    "system/python/Lib/site-packages/altair-5.3.0.dist-info/METADATA": "97dc4a3d7b5c88f6c06a2c0b16506cae4ef6d498b2377d72e60867ab36c0c631",
+    "system/python/Lib/site-packages/altair-5.3.0.dist-info/RECORD": "391813f4df0ad294b2eba7af13a12570bccaae46bfe09c2970298624a9de26af",
+    "system/python/Lib/site-packages/antlr4_python3_runtime-4.9.3.dist-info/METADATA": "230a1c5e1c56a76f8c0a78f950e2db0699171c6ac038c5fc4496e0858e63ad7c",
+    "system/python/Lib/site-packages/antlr4_python3_runtime-4.9.3.dist-info/RECORD": "782c3fab7c562e1fce073eccd9fb0967e756b6cb8b7d60c149f79e286c268cd1",
+    "system/python/Lib/site-packages/anyio-3.7.1.dist-info/METADATA": "98e85f5cf07ba8a550877754b69d8d80bcac6b5d231d678304d9d183ef7703f7",
+    "system/python/Lib/site-packages/anyio-3.7.1.dist-info/RECORD": "36169b68e45383d541015ae9c5be09d0667d52669edcc1ea7b3e5c869a26b13b",
+    "system/python/Lib/site-packages/async_timeout-4.0.3.dist-info/METADATA": "59055c9c32174369ed79b726faf62384d2e0fd531e4d6c35dff45e4fe537e89e",
+    "system/python/Lib/site-packages/async_timeout-4.0.3.dist-info/RECORD": "7a0447d7204c15a1c8cac3d0dfc08856d92ecdd2ae9c33767a9f84f01618298b",
+    "system/python/Lib/site-packages/attrs-23.2.0.dist-info/METADATA": "5b0bc6ece1f22a310fa72154642098b759f413f09ca9d45bedb96218475c9be0",
+    "system/python/Lib/site-packages/attrs-23.2.0.dist-info/RECORD": "18df33cd1686d0a82caf42c65f8070d8af90d7b77452d7b3926aa69ddd0ad028",
+    "system/python/Lib/site-packages/blendmodes-2022.dist-info/METADATA": "2cbd21ca2ef19be4405c19c53e15bb474c9e7f89a9911a6cb23bff9328e3bb92",
+    "system/python/Lib/site-packages/blendmodes-2022.dist-info/RECORD": "4e6f563c812ffe8871f4df0fedb1709a7c7ad042c55ef25b393e5211b97a9138",
+    "system/python/Lib/site-packages/certifi-2024.7.4.dist-info/METADATA": "2fdfc4b8fa1042f1c5cf1bb4dff72d684671844b72ee29f3e7af631968e52c6a",
+    "system/python/Lib/site-packages/certifi-2024.7.4.dist-info/RECORD": "3a1ce207f10f373cea2b04e9f4099876fbe8eabe41ede7a1d1dff1bc703aaac3",
+    "system/python/Lib/site-packages/cffi-1.16.0.dist-info/METADATA": "2525699d81902e6fdc8757aea4a5a970834e1183d97677a3aadb126f3f8b7898",
+    "system/python/Lib/site-packages/cffi-1.16.0.dist-info/RECORD": "6ae65fd174569381cad623896348f1d1d0ed635b45f56dc0ac268211c3cff39b",
+    "system/python/Lib/site-packages/charset_normalizer-3.3.2.dist-info/METADATA": "8470ea0e95e6407ddff174a7df4365a81dd1dcdba12735c2d33001a85c00e8d9",
+    "system/python/Lib/site-packages/charset_normalizer-3.3.2.dist-info/RECORD": "7e99790d794132cdb001f111934d2d25185f6efce8570f9486eaea6de3c4853a",
+    "system/python/Lib/site-packages/clean_fid-0.1.35.dist-info/METADATA": "10afc772db4eceff0a6ef24cb724588f645780e07f1d54b79f302fba78460e56",
+    "system/python/Lib/site-packages/clean_fid-0.1.35.dist-info/RECORD": "902ca8958b7c66fd3bc223c9c293cfb971aae21325fb84c4911607880fa40b0f",
+    "system/python/Lib/site-packages/click-8.1.7.dist-info/METADATA": "a8831ebc2c4603dc8498938cff8587b94242c16a6c20455b08f3a1b38e583cde",
+    "system/python/Lib/site-packages/click-8.1.7.dist-info/RECORD": "ae6bc02958ef3f9409c8608d39d6ff6bd84fe21528d04750adc1289fe4ab5416",
+    "system/python/Lib/site-packages/clip-1.0.dist-info/METADATA": "d2d2d4de92b9247780ab8d38182082dce4e0462f12fc21982b44d5bc652a65c1",
+    "system/python/Lib/site-packages/clip-1.0.dist-info/RECORD": "391a12ce9c32529ee05d161acdeacd6774580d0629a80d5586b4a289791073f6",
+    "system/python/Lib/site-packages/cloudpickle-3.1.3.dist-info/METADATA": "29419274b4938274ce7d4f3f8fc392aa7033a0be25bfbf185e846e797c5c8c9e",
+    "system/python/Lib/site-packages/cloudpickle-3.1.3.dist-info/RECORD": "7986ccbc1e042446de81ba4ef63ca27a68ff6519d43a1a6d344ab52e9c882cfe",
+    "system/python/Lib/site-packages/colorama-0.4.6.dist-info/METADATA": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
+    "system/python/Lib/site-packages/colorama-0.4.6.dist-info/RECORD": "eae879b37e909dc5e5183d258d82ae7012240a1e9251a95b768614ac51ed980d",
+    "system/python/Lib/site-packages/coloredlogs-15.0.1.dist-info/METADATA": "1663baba746f35eefb249d945345d88566cc4f3643863eb31a91258c3cac674c",
+    "system/python/Lib/site-packages/coloredlogs-15.0.1.dist-info/RECORD": "d099d345bc9bf51dcc73a2566cd28466621c06efc80982c528eaef1f3aec3c25",
+    "system/python/Lib/site-packages/contourpy-1.2.1.dist-info/METADATA": "d8fdbf9ca8c668f2d29d522efcee0475f0243e189cf6c984d83c3242e07b7a61",
+    "system/python/Lib/site-packages/contourpy-1.2.1.dist-info/RECORD": "f0fb826ca7c69b5223f994b4f9e643c0ecf689a1df3ce201f516e27630aea9f9",
+    "system/python/Lib/site-packages/controlnet_aux-0.0.10.dist-info/METADATA": "274b079eb248c68b629ee95055bcafd5c861cff6c66483cfbe2eba3956f92650",
+    "system/python/Lib/site-packages/controlnet_aux-0.0.10.dist-info/RECORD": "0bedf647f67bb202f017f5997f9cfd77a991f088f9c61324e6030bd7b3349223",
+    "system/python/Lib/site-packages/cssselect2-0.10.1.dist-info/METADATA": "bb65ac3244a599d7bba63168f2ccea5849a4b2b1339568eab0ad933a8a44e475",
+    "system/python/Lib/site-packages/cssselect2-0.10.1.dist-info/RECORD": "bc1f9736848d81e3a12f0bb151db8ac84419d75f6ca7933ab23ce885f52cc89a",
+    "system/python/Lib/site-packages/cycler-0.12.1.dist-info/METADATA": "23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36",
+    "system/python/Lib/site-packages/cycler-0.12.1.dist-info/RECORD": "cc7e94d56e5f6d77f3fc63948b54dccb481f6970595ee8ab6eda43d868e22261",
+    "system/python/Lib/site-packages/deprecation-2.1.0.dist-info/METADATA": "02696153ceadfe541087ce7c8d2319319a6860cea07e79cb48a29ee4380653cf",
+    "system/python/Lib/site-packages/deprecation-2.1.0.dist-info/RECORD": "0f250db72d5db7237e26f672fc126046f34396b15e01d6b9eebe21cef167b0dd",
+    "system/python/Lib/site-packages/diskcache-5.6.3.dist-info/METADATA": "6fc70cff43a3c6666531e6c268e90059fb93ae58aed708163c0ceecab24dbaef",
+    "system/python/Lib/site-packages/diskcache-5.6.3.dist-info/RECORD": "0342dd5f476711f392ca764ccd3188964454610e75c0d2265b969f24700e8d1b",
+    "system/python/Lib/site-packages/einops-0.4.1.dist-info/METADATA": "51d3816b8b628e7c0f248e3c74601226de3e7331d32782cb898e1d7dd4577df2",
+    "system/python/Lib/site-packages/einops-0.4.1.dist-info/RECORD": "1be5c70cf4d97fceded8dfc60d6765a3a17dff10e69ea84b70d14d884f672850",
+    "system/python/Lib/site-packages/exceptiongroup-1.2.2.dist-info/METADATA": "19ad5a03e2ca47b4816786159e0bc4d214612dff63562837f2b2ce1cd82c0e5b",
+    "system/python/Lib/site-packages/exceptiongroup-1.2.2.dist-info/RECORD": "9212e18f5081af6ac0d1d92a83688ee22faa8b05c5ee94ddf388c779698614b1",
+    "system/python/Lib/site-packages/facexlib-0.3.0.dist-info/METADATA": "d3d7803cdb518c9f7204324020321d7079f5dbdfe9dba187818b58467d171ea2",
+    "system/python/Lib/site-packages/facexlib-0.3.0.dist-info/RECORD": "3ab3c521e2db989b3c4bdd8eb5ca2a604e26b768c4f7355034d04fa5cae9e12d",
+    "system/python/Lib/site-packages/fastapi-0.94.0.dist-info/METADATA": "5e992b295f7d3d60a7a05c57bcd58300034440a8964b2be19a7efe070485eda4",
+    "system/python/Lib/site-packages/fastapi-0.94.0.dist-info/RECORD": "a1df74f563d7b2e49d1421ffa122f1ed4bbf94cae9a0b6716cbd87905039b577",
+    "system/python/Lib/site-packages/ffmpy-0.3.2.dist-info/METADATA": "ea49231b9cde706b73b06ab0448c168dab09f29c36561bdae1af6c8836fd3b8e",
+    "system/python/Lib/site-packages/ffmpy-0.3.2.dist-info/RECORD": "785dc90bfd8f722c00ff41c5803c90a1fdd108c2665c663d6c5ba6da7de1a132",
+    "system/python/Lib/site-packages/filelock-3.15.4.dist-info/METADATA": "a2f90ad6c4febd250dcf6e295b5c6fed8ae76bd9e9833e262fe1dcdc6f59df3e",
+    "system/python/Lib/site-packages/filelock-3.15.4.dist-info/RECORD": "2f3825b22d8629581dc9808352ed36d8a15463dd87a519e0ed13443fe6619aa6",
+    "system/python/Lib/site-packages/filterpy-1.4.5.dist-info/METADATA": "6aebc37b4ba9ba7c690674b75641f8e26f100eb2203ca9149b2c9a92608cb93d",
+    "system/python/Lib/site-packages/filterpy-1.4.5.dist-info/RECORD": "edaeb20d6bc86d1f46060b69476aeb229e3d58cd26477ff65fab295731f2a824",
+    "system/python/Lib/site-packages/flatbuffers-24.3.25.dist-info/METADATA": "a3a2f260ef6d26c406bdc6f4a959e9dbd7d96199f9deef1cea79fe39dfeea4d1",
+    "system/python/Lib/site-packages/flatbuffers-24.3.25.dist-info/RECORD": "34670104e84596a48c8c6fa600db66ea3a456312f6dee66ee702fd9af3a55297",
+    "system/python/Lib/site-packages/fonttools-4.53.1.dist-info/METADATA": "2588738da3ff992863185f5d8e5402d52ac8c8ccddc92b5796650cc88ee66acd",
+    "system/python/Lib/site-packages/fonttools-4.53.1.dist-info/RECORD": "0b5a4ca8dbca0d888741835ebb0c9bd2b1c8ba83d7218c4d4b6135378ffba76d",
+    "system/python/Lib/site-packages/frozenlist-1.4.1.dist-info/METADATA": "59d19ac33457fa499892724827d8291a071eacc69b2d802c48a83ad8517cdb9f",
+    "system/python/Lib/site-packages/frozenlist-1.4.1.dist-info/RECORD": "4a94e8c0ad0b9f1f0a6f6070098a501154edddb45b7f39052f8c4df07a622318",
+    "system/python/Lib/site-packages/fsspec-2024.6.1.dist-info/METADATA": "8a3b75e990333cdf4fd3fd40538cdc29d88cd7ca642327f51a4afe2055eb94bc",
+    "system/python/Lib/site-packages/fsspec-2024.6.1.dist-info/RECORD": "27c98c807881dfcb9eb5b3a0bd61e8523bc068fc7cc068faff6710b544d58668",
+    "system/python/Lib/site-packages/ftfy-6.2.0.dist-info/METADATA": "f6169ec9c0234c5333fe009055171c3b2586cfcea910bd89abf418d98c8310f7",
+    "system/python/Lib/site-packages/ftfy-6.2.0.dist-info/RECORD": "aab0cb3a430be64d1b03dc5784eece5320a292e78b27598693a9689c8cb1ea2b",
+    "system/python/Lib/site-packages/fvcore-0.1.5.post20221221.dist-info/METADATA": "53528deed839210ca111c6de8c6d24e6af256706868bd7f8dfbe7a39807e46b7",
+    "system/python/Lib/site-packages/fvcore-0.1.5.post20221221.dist-info/RECORD": "eeafb5bcef1777d1fa2f1a1b4e080ce2b789361c4d7c751c28502e00d7628d6c",
+    "system/python/Lib/site-packages/gitdb-4.0.11.dist-info/METADATA": "ed7de6e0df6b5540f6f87b469159b7a252169372dde66fe5917943cb3b8fbf5e",
+    "system/python/Lib/site-packages/gitdb-4.0.11.dist-info/RECORD": "90ec1908c0b7609d0d4cdd0d1d0cbca77717d039b6e24ce76c6871d682e64311",
+    "system/python/Lib/site-packages/gradio-3.41.2.dist-info/METADATA": "9069fd6e8323a80afa63094638a5e1aff5c0d9ea99075ebc54ac8712d5a31621",
+    "system/python/Lib/site-packages/gradio-3.41.2.dist-info/RECORD": "1229b40aa9aad9a95cba969ecbbc5864ce0c16790e8d63f6745e805101f86c27",
+    "system/python/Lib/site-packages/gradio_client-0.5.0.dist-info/METADATA": "83fc8c6d22a52e3ce6bcce9aefa3d7a33fb69d7d4559859275d123c1ebac8257",
+    "system/python/Lib/site-packages/gradio_client-0.5.0.dist-info/RECORD": "61acd9c731779f723f85a59b00e1d7215d7e6da594501777756a5ec9d073cb80",
+    "system/python/Lib/site-packages/h11-0.12.0.dist-info/METADATA": "fd7fb84d6a960b1489fe60f201b64fcddc47a8fdbdd3fc95bb4f677a524e934e",
+    "system/python/Lib/site-packages/h11-0.12.0.dist-info/RECORD": "fed4e6ba96dbc0f56f9fb9e40fe5e89f5b8eeabd3f7356de9d6095e5b796c4c3",
+    "system/python/Lib/site-packages/httpcore-0.15.0.dist-info/METADATA": "243e5fb3846ac2ca07451baca7b27ffda0a59d135be1729b4165313506e5dc3c",
+    "system/python/Lib/site-packages/httpcore-0.15.0.dist-info/RECORD": "c5b211a9e394ebdf34536a4698104248dcdb39dfa4ec641207e1956d51de93d7",
+    "system/python/Lib/site-packages/httpx-0.24.1.dist-info/METADATA": "641a86306c579e367e529362138997047673b82e25471fe64cf73f47860da224",
+    "system/python/Lib/site-packages/httpx-0.24.1.dist-info/RECORD": "b5fc34ee8affabe061f6198f02a67050dd4bca7341232da5b0e7909a7909f22f",
+    "system/python/Lib/site-packages/huggingface_hub-0.23.5.dist-info/METADATA": "f0f91756bd27de2c1eff10955a54843bbfee157956e0c5d4fa3ff98b269ef4fb",
+    "system/python/Lib/site-packages/huggingface_hub-0.23.5.dist-info/RECORD": "b1c85f06220e8ec8dc5b2dff4ea2038e0d7b7b98b8b279c8c94938e8ad217deb",
+    "system/python/Lib/site-packages/humanfriendly-10.1.dist-info/METADATA": "604dcbb071d978a57d5a808ed4b8ad0a6f04e43b89fc9712d93738c2f48614c6",
+    "system/python/Lib/site-packages/humanfriendly-10.1.dist-info/RECORD": "e87f2ea60d9c66db4fb8eefde72434cc426bc0d254b2dafcb16e42c578025a1a",
+    "system/python/Lib/site-packages/idna-3.7.dist-info/METADATA": "3a2c4293e74a2d990fcbe31fbe23a688fbf02753b62bff2ba82ac58c2feec72e",
+    "system/python/Lib/site-packages/idna-3.7.dist-info/RECORD": "307a260c8e859386cc2cc6f686cbfacb449b2f122626ce262e72f6cf33da0760",
+    "system/python/Lib/site-packages/imageio-2.34.2.dist-info/METADATA": "dc973b73fd3b674ef7de543d8f1bfbed943af595f25bb18ec448bea35d1f984a",
+    "system/python/Lib/site-packages/imageio-2.34.2.dist-info/RECORD": "8aa1bd84cee70301c5a4626d5c02d667df3af4df4216bec8173d579697031179",
+    "system/python/Lib/site-packages/importlib_metadata-9.0.1.dist-info/METADATA": "1a90ba399de022d3528ad996c7a8593422207ccb13d27f062ad005f509e11500",
+    "system/python/Lib/site-packages/importlib_metadata-9.0.1.dist-info/RECORD": "cde1b12f45b812cb943ee718b26c3496b5d94c139fbf8d20d46ec7eb532e8904",
+    "system/python/Lib/site-packages/importlib_resources-6.4.0.dist-info/METADATA": "83878cd8bb8bd0e89971454d0f4ab00c9529136f603afb4edc148f5d36cef459",
+    "system/python/Lib/site-packages/importlib_resources-6.4.0.dist-info/RECORD": "814ef591802add59ceab041b4d06c818813f2a03e4ada684058e2032029ba7db",
+    "system/python/Lib/site-packages/inflection-0.5.1.dist-info/METADATA": "1f384438420dd71287d030fecfd98f276ff8657bbf9989380d50f199c1e20c25",
+    "system/python/Lib/site-packages/inflection-0.5.1.dist-info/RECORD": "4f372db373655303fb654c1fce99b8def2ca1b650dd9d364d8e28c17503f327c",
+    "system/python/Lib/site-packages/insightface-2.1.dist-info/METADATA": "f0f724fd72e91a9ec447116d562ab694881d23ac7e275b1f2233f405d71d3152",
+    "system/python/Lib/site-packages/insightface-2.1.dist-info/RECORD": "410530f493bf9953216323fb24d41321d367c2222be9fe4536d22a63672961dd",
+    "system/python/Lib/site-packages/iopath-0.1.10.dist-info/METADATA": "860fab495f1755f14a43bdc494ad7080e01472b3e023160952203bb4beda9f78",
+    "system/python/Lib/site-packages/iopath-0.1.10.dist-info/RECORD": "3f60b8530b3f87a97fcd9e5d8c8fd7a99f3c8b48ad9d81938b2237bbdb780c45",
+    "system/python/Lib/site-packages/jax-0.4.30.dist-info/METADATA": "97475cc6d16f4bfa22b038492862267d4e2009c27393f947b60713bc8cbd1a4c",
+    "system/python/Lib/site-packages/jax-0.4.30.dist-info/RECORD": "aaecd159e6d1e05b7e9d1d96b5ce945e2a9ee34472877cdf3958c2ae1d35f8cc",
+    "system/python/Lib/site-packages/jaxlib-0.4.30.dist-info/METADATA": "b12f0ea7e82d30d2ff174a953d78db10e535d151d434fc681c8eb6bc89716ab0",
+    "system/python/Lib/site-packages/jaxlib-0.4.30.dist-info/RECORD": "3dc4444fc4fe561f019416bf5a9c0bcded7efd03626824000796377e39ef5dc7",
+    "system/python/Lib/site-packages/jinja2-3.1.4.dist-info/METADATA": "47f6ebce93d0541be919cb26f966ebb60a2d3bbb2e4350f417eaa4853cde11f6",
+    "system/python/Lib/site-packages/jinja2-3.1.4.dist-info/RECORD": "4970d48afdbe62b089aa7878f9d1c9b41e118fa56faa145e505ad9b2e21e9273",
+    "system/python/Lib/site-packages/joblib-1.6.0.dist-info/METADATA": "c5fd6509906c5795fd6724d97bc1709d1f266b78aff92c0156d6cf5ad7c045e3",
+    "system/python/Lib/site-packages/joblib-1.6.0.dist-info/RECORD": "9a2d310f19e38cff06d9d87c0558ddae0278790d695e2752e2a83a2e9788e6ef",
+    "system/python/Lib/site-packages/jsonmerge-1.8.0.dist-info/METADATA": "6f754e87d4188b20c944c2e51ffcee04b69c72bcb97b7e0bc6b72e4d44be4817",
+    "system/python/Lib/site-packages/jsonmerge-1.8.0.dist-info/RECORD": "22fe3fad6a43b6b32b246a8cae11d32c2d781878ce6460941fcc6c7cc640ba13",
+    "system/python/Lib/site-packages/jsonschema-4.23.0.dist-info/METADATA": "1ddf7a8007dd3b4bf946915e4f6e6a8f2a3b3ef8404b2e7a178270dc55144e5a",
+    "system/python/Lib/site-packages/jsonschema-4.23.0.dist-info/RECORD": "5cd958f5cd6204e674f38436a02d0dfda1cd83850cb60b43421706b32ba3bb3c",
+    "system/python/Lib/site-packages/jsonschema_specifications-2023.12.1.dist-info/METADATA": "7e74f19a481a1e62d9d96189d5eac0f05496b509b1d70077b699da971050d82d",
+    "system/python/Lib/site-packages/jsonschema_specifications-2023.12.1.dist-info/RECORD": "fe28defa90a04fcb6414c03b3334831e7f462f21bf0e014253bf15ffbdd95ad6",
+    "system/python/Lib/site-packages/kiwisolver-1.4.5.dist-info/METADATA": "845b99c6ff0fdc62c78adaea06c2c2bcd8f3ff433229a20cc8e62fdcb37d8958",
+    "system/python/Lib/site-packages/kiwisolver-1.4.5.dist-info/RECORD": "414d671a260667889a5ab15cec1cc1ea8a404fdaf0f0e5f3c9d49944ab3d196c",
+    "system/python/Lib/site-packages/kornia-0.6.7.dist-info/METADATA": "ba1b805e3cecc2abfdfa3b30d53e93595541aa597e685d07ea6bdbd9b6bf31d9",
+    "system/python/Lib/site-packages/kornia-0.6.7.dist-info/RECORD": "3dbbccf6d7fd5ac993de1a4f827c4a1fcea514ec612defba7258ecfd677d66c3",
+    "system/python/Lib/site-packages/lark-1.1.2.dist-info/METADATA": "f39096ef368c67fa1871e2df13127647500d1b8c6eb3660f04d0c72cea5ff3f4",
+    "system/python/Lib/site-packages/lark-1.1.2.dist-info/RECORD": "b4027c0bb5eb16f05e32eb27d57d99b8a7e526a5a07fa3d99e03033cdb299c73",
+    "system/python/Lib/site-packages/lazy_loader-0.4.dist-info/METADATA": "c022b48b5a90cbd853aa926dfa84bf24f4e6a6e0f5646ab0fc617c5639f0bbed",
+    "system/python/Lib/site-packages/lazy_loader-0.4.dist-info/RECORD": "69673e3cba6dfe80daae2fbef1ed12690957ba5e37b509de57db33b74213ffab",
+    "system/python/Lib/site-packages/lightning_utilities-0.11.5.dist-info/METADATA": "e4174d8cd775f99e5888a112abbf4598cdff31995c2bbd90f8fbecd9b53d04a4",
+    "system/python/Lib/site-packages/lightning_utilities-0.11.5.dist-info/RECORD": "e20135e9302974aa5e5140d32eee8354cd2a5e7c8f5e02fc8f9569998e83bd04",
+    "system/python/Lib/site-packages/llvmlite-0.43.0.dist-info/METADATA": "dec04243e5e376b9b5d6d598f39df95bd3f5c196cc4a846fdea958d811af9bcc",
+    "system/python/Lib/site-packages/llvmlite-0.43.0.dist-info/RECORD": "c99ecdbe91b30ba855d364b498dbdf910c941a17a4e09313a689c5398796558b",
+    "system/python/Lib/site-packages/lxml-6.2.1.dist-info/METADATA": "26dec9c57b52da44c73cbf7de663022775339661d08bbabcf442206b1ce89702",
+    "system/python/Lib/site-packages/lxml-6.2.1.dist-info/RECORD": "251b78fd9a830f03da3d988655986e6c400244e704cc0b17a03c4607d253329d",
+    "system/python/Lib/site-packages/markdown_it_py-3.0.0.dist-info/METADATA": "d3e90c1382903520863f37d210581073c32151de5c986f8b3b4d3b045937fdfc",
+    "system/python/Lib/site-packages/markdown_it_py-3.0.0.dist-info/RECORD": "1d931420f0b8ef3653ef7559968f301c8acf750a3034ad7b634d3c8593aa0ecf",
+    "system/python/Lib/site-packages/matplotlib-3.9.1.dist-info/METADATA": "5db7feb2c30d2d298937d301f5d740fb4c1618f5de36c46e4de2dfc1c0ce206f",
+    "system/python/Lib/site-packages/matplotlib-3.9.1.dist-info/RECORD": "d3e6443bea2a83b29990f33d674a1cf8b551600d2cf200bc2914e3cd61973471",
+    "system/python/Lib/site-packages/mdurl-0.1.2.dist-info/METADATA": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d",
+    "system/python/Lib/site-packages/mdurl-0.1.2.dist-info/RECORD": "ac75482cb541d9fb7b1aeb97099113d3bf4a81618a25f5361b7434921ea7b484",
+    "system/python/Lib/site-packages/mediapipe-0.10.14.dist-info/METADATA": "e4f047f0d0f704abc06c37c343ccc9e320ed8f6e92362a368d726a7b4fb1afd0",
+    "system/python/Lib/site-packages/mediapipe-0.10.14.dist-info/RECORD": "84dc79394fc8a42f27757afad5db1aa82a3580b162d2c209c28ed4b87a3776fa",
+    "system/python/Lib/site-packages/ml_dtypes-0.4.0.dist-info/METADATA": "efa6747ce9c10bda39b1e48338d256a64160eb90d3453161d6cb7a06f4306cc8",
+    "system/python/Lib/site-packages/ml_dtypes-0.4.0.dist-info/RECORD": "d21b7cb2b289948de330d97a4764e3c1ddfbfd6a909e71f2f269707eb8867e75",
+    "system/python/Lib/site-packages/mpmath-1.3.0.dist-info/METADATA": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406",
+    "system/python/Lib/site-packages/mpmath-1.3.0.dist-info/RECORD": "205c72eaa5058bc221713222d6533b28218df8104321e6fb945137b639a06527",
+    "system/python/Lib/site-packages/multidict-6.0.5.dist-info/METADATA": "87786e544ab46f80a999cfb089411530ec8187e0428da3bed22f604c196a68ad",
+    "system/python/Lib/site-packages/multidict-6.0.5.dist-info/RECORD": "272b1b9a18f68695b83ed624ab0219281ed30634a66c82496f82170dbd6f482e",
+    "system/python/Lib/site-packages/networkx-3.3.dist-info/METADATA": "6107b37969e88571a1d933dd27ca5cd6eb89689d20bbc43aae27ee2714872f50",
+    "system/python/Lib/site-packages/networkx-3.3.dist-info/RECORD": "f6d6aa93a3ac01996c1d2cbcaaefe1bc10fd9ac2449db2a26ee36cc61d206ab1",
+    "system/python/Lib/site-packages/numba-0.60.0.dist-info/METADATA": "572cfbab9cbdac319cd17680a4791b400f5f541c93059b1d1ee81829cf0111d3",
+    "system/python/Lib/site-packages/numba-0.60.0.dist-info/RECORD": "de10eb5997634b28c5740ec588267687dbc3b1cb9076d605c7b361aa537a4831",
+    "system/python/Lib/site-packages/numpy-1.26.2.dist-info/METADATA": "6f386bf1e6c61c7b866b84edd83442fc04313fb831dfd89f682c4cf8e9cfe378",
+    "system/python/Lib/site-packages/numpy-1.26.2.dist-info/RECORD": "398fd5cfce07f461e8bde6f29d4eefed708c645b452bd2256406bc856c8aa32e",
+    "system/python/Lib/site-packages/omegaconf-2.2.3.dist-info/METADATA": "59f13f00157fa685c2c57d9a4caca623674323c65e648193c049e7b43501fc9e",
+    "system/python/Lib/site-packages/omegaconf-2.2.3.dist-info/RECORD": "bfb08178324dfce18218963f6daa926dfa3a0bdbaf4dfdc72eff344ec98701f0",
+    "system/python/Lib/site-packages/onnx-1.17.0.dist-info/METADATA": "8c5ee4eecb1be92bd7d7b781ffd6bf8b707aaafbb6fb5899d0e478470f8bf227",
+    "system/python/Lib/site-packages/onnx-1.17.0.dist-info/RECORD": "42d97f2f38aebb81548ff04cd60b1ba161bce9a06e7c5ad50733bbc0f0a1ae29",
+    "system/python/Lib/site-packages/onnxruntime-1.20.1.dist-info/METADATA": "9a4c0953d7115b5192dd213ca2cf2e9c2ef9c0395d397aa1057b533a7d1bb7b8",
+    "system/python/Lib/site-packages/onnxruntime-1.20.1.dist-info/RECORD": "6b6bbefe9788a9007965ed28d582b30259c91b0a25864e3b3e59b9c23be0f4a7",
+    "system/python/Lib/site-packages/open_clip_torch-2.20.0.dist-info/METADATA": "554d3975d363b1caedd45701c48de790ee493f56476fa423c512a70feeb8c391",
+    "system/python/Lib/site-packages/open_clip_torch-2.20.0.dist-info/RECORD": "d2297c23a4cfb1006667998d7f5c4cb63f7487dc03ecd2520b18cee83e03de48",
+    "system/python/Lib/site-packages/opencv_contrib_python-4.10.0.84.dist-info/METADATA": "5f4c7d397dbc82ca5084cea55543b916aeeb4284995f7d534576089083bf570e",
+    "system/python/Lib/site-packages/opencv_contrib_python-4.10.0.84.dist-info/RECORD": "cdbebfd9f7c17baca3faab4dc572f70759d99d0ef2d4cefc732d6f61945d8685",
+    "system/python/Lib/site-packages/opencv_python-4.10.0.84.dist-info/METADATA": "f4a9683a46779a01e4ffe71cc5c7eba5174348d943baa174fd66aa1fc4000729",
+    "system/python/Lib/site-packages/opencv_python-4.10.0.84.dist-info/RECORD": "2321d79973b2197e5fc352cbb4613ed83f85906fc84239962d39c805d24ebd52",
+    "system/python/Lib/site-packages/opencv_python_headless-4.10.0.84.dist-info/METADATA": "10ebcbe1ad6aacd76b1e28e707be683e4423afbf45b875db51cf86e33969d9c8",
+    "system/python/Lib/site-packages/opencv_python_headless-4.10.0.84.dist-info/RECORD": "2b07fd40b0b3ce294dd5a2eae598091ccfab7dfaa0fd4a6015475a7ca4b57205",
+    "system/python/Lib/site-packages/opt_einsum-3.3.0.dist-info/METADATA": "04b7df404a9019b5005bf28c83a9d9516a68faaf70accd022c805b79c1b7f2a3",
+    "system/python/Lib/site-packages/opt_einsum-3.3.0.dist-info/RECORD": "192ca97b9fb65c53b9b09d0837cb8e198e8a23e75123bb9873fd1ff11480cfdc",
+    "system/python/Lib/site-packages/orjson-3.10.6.dist-info/METADATA": "59298db51a75a86d8f0abfc4b4bd6e271285a1fd2c75046fd2ef372e2f60dc15",
+    "system/python/Lib/site-packages/orjson-3.10.6.dist-info/RECORD": "64f056382a7ef0d7ed3c20d0e18f99ef590590154e4b724db067192e1788ef79",
+    "system/python/Lib/site-packages/packaging-24.1.dist-info/METADATA": "5f7a283b75a709fccd481aea42379f083d4f3801753365922e6b0732042515d9",
+    "system/python/Lib/site-packages/packaging-24.1.dist-info/RECORD": "079d8a9dffe81140300934d38e494a7906808798d18bc3b8c58a41f135f0750a",
+    "system/python/Lib/site-packages/pandas-2.2.2.dist-info/METADATA": "bb325559eb7e7cb0ac333a2ddeb79b998e7870626973b87d033ebdf4acd08ee7",
+    "system/python/Lib/site-packages/pandas-2.2.2.dist-info/RECORD": "fc2ee18d16abd3673e3d372b39fc6cbb90b7193ccdc9fa918ffac330e6aa3cc9",
+    "system/python/Lib/site-packages/piexif-1.1.3.dist-info/METADATA": "6d0df3e880029713a20d86601d04120f0b45f1edcdb6b0f2fa6304591b6d9493",
+    "system/python/Lib/site-packages/piexif-1.1.3.dist-info/RECORD": "ac97991d46054f077c5f14d112a8922cf7c4db3eea4cb5af683cf3b0ec257ea1",
+    "system/python/Lib/site-packages/pillow_avif_plugin-1.4.3.dist-info/METADATA": "57c3833f93847b88bc2858ff1254a54427d8d2e1180a06b28a1bb5bd82abf484",
+    "system/python/Lib/site-packages/pillow_avif_plugin-1.4.3.dist-info/RECORD": "251ae589db4928c70467c7fd0cad4f265ba9ec191ccd64afc506b8061629b125",
+    "system/python/Lib/site-packages/pip-24.1.2.dist-info/METADATA": "3852cb34b5fb47f22df907c6bbff4236b030be683ee5489ec700f3fa40a17dd7",
+    "system/python/Lib/site-packages/pip-24.1.2.dist-info/RECORD": "e1fb30af84fb915dcfc7eacf47d3f751c49ed4269e6238e7cec342cdc1716f69",
+    "system/python/Lib/site-packages/platformdirs-4.12.4.dist-info/METADATA": "2418b715af2d19c99d62ebf721c2e02075f20479ac9c0557a06e119fdbe14a3f",
+    "system/python/Lib/site-packages/platformdirs-4.12.4.dist-info/RECORD": "a3ffc624fb118366ba1693a96c34775f72aed1a3e96ca4b960f93743f72b6a99",
+    "system/python/Lib/site-packages/portalocker-4.4.2.dist-info/METADATA": "b6781e39a9cd00ec4e043d7bb20edf05ea70faf1a66cbe7c74fa09a9df419262",
+    "system/python/Lib/site-packages/portalocker-4.4.2.dist-info/RECORD": "c6166f3e54eda7eba932c3560f7adee243280853984adc37cd281baee8bf278c",
+    "system/python/Lib/site-packages/protobuf-3.20.3.dist-info/METADATA": "5b5dbc7cc1984b58abb8bc419e3cc0f5138a0cd6745f7cf4d5b91c3af3d774a3",
+    "system/python/Lib/site-packages/protobuf-3.20.3.dist-info/RECORD": "faf0335a11e6993e6cd8d39978f1bb7a5ea75f1d485f11e1e04d4c9ce46086ae",
+    "system/python/Lib/site-packages/psutil-5.9.5.dist-info/METADATA": "612932ce0d3ae556043e5e9a609d33777fe6fb88556dd92d0e07cb53270d1db6",
+    "system/python/Lib/site-packages/psutil-5.9.5.dist-info/RECORD": "1b3913831b1309b207bc0ffe0e8aa1ed4ba89fc79a09e120e1840c6c4240d590",
+    "system/python/Lib/site-packages/py_cpuinfo-9.0.0.dist-info/METADATA": "ad115e96f84576861c5e75d760301b81d23143cfe25546b99541e01265379dc1",
+    "system/python/Lib/site-packages/py_cpuinfo-9.0.0.dist-info/RECORD": "8a2e96d58f093eda7a2f6703368f1a5ff0e76e8a2cb1770cb1bf0441c1d03d69",
+    "system/python/Lib/site-packages/pycparser-2.22.dist-info/METADATA": "dd7381f278201f88a3975ec30a352193b83aaa2a0c24ba6b525124c18819bd6f",
+    "system/python/Lib/site-packages/pycparser-2.22.dist-info/RECORD": "8af0546cc3f7d3c87e9a96f825f90da5e0ba7655edcba4b3c862817741a1c642",
+    "system/python/Lib/site-packages/pydantic-1.10.17.dist-info/METADATA": "2f3a621ffac4941026e83251ab19e072f9fabe088bf97af4eb8baba666a49a4b",
+    "system/python/Lib/site-packages/pydantic-1.10.17.dist-info/RECORD": "c6c3eab9b6b16a725b90b06d3fc51c76e39689aa21e3df7e322d8dbd74c8fc26",
+    "system/python/Lib/site-packages/pydub-0.25.1.dist-info/METADATA": "7f433cfd956d6e2628508f5e8d721e274dc9a3d03935b8bed15d5b56ab398989",
+    "system/python/Lib/site-packages/pydub-0.25.1.dist-info/RECORD": "98b9d1f43b56c33adff27f62e04bafeb962d37de5e2e5a24ea4ea080c7ff71db",
+    "system/python/Lib/site-packages/pygments-2.18.0.dist-info/METADATA": "5965623038f71a812e625f6c21b92603bcefd26d07e6c253517512798ef76ecf",
+    "system/python/Lib/site-packages/pygments-2.18.0.dist-info/RECORD": "b4a15e42164a5113cb75ee9d3b0478938a2f4eae55ab11863e5350215aae0c2c",
+    "system/python/Lib/site-packages/pyparsing-3.1.2.dist-info/METADATA": "7e6300f621162f467974075ef7c4346f22be33e27198680f836b63344df29864",
+    "system/python/Lib/site-packages/pyparsing-3.1.2.dist-info/RECORD": "4278ad63a835bffc4eb4717840c6bbb41f6339a77f5cee5051517748a4c1d8c4",
+    "system/python/Lib/site-packages/pyreadline3-3.5.6.dist-info/METADATA": "2f978d86139385f1cfd49f456ac474bec6f61781b08a6e41d09df3f43bc487dc",
+    "system/python/Lib/site-packages/pyreadline3-3.5.6.dist-info/RECORD": "1a90e38d362512a34f7d52137a0cf30017e9715ce22d3c3d6369c17d941b1d04",
+    "system/python/Lib/site-packages/python_dateutil-2.9.0.post0.dist-info/METADATA": "a9d436da322be808332f98d88325998e87cb693a678a9969feb4cfad729a6e93",
+    "system/python/Lib/site-packages/python_dateutil-2.9.0.post0.dist-info/RECORD": "1876f5982b4e1f1137988181f354b10fe2f28886dbe4ee638a96f5ed0e02a70e",
+    "system/python/Lib/site-packages/python_multipart-0.0.9.dist-info/METADATA": "e410ed4bf874a80c545f9e555a2b826fb1598fa59945de7597a61e9cdcb822db",
+    "system/python/Lib/site-packages/python_multipart-0.0.9.dist-info/RECORD": "99729f97f62f5b0aed8deb1c626a2e732585931f688ead4960b520fecb9e3bd8",
+    "system/python/Lib/site-packages/pytorch_lightning-1.9.4.dist-info/METADATA": "b1e897e354ef72b9d3976e22c9500f81b016d3809b69fca9b96d900406e9a483",
+    "system/python/Lib/site-packages/pytorch_lightning-1.9.4.dist-info/RECORD": "7fb506402b4b0c6cc0eb27024b48279255d704f3c1595f136e41017fd78f37c6",
+    "system/python/Lib/site-packages/pytz-2024.1.dist-info/METADATA": "da63b3dd8ce944226dbb48a496b2ac526f1af0198982520bfeaa8686176e3c99",
+    "system/python/Lib/site-packages/pytz-2024.1.dist-info/RECORD": "fe943d35edc671a522201ffa918e1a0702459a9c947ca7b5c06e266a23c6b872",
+    "system/python/Lib/site-packages/pywavelets-1.6.0.dist-info/METADATA": "646ed7a50294fbf61733f2364fc3bf999ea6c2c7104fbe0ffe15ace4eb30dd49",
+    "system/python/Lib/site-packages/pywavelets-1.6.0.dist-info/RECORD": "fdce252a9073e44113e0d98e12c0511f22cf5b86d437ee9026e6c40c0af89467",
+    "system/python/Lib/site-packages/referencing-0.35.1.dist-info/METADATA": "b5549fb75693ebdcaad430f528777ea1f0e068f2cd52bd80c1c6bc0e425bfb32",
+    "system/python/Lib/site-packages/referencing-0.35.1.dist-info/RECORD": "3ecfd0093646d23c8dcec2d4890162adba22afcce9e47a74a3beeb9548cce6c5",
+    "system/python/Lib/site-packages/regex-2024.5.15.dist-info/METADATA": "834cb7e6df6c9d7270fce112d8339b4fc0ba6851ca85954f50ac06516dde532d",
+    "system/python/Lib/site-packages/regex-2024.5.15.dist-info/RECORD": "2ffd5bf157ba5e03762eb79d6ef52217396b4cae8e8a7a91be4ea8b295dbfad0",
+    "system/python/Lib/site-packages/reportlab-5.1.0.dist-info/METADATA": "86667f600392d769e71fa5922887c9b1366f2393aced8bea31e72542088a9cca",
+    "system/python/Lib/site-packages/reportlab-5.1.0.dist-info/RECORD": "75d8d20ec67b650e1965a54501b3b0c09df9462b465d4e82d1093f7a3a096e09",
+    "system/python/Lib/site-packages/requests-2.32.3.dist-info/METADATA": "658ee8454c1e2e76fb8c2127116f61156b3b22941b3559c00389dca70038581a",
+    "system/python/Lib/site-packages/requests-2.32.3.dist-info/RECORD": "1d9c337cb2a9d2570d76e3d8d9d6ca5e1400b0b6a0075d394c0ba3fe2e7f1631",
+    "system/python/Lib/site-packages/resize_right-0.0.2.dist-info/METADATA": "c05d6d48f90e5f3c24e6fcfacfde809526237619c190275024263c10cd683c61",
+    "system/python/Lib/site-packages/resize_right-0.0.2.dist-info/RECORD": "690f2dd0c8753b7371efee235192b0ca8902ca9d341fb6a69da77a473a947fdb",
+    "system/python/Lib/site-packages/rich-13.7.1.dist-info/METADATA": "386235ff819ac82546f78971c8ab90f7f2c9cf7b5252081069dda8d33e9e5566",
+    "system/python/Lib/site-packages/rich-13.7.1.dist-info/RECORD": "812f897bd63aba2f671c25fe200f3651bc616cfc4ee2c778c014f416f3181aa1",
+    "system/python/Lib/site-packages/rpds_py-0.19.0.dist-info/METADATA": "130624b76493c494d9bdab4b6ff969fe619390a26599bae61e6df72dca717388",
+    "system/python/Lib/site-packages/rpds_py-0.19.0.dist-info/RECORD": "f1101eeb0c69c60b27dda20b4890b6be36a24933738b1a46862871f1a67ef655",
+    "system/python/Lib/site-packages/safetensors-0.4.2.dist-info/METADATA": "eb3306a4422e7e5d44d5ee5f9356d1c1f2b3f82ccbebf5b4361bc27ba28554d3",
+    "system/python/Lib/site-packages/safetensors-0.4.2.dist-info/RECORD": "53c743ad29e58530fb6e1fd98d19c8a7af89cff8a59aed839e0294796e323b33",
+    "system/python/Lib/site-packages/scikit_image-0.21.0.dist-info/METADATA": "cddf63252a633014640d02ce6ce5fa376251d2474f64ba7ba03ab2a08bdd033a",
+    "system/python/Lib/site-packages/scikit_image-0.21.0.dist-info/RECORD": "281165be78eeff1eb3f354f8856f557759cb830dcf49967f373ae9f9c06f2be8",
+    "system/python/Lib/site-packages/scikit_learn-1.5.2.dist-info/METADATA": "486833d77aa752cb0e5dfa4fccb0ccfd92e3647f35a80307b1ed923efe650c86",
+    "system/python/Lib/site-packages/scikit_learn-1.5.2.dist-info/RECORD": "188961658ba7430137d781b8cc25afba8ad17ec5b51bf71422906e93f039d2d5",
+    "system/python/Lib/site-packages/scipy-1.14.0.dist-info/METADATA": "cdc41437ae03d7e755c53feda8a94fe878eb8a617264c0932ca5544ac0bb22b0",
+    "system/python/Lib/site-packages/scipy-1.14.0.dist-info/RECORD": "9394f24b211691280b6c60dca155327ea10e50bda584d14f81af9c52d0ab4448",
+    "system/python/Lib/site-packages/seaborn-0.13.2.dist-info/METADATA": "98cfe2b7a5004466cdd5c7c8ccf016ebdcfa0337fc177ea7aad27f527c53fc96",
+    "system/python/Lib/site-packages/seaborn-0.13.2.dist-info/RECORD": "86ae0a9eaee8705b4d6fd1ea3b509765e39422f713c2c71b3140397aa3838096",
+    "system/python/Lib/site-packages/semantic_version-2.10.0.dist-info/METADATA": "7414d469a569046b6a246bfb1f105aab1b7abfdc32a95253f15432ea30159aa6",
+    "system/python/Lib/site-packages/semantic_version-2.10.0.dist-info/RECORD": "336618809a0fa142005deee1ce5778a7652b7f1f379596ede62c39f913cdbb16",
+    "system/python/Lib/site-packages/sentencepiece-0.2.0.dist-info/METADATA": "facd3956eac162f05207e2f575f592b7546bcdbb2b918e2d4e67ed941da03f16",
+    "system/python/Lib/site-packages/sentencepiece-0.2.0.dist-info/RECORD": "92fa4bd672b22a2057f46050d5b0d4e0914f6b27d705ee63afe5eaaf99aa773d",
+    "system/python/Lib/site-packages/setuptools-69.5.1.dist-info/METADATA": "dd1e1121e3fe31f74445b21f8c56ca37c259c8a2e215fae8910870f2f102cc66",
+    "system/python/Lib/site-packages/setuptools-69.5.1.dist-info/RECORD": "fb7568bad5884a58b8a93207a8e8aa646be57dac831f7b0dfe368ca72f06d74f",
+    "system/python/Lib/site-packages/six-1.16.0.dist-info/METADATA": "5507062050801267d9725efb139ae23c2378bf64c8b1cfeab5a7278f12872682",
+    "system/python/Lib/site-packages/six-1.16.0.dist-info/RECORD": "66690235aabb2d4806bf3ccc5eefd08a238fa54670d693524f433f1f1cddc2c9",
+    "system/python/Lib/site-packages/smmap-5.0.1.dist-info/METADATA": "a0b91ca3a35de57518df983a10449d9cf9247acb43577928df99e57a4d90a25d",
+    "system/python/Lib/site-packages/smmap-5.0.1.dist-info/RECORD": "fe54d9fea8057bacdc38e53546e4aba8c652d08e4a4ec63bef94d1f57b5aba5c",
+    "system/python/Lib/site-packages/sniffio-1.3.1.dist-info/METADATA": "0b318b57098edeccf585e60a889a6b6a7b5c4086f3a9aa62eff76a1d3cee12d9",
+    "system/python/Lib/site-packages/sniffio-1.3.1.dist-info/RECORD": "82050841c0e47373f99494e77ca03c0c4962bfa02465d80b8e98642236983f98",
+    "system/python/Lib/site-packages/sounddevice-0.4.7.dist-info/METADATA": "545573f46822788ab8ce0ec97a399740bce405ad7e55217abb44d9618705a64d",
+    "system/python/Lib/site-packages/sounddevice-0.4.7.dist-info/RECORD": "455ef4ea548aa69abdb6764a845b796ce674b493f74047e41ba2e25ad9351524",
+    "system/python/Lib/site-packages/spandrel-0.1.6.dist-info/METADATA": "2621b468548ffdc260e475f46923e933e0cfbfa1829be543fb9ef04172e66d76",
+    "system/python/Lib/site-packages/spandrel-0.1.6.dist-info/RECORD": "647ee18d6034380f6ca257242d64ef5c2da4b8930dd7c9d332c4b513f1d2fe85",
+    "system/python/Lib/site-packages/starlette-0.26.1.dist-info/METADATA": "c6fd3bab545130c22d91089e4b7afabfe61e80c692666b0aa67301a7e3821284",
+    "system/python/Lib/site-packages/starlette-0.26.1.dist-info/RECORD": "1dcc55c612ad4971065078c02cd4013bf1925e394cb1b7658e93cec759971ea1",
+    "system/python/Lib/site-packages/svglib-1.5.1.dist-info/METADATA": "3abb782b85b9cd5f3d116e427c2b60c25d6d6cc7a24692c03919b1066202b38e",
+    "system/python/Lib/site-packages/svglib-1.5.1.dist-info/RECORD": "76885658d7e6d93bfcdcbb81b7fba1ceba3b82635d760d377943178fc42ee01a",
+    "system/python/Lib/site-packages/sympy-1.13.0.dist-info/METADATA": "97655cfed63ab2953f7a80bcada8d4db3fb91cdb3756dd225746b77ca8024861",
+    "system/python/Lib/site-packages/sympy-1.13.0.dist-info/RECORD": "ccdcfbc47f5ead7b257efc43e23a1b88b1fe3502a96cec11dd49bfa23bb5fe50",
+    "system/python/Lib/site-packages/tabulate-0.10.0.dist-info/METADATA": "38dfc6db689745ff4c3890b3c30ef7e5d0b156fdbeeb765b9027fd917043d84b",
+    "system/python/Lib/site-packages/tabulate-0.10.0.dist-info/RECORD": "6e80bfb9606dadc00c3c6ee8c85d46c04a542619224523dc006abda7365ec3d4",
+    "system/python/Lib/site-packages/termcolor-3.3.0.dist-info/METADATA": "880aeaba6300677d4ecc022fb63f8adcd57a753b6fd2b5ec17841f722f910196",
+    "system/python/Lib/site-packages/termcolor-3.3.0.dist-info/RECORD": "dd371542c42479efec83df709b5350b73a0bdb8fc07ffe007044e56fe02c28fd",
+    "system/python/Lib/site-packages/threadpoolctl-3.8.0.dist-info/METADATA": "029ce653dcfe225efdebe95d40c6539948bb7048d15de74bb8d9899c88a3de4f",
+    "system/python/Lib/site-packages/threadpoolctl-3.8.0.dist-info/RECORD": "85b42adb629d77400b05d9d502fda702a79ea69b95346283d9757cac3c0ebd13",
+    "system/python/Lib/site-packages/tifffile-2024.7.2.dist-info/METADATA": "fff00a833b9f09f480da3c5f43cc38507514128f7efb8bac192668a8f9d13bdd",
+    "system/python/Lib/site-packages/tifffile-2024.7.2.dist-info/RECORD": "f79cd6d5be4cef3f3de204504fa5f6b3145debf6855352c521062a97e88b0a88",
+    "system/python/Lib/site-packages/timm-0.9.5.dist-info/METADATA": "81c3265ec215de0ac36458d3cfe612a35e3e29dfee1da83b25c348316e26d8e2",
+    "system/python/Lib/site-packages/timm-0.9.5.dist-info/RECORD": "b6e1aa35cf749a8863b97223f23f76cf54625ba28a546c8e3effe1ff524ca98d",
+    "system/python/Lib/site-packages/tinycss2-1.5.1.dist-info/METADATA": "97a184ce0b479d613e7bb4bbc693067ae4c04e5665fd78e8381252f855bcab59",
+    "system/python/Lib/site-packages/tinycss2-1.5.1.dist-info/RECORD": "994b5d49f0b74ea46112d5dcb2d1297c79a4d5ffbb138e95beb3ce023fa7fd9e",
+    "system/python/Lib/site-packages/tokenizers-0.13.3.dist-info/METADATA": "c69eaeb3833cbcfb42ed9312b2c6add6a8b6ab8177b360bda4a46377a9a62217",
+    "system/python/Lib/site-packages/tokenizers-0.13.3.dist-info/RECORD": "1dec1712fd1860b203a92a30c6bedcb53a4a551545ca8385fab55a54030fbb7b",
+    "system/python/Lib/site-packages/tomesd-0.1.3.dist-info/METADATA": "027193b72a5ee01584931ffccf1f8a61fd4870bf3ba5d75a2c0fb481da410635",
+    "system/python/Lib/site-packages/tomesd-0.1.3.dist-info/RECORD": "3c59643353bfb8852f6196eced68577093720eac3783def1357c5ed15a974e88",
+    "system/python/Lib/site-packages/tomli-2.5.0.dist-info/METADATA": "91899b0158243d859ca66a875d693bc98c2d979a52854b70d1ee0699f22b5d76",
+    "system/python/Lib/site-packages/tomli-2.5.0.dist-info/RECORD": "f7aa6ac753c285d76eed71ba65e7a47fd18636c311e073df8dfd8f73b3d9ce2b",
+    "system/python/Lib/site-packages/toolz-0.12.1.dist-info/METADATA": "8ae7a313a29e577c7a740bf365a26871ab868d290c70692518e0aeb31695a583",
+    "system/python/Lib/site-packages/toolz-0.12.1.dist-info/RECORD": "411c90751b3c686cb551da19fe988cb366a2fd3c20659929c91f414f76726d5d",
+    "system/python/Lib/site-packages/torch-2.1.2+cu121.dist-info/METADATA": "c59104c204345acc7cc5ccf147153ed3981540f5b106b4f42ea0364d247461f8",
+    "system/python/Lib/site-packages/torch-2.1.2+cu121.dist-info/RECORD": "a3366bdc5c105ccbe97f1e792ce74b2d48e7e75b62a04322a496b92061500dae",
+    "system/python/Lib/site-packages/torchdiffeq-0.2.3.dist-info/METADATA": "4fe3eb2270b312179f892705bf39a6119f31558ea5397306ea4f675df3f48cff",
+    "system/python/Lib/site-packages/torchdiffeq-0.2.3.dist-info/RECORD": "d390f748077c840c59a79bf13965ebacf3580594fb75d81754bd792b97b6c704",
+    "system/python/Lib/site-packages/torchmetrics-1.4.0.post0.dist-info/METADATA": "6ad04ae6a68690ac3906eb4ca31c9cad6bd12182554c4087fe03d3ae3b6fd6ed",
+    "system/python/Lib/site-packages/torchmetrics-1.4.0.post0.dist-info/RECORD": "45125f78d98621925fa4617e0aee346f897182ec22368c6d8bfc534049c0939b",
+    "system/python/Lib/site-packages/torchsde-0.2.6.dist-info/METADATA": "07c6420d208308af6ca8c02d36d6143c8966d49c521f58f320f93a1e0e7a7b8d",
+    "system/python/Lib/site-packages/torchsde-0.2.6.dist-info/RECORD": "d14d170263ac44d8d40781165e0b84e820ed53fa7f2b5b8c059e5885d4ab8565",
+    "system/python/Lib/site-packages/torchvision-0.16.2+cu121.dist-info/METADATA": "9fbd6f81f744e32cad0b96d78852b35c8b3b6200c9f9ff742300ff06ef17f10b",
+    "system/python/Lib/site-packages/torchvision-0.16.2+cu121.dist-info/RECORD": "ed84174bfa7238c025fc112c3787527f0abbb42a71b415ab05648d7eb8b8a619",
+    "system/python/Lib/site-packages/tqdm-4.66.4.dist-info/METADATA": "2ca8c7ec90d831bf4a647fc352c4735a780c3c930bd8210d782709cc1ae975ff",
+    "system/python/Lib/site-packages/tqdm-4.66.4.dist-info/RECORD": "2ff6415a9c0009acf05ccb914338fbedeb58e1cb475ea726fb3c16acc3640d93",
+    "system/python/Lib/site-packages/trampoline-0.1.2.dist-info/METADATA": "50538036430f2de46e94fa5aed3d8b1c4c5876483b9e5576accd558053972865",
+    "system/python/Lib/site-packages/trampoline-0.1.2.dist-info/RECORD": "c7051556d8535884aa33e9f45057dd67a8055a9bc900f444d5968e3c399ebd5a",
+    "system/python/Lib/site-packages/transformers-4.30.2.dist-info/METADATA": "2e7a530231f5ef49ca9d5db123cb2be8d033a390750516e4252d81ee4079f6c0",
+    "system/python/Lib/site-packages/transformers-4.30.2.dist-info/RECORD": "a6dc8c9546e42d12c141bf87fe40b54ca77bcaab1e004466f270719e2da1b2fd",
+    "system/python/Lib/site-packages/typing_extensions-4.12.2.dist-info/METADATA": "05e51021af1c9d86eb8d6c7e37c4cece733d5065b91a6d8389c5690ed440f16d",
+    "system/python/Lib/site-packages/typing_extensions-4.12.2.dist-info/RECORD": "d9b56970bab35d5b960348c2cd9c67a29b46ba3c43b36eaaf5344ef715b79e78",
+    "system/python/Lib/site-packages/tzdata-2024.1.dist-info/METADATA": "a295aa313536406463872df7eeec682015cdafce10704c7c23dfa28ac3eac660",
+    "system/python/Lib/site-packages/tzdata-2024.1.dist-info/RECORD": "21a34c163d0ca9b781d43242211f9649b70f4328b1aa808b95adcf1e80fb95ac",
+    "system/python/Lib/site-packages/ultralytics-8.2.64.dist-info/METADATA": "fd712ef5747b54ccf64675ae0cf6f6eff8c978b1c3d41273a1a5082714c5a142",
+    "system/python/Lib/site-packages/ultralytics-8.2.64.dist-info/RECORD": "7767339e0bb93390b5d5e3aad4c2762416917b2c73287f8f6f97e81fa2a60f5d",
+    "system/python/Lib/site-packages/ultralytics_thop-2.0.0.dist-info/METADATA": "25db2b18bc4675fa93d719d9b266b3e5e8d27091b900b9535631388cdab0c50b",
+    "system/python/Lib/site-packages/ultralytics_thop-2.0.0.dist-info/RECORD": "d74bde0b2da9c5ff3d6d037250c5167e99f6a6de9ad596062feeb71587e98e61",
+    "system/python/Lib/site-packages/urllib3-2.2.2.dist-info/METADATA": "d6516612ed8a4abbd3bb38c37ff510c61377866e5d1e852851ef225f45e92b6d",
+    "system/python/Lib/site-packages/urllib3-2.2.2.dist-info/RECORD": "07021379b961c6dd8c631ed066fd6dc1b07a1f7b374024e4482fd02ec80363a9",
+    "system/python/Lib/site-packages/uvicorn-0.30.1.dist-info/METADATA": "c7e19ab5005dfa8e6cdbfc4363f7c1f079416de8a31d84de4e3ffe7c443da84d",
+    "system/python/Lib/site-packages/uvicorn-0.30.1.dist-info/RECORD": "97405710535b75a4879e964b323a2564b6664f421008efe9661a1c3a44892d6a",
+    "system/python/Lib/site-packages/wcwidth-0.2.13.dist-info/METADATA": "c01b3600bb9b9f49137611050d7735819054ff37f8ae57cd82fd584b4da3ccb4",
+    "system/python/Lib/site-packages/wcwidth-0.2.13.dist-info/RECORD": "6e807f44f63d3100b6eaa5f6e59a42f1bc57e69c63594e0cc6d4c2bfeeced7c8",
+    "system/python/Lib/site-packages/webencodings-0.6.1.dist-info/METADATA": "3d9819d1209e5b56d4c6315efca7d5ca452ba7e55d4c3617ec63555c099bfb70",
+    "system/python/Lib/site-packages/webencodings-0.6.1.dist-info/RECORD": "2b044d4f405daab64776f530a4f0769ff29bf8b72d3b58842bf58da6f3ec40c0",
+    "system/python/Lib/site-packages/websockets-11.0.3.dist-info/METADATA": "79d494805e60aad4e4e4d523d8e1a84dc60743a6a42a3be1d65e18e5c919ed7c",
+    "system/python/Lib/site-packages/websockets-11.0.3.dist-info/RECORD": "d60a0cd1440f96720bf9d08f203bc54e050fcfbf1900779155f48886c178d2a3",
+    "system/python/Lib/site-packages/wheel-0.43.0.dist-info/METADATA": "59bac22b00a59d3e5608a56b8cf8efc43831a36b72792ee4389c9cd4669c7841",
+    "system/python/Lib/site-packages/wheel-0.43.0.dist-info/RECORD": "5a4d72d9cfc4fc9b36cc66979ac74c21a5d27c8b569ae95da5f47b5d2114c50a",
+    "system/python/Lib/site-packages/xformers-0.0.23.post1.dist-info/METADATA": "286dc8f28119f2640e835dfd81861d71be071e69e10f6864f126c6387475e8ce",
+    "system/python/Lib/site-packages/xformers-0.0.23.post1.dist-info/RECORD": "ca210884497ac447ec8e416ec8f8b1e69977fb639b12b475ab5838e8faa9c539",
+    "system/python/Lib/site-packages/yacs-0.1.8.dist-info/METADATA": "247fc386c844cfbe17a39f9115b8eeb852f18190aa209fe9953685eeb2d5a3b3",
+    "system/python/Lib/site-packages/yacs-0.1.8.dist-info/RECORD": "ec914b0d2fdb1fc9e689e38200a92324a93238392600e144c24f331178660e9c",
+    "system/python/Lib/site-packages/yapf-0.43.0.dist-info/METADATA": "b5a571db83a30e818340987e1adfc68022877c1211ccb95740f48d24d400f5e4",
+    "system/python/Lib/site-packages/yapf-0.43.0.dist-info/RECORD": "dce1cda9d177d6465ca7247b807172064516501a5957abc481b1fcb4a5f736d9",
+    "system/python/Lib/site-packages/yarl-1.9.4.dist-info/METADATA": "9e5ef445b915fdc32007b0ff9d1f7029fed4054e2aa7e3580feb66de53b3b1ed",
+    "system/python/Lib/site-packages/yarl-1.9.4.dist-info/RECORD": "9c851dabb4f548ce72a04c2fd9487629d848a5051771a086e1b759f3f8e174e5",
+    "system/python/Lib/site-packages/zipp-4.1.2.dist-info/METADATA": "f84611a1ae509959f8a60875c24ff61793a67ca575cb5fdfa98076d3531bdbf9",
+    "system/python/Lib/site-packages/zipp-4.1.2.dist-info/RECORD": "cf1287c82fa920904ce836b34ca10b20e093acf55aeb1d6c25db5e87e370f100",
+    "system/python/python.exe": "32ce1d2650ea8b9d394f5b8f94677d27888dccdc3713365bf903a8c465c9d776",
+    "webui/extensions-builtin/Lora/extra_networks_lora.py": "c4eb215484df5b47638c0d5e871c78d8190af7b2d3fa1d416ea8c1f2d441c71b",
+    "webui/extensions-builtin/Lora/lora.py": "444e6a40aea3e184599847c71f79e0daeb7207c26524819af2988a45f49956ea",
+    "webui/extensions-builtin/Lora/lora_logger.py": "ab682ac60c1f28caaf399d4f0ce7f66ea23896df64613f8391ea332d82932516",
+    "webui/extensions-builtin/Lora/lora_patches.py": "a44427eb6198e43437d381e18b4287fd382062ed91dd13a945d08af9a05160b1",
+    "webui/extensions-builtin/Lora/lyco_helpers.py": "cb5dc7f8708eccafd7d44e94042a992875dd80a4ed58d53af0a3fa5cccb22166",
+    "webui/extensions-builtin/Lora/network.py": "42f17031e2caac10e98ec9948b7b05250c6caad2ce927f1d47c8b29da0df0d45",
+    "webui/extensions-builtin/Lora/network_full.py": "4ecb441de4eefe7485f52d42a68b80c2a678eba96c20c03c1d0493e706755494",
+    "webui/extensions-builtin/Lora/network_glora.py": "e96a5ad7e7f33736f45864c09a07ce37e94f502d20a76853ed86411230197d26",
+    "webui/extensions-builtin/Lora/network_hada.py": "6f651891f1605a7a9fd4fdb8799c0c7f6246f5fbb8cbb6caa107171b21902153",
+    "webui/extensions-builtin/Lora/network_ia3.py": "a6e324941d36fcbd297ed175519b6b3ac66c7f5c21f9eb9c3bb22b9f0b8fb432",
+    "webui/extensions-builtin/Lora/network_lokr.py": "63db7153681b8eb3f818ad05b21ba57b67f9db025d15bc004dc7c53e48850e73",
+    "webui/extensions-builtin/Lora/network_lora.py": "d0d4ea0cbf2bc34c5cc4a639f2c6b52a4895cc076c2c908152ef3cfc2e3b9981",
+    "webui/extensions-builtin/Lora/network_norm.py": "bacd0243f41a97a978e33b0335330468ea181eec5c2bbfc220697fe48dee441c",
+    "webui/extensions-builtin/Lora/network_oft.py": "ad6c2cc65f17fc3d8c93dccceb60311059ace2208dfcc1796302b086e9884a2a",
+    "webui/extensions-builtin/Lora/networks.py": "ce16c70894c9665a8a27d532bdca51b1c971e76b3026f5635a59de5df50fc6d5",
+    "webui/extensions-builtin/Lora/preload.py": "7149819913070d6cfb039c07dc08fefa94370730ac64eb1959887a460bec1147",
+    "webui/extensions-builtin/Lora/scripts/lora_script.py": "668d5ce31da6cad8e98cbf8fa5bd19a8c5c5d274ea861923c4a9ddfc8efc9b27",
+    "webui/extensions-builtin/Lora/ui_edit_user_metadata.py": "8fd87f3de84d49be58dbe339c18453964c820d55f0d858cce286b71759cd4c42",
+    "webui/extensions-builtin/Lora/ui_extra_networks_lora.py": "7af0d757dca665b170f8de670e219b9ddf19fa9c70697b31226be9c78937c37e",
+    "webui/modules/Roboto-Regular.ttf": "797e35f7f5d6020a5c6ea13b42ecd668bcfb3bbc4baa0e74773527e5b6cb3174",
+    "webui/modules/api/api.py": "59afae552583d128282e7e2d22d739604453978364a3580985e348e6489e75c1",
+    "webui/modules/api/models.py": "82927877f3cf881009c41b33b267f3b9688c5d041c09174b148245f73701b901",
+    "webui/modules/cache.py": "218793cdf2a478089a05e37c4cc16b525ad11c211b4f119f24aa75475108786b",
+    "webui/modules/call_queue.py": "ff8f8e08175ee2cb0caf6f3d16726a395d09f5f22464a11f57e615558fe39c0a",
+    "webui/modules/cmd_args.py": "06af98b8209adf0a51f9998ff27df238ce209d451f0878b8330ac41a1d351408",
+    "webui/modules/codeformer_model.py": "37344ea5b15d78d267c350809d93817609dea66d771ab0c84db75e780c13f7c3",
+    "webui/modules/config_states.py": "151e6259ef023b7004b52a56ae35f85a098685d75e39b126ccb818202662f2f3",
+    "webui/modules/dat_model.py": "5a1352fc3bf6308eaccd7046519dc568c9eebd40068c8701b526a61d27f96923",
+    "webui/modules/deepbooru.py": "5c3745b40e85a301d59dd743319ade88d518b00814f18591e40222fef99e6b96",
+    "webui/modules/deepbooru_model.py": "67f6f274c8598cdcd465c75ef976a5b145530b70b0aab35e2adf2ec32db2d07c",
+    "webui/modules/devices.py": "b9512de3f06af6c4dfb93f9a5e9c726b2a9a691b40ddae7be4222f442f68db0d",
+    "webui/modules/errors.py": "9b1e60f8739e8a30bd147fa5254201996bee0acd66bd7be70d7e11da39072d83",
+    "webui/modules/esrgan_model.py": "2101e5e034bd4654ee1635d597fad8ef1242a0eff8a1618ffc9005bc10ce4f6a",
+    "webui/modules/extensions.py": "c9683f0bdc3721592a5c779e358fcf4023bdad14b7fa79e15a84a31c0d46a1f3",
+    "webui/modules/extra_networks.py": "437ae9fda77131addbfb2f375a46f6f818a841c3ac45edd41982f5817ce1e69d",
+    "webui/modules/extra_networks_hypernet.py": "3a45197d40eb61d2b9c77596c3d69a317e8cd7b054780ba3e107a7dd2213b5a3",
+    "webui/modules/extras.py": "01e0ca0f6c275b603ee76ae9c590e511cecbcf1acf47a6bbfd63dfb6e4d77754",
+    "webui/modules/face_restoration.py": "728e1cf57a378c7a3a2e39baeb3a1e9f6d5d2d313158f8f2e2c719b2b3d6220c",
+    "webui/modules/face_restoration_utils.py": "eeee4a814c4f23efc629feda33ffde2890d1bd78b74ccbfb81c4bde4afc7837f",
+    "webui/modules/fifo_lock.py": "fda55cad7d7256ddabfc91dd818aff2c37b98af0fc6614d796c110bd699df8d3",
+    "webui/modules/gfpgan_model.py": "bfccd1b64411178eafa4c15581c1689510d3828b302ab7882912b442e2287068",
+    "webui/modules/gitpython_hack.py": "c9021c17fda7a58b36d637f3a1c9f40e85dbec8f13f4a7fa4a57730bbb9bdbf3",
+    "webui/modules/gradio_extensons.py": "1dd04f9a0edd119e9de8d40e60c061b76947aa4424b214c1d1f54e928610a038",
+    "webui/modules/hashes.py": "fd33a64ade5b4f2e97069586a75d335632c790265231826556711cd3af52bd8f",
+    "webui/modules/hat_model.py": "75162d6ff0e0e404fa07b06dc374f087c0b5cb119236236de82a00e5c41b0ba9",
+    "webui/modules/hypernetworks/hypernetwork.py": "e45854bd773463994492963b5a563d72682b678a738cbb3cc51124609a73ca51",
+    "webui/modules/hypernetworks/ui.py": "4f0461e5ca7a0eaeab121fc72f8f4039929bc5ccbc41b223e0d6669b90caa12e",
+    "webui/modules/images.py": "4ecdd73ed19c66a33c5778cd8626ec0cec212e6b5fd41ee583828a02933c3dc2",
+    "webui/modules/img2img.py": "22fd1b98ca252ae19c158157dc82afe4b6827c2ab692b551afe028f58404dbdb",
+    "webui/modules/import_hook.py": "438043a928538507f46526338e489f0d70382257b7529df3c33d7a273af479b6",
+    "webui/modules/infotext_utils.py": "e5c7c1804d9a0c55719ba6a34ccea8b769b23640aa61348534b67f29c08c1012",
+    "webui/modules/infotext_versions.py": "eb7937cd7dae53b55bd17b73e3f4037ac057021868fd30d38a25bbc005dd2273",
+    "webui/modules/initialize.py": "b3c04023af9073c180a67880013756f744338886278e4c7db6a366bd9023fdfa",
+    "webui/modules/initialize_util.py": "00a7a1208ea654e6e2ccbc198c126a20e5b7daa6f5a85daa160309ffa0ab021e",
+    "webui/modules/interrogate.py": "d13f53f50d68856b00db449363cfd9b736a64ad2b6568b87105fa62ad23a4591",
+    "webui/modules/launch_utils.py": "477ed287e7f826d4df8c1fa599f622c2794b633f518843caa88499bf22b814da",
+    "webui/modules/localization.py": "927e8b81863f681c9e32cf0bcbd78f03e5afb403f785a6b026a93ed43c928d95",
+    "webui/modules/logging_config.py": "89b3d1e08d7bb2891496fc2909e15fa8765887858da7f25867788e1f5afb4ae0",
+    "webui/modules/lowvram.py": "eaa3852cefc9742222985e790c6cf43967b8b1772df76f5797256e81e9407c2a",
+    "webui/modules/mac_specific.py": "0f8fc9d03117c0d1edfc3a6e1ad40a626851ecf9ed243f9ba990e8a51f563e4e",
+    "webui/modules/masking.py": "a038b510f02d56b17be97768d0531fb550c726d2e9eddb64ba66cbb5b57c4285",
+    "webui/modules/memmon.py": "b0bcd777dccaa0fcb24c0611259cca08823823341ba2457fe67bcad71789df55",
+    "webui/modules/modelloader.py": "2d3dfbea076306f8dfadb8570ce782a44a0789ef1615552b19feae95b7b255e5",
+    "webui/modules/models/diffusion/ddpm_edit.py": "5d8d009aa77e8ae9072f7099da01eb4254b2900002eb3fc203940947a8c6a8c8",
+    "webui/modules/models/diffusion/uni_pc/__init__.py": "15b7a62c23e67ff58027af025ac4e660609b76e2124489c30aec35806e46c29a",
+    "webui/modules/models/diffusion/uni_pc/sampler.py": "6eb43a7b085950c28a227c4a80e6574157fe0c147b9d998795396ec49459918b",
+    "webui/modules/models/diffusion/uni_pc/uni_pc.py": "1dfdbadbd341609d2d576377af347848fb4868d578081c41c531b40ceb1173d1",
+    "webui/modules/ngrok.py": "faafc5200823e03fb16794c748a9413f151eed1c38188c613a04ad17640480d4",
+    "webui/modules/npu_specific.py": "9a690da11c0e870d1a7f472652d19ebe1f68a22e512a6d8b88c6ecc7d391830b",
+    "webui/modules/options.py": "63f2e1e7f903664bbda256e30006a7e8618dc2df9c91ed80a086ab2e427e3e93",
+    "webui/modules/patches.py": "55f0d7e89d5faf3202b3f4ebaeb2d3762f639cda9ddeb149f8e038051a743f75",
+    "webui/modules/paths.py": "0e9a1bf17af93ad528268db4c813c358379b670945ddeda069583e50660b3d0f",
+    "webui/modules/paths_internal.py": "652280c80ff30bae3954a8bc41e0b0273b518b126e47cc168cd5f1350ac6698c",
+    "webui/modules/postprocessing.py": "547d27d8966a4251eb01c1879f54134df62f7cc405d9f120637a711358610fd0",
+    "webui/modules/processing.py": "c9099bf4e2c4f914a803ebbe7859e2ba339ae56bbd8e762943268a74b3385560",
+    "webui/modules/processing_scripts/comments.py": "dbe8892f77067b21bcaf02b9b455c64b113b3539fe61d0223ebaba8488d4aa06",
+    "webui/modules/processing_scripts/refiner.py": "e0c57ea8140436d0d6cc52de7a869626d69e3a84515400c5bafda7d6b69e8267",
+    "webui/modules/processing_scripts/sampler.py": "fe23e592f1abe459240450efee4f76fd7e32b0288131af734ba414920b3e3d63",
+    "webui/modules/processing_scripts/seed.py": "a87bd86503c838a2bab1ee7f5123c41a7f91aed2621cf50c274f20ad8908d70c",
+    "webui/modules/progress.py": "07d44f13fdff5256d3bc450ca0c1afcfefb8b93acb14c888368788f7789d014d",
+    "webui/modules/prompt_parser.py": "d87baf47ba7aec191d61ac90110e4ef160dbc228c8a11d96b6a5899e11cd0dc9",
+    "webui/modules/realesrgan_model.py": "0d3b4bb7e849118f4f079e15280ad5d24c425ecb1413f6da7013c3141144146c",
+    "webui/modules/restart.py": "078e7cf3c86e8870dd3fc1a8814e0c2d848cffc4118eca5690a931691929ca2b",
+    "webui/modules/rng.py": "2566306d6e2b623ae843d315f653aeb2aab47263781c0938ee9ea06df80538f8",
+    "webui/modules/rng_philox.py": "d68247f747341b9e04fe9292ca54900116568bb2cba4c260dd9d64478645c39c",
+    "webui/modules/safe.py": "42e19efc5ce8ba6c7a7e98ad511bca02c45a87f4c963e8a68996a8bafb92e95e",
+    "webui/modules/script_callbacks.py": "0f6636a09781281102760ae7f49c9031ca8ed121500b1be43098e15f03c227ff",
+    "webui/modules/script_loading.py": "6cd106f24e5cb4dd3a7e0e6d077463bef927f1ad03ef84366ca8d1b73647d534",
+    "webui/modules/scripts.py": "bb72df566975c9354316aac3f2ca00f5348f8486c16c9ec3227b1ac262cc3aaa",
+    "webui/modules/scripts_auto_postprocessing.py": "c8b53a4490e19af8dd0d79f647a1ee68c62e5245b8044934ea54d002a2f3f5db",
+    "webui/modules/scripts_postprocessing.py": "19fa953b22ba63ead9bfcc93dc5718a6db68ec01c1d516c797706e7678d9bfdd",
+    "webui/modules/sd_disable_initialization.py": "13d2c2c13c6d5b6b898988299934e3db37e8d30062b67db08fe5df3a8998614f",
+    "webui/modules/sd_emphasis.py": "e3d6aed4f149ffcfeb9c760997e07d1a2691249e927d19a245f843adfd15fa83",
+    "webui/modules/sd_hijack.py": "70c07c8e363c7157293934e76d7e8c77c7cc877d187af60928e883e28de8d9da",
+    "webui/modules/sd_hijack_checkpoint.py": "1961c3beac39de4439d2b3e9dee8f39e03a6267e858d4a1d3b871118af07cbaf",
+    "webui/modules/sd_hijack_clip.py": "640beb539acb330ae38939681a274e651e52127525dfd62f08b9d561e92ad683",
+    "webui/modules/sd_hijack_clip_old.py": "313d49f3dba749192b6c4244af58ca9c65a1259012d7839d60ed7b23816c31ad",
+    "webui/modules/sd_hijack_ip2p.py": "894987e58a9e7dd2bfa8fc61febd39ebe2516ff1f26ba61206518bb7fda581a4",
+    "webui/modules/sd_hijack_open_clip.py": "0e95703ca01553463c9b12f6a8651b17c1a5250c13ef8ce4612411b6cf1ae343",
+    "webui/modules/sd_hijack_optimizations.py": "7b9cb8c3e5257c07a0f83267336453e28b68964d5b29e96a31de1c67c8934b9e",
+    "webui/modules/sd_hijack_unet.py": "87b930b7b147895e7cbd680cca59fc49d395f3f6a018486e08bd233b1014d034",
+    "webui/modules/sd_hijack_utils.py": "77ac38de2a24e6861984cd5d30e8192da0e1e4a2099db8747a8e8af0d5872c54",
+    "webui/modules/sd_hijack_xlmr.py": "f07ad1833ea95ac5ae7f7b4438d3254691e0a353b787da6f316d4195a4959837",
+    "webui/modules/sd_models.py": "b44e52b74ff7b4b3b0ecc7320ddd0d32b0f1deb8417a4a8969c6602d427f2058",
+    "webui/modules/sd_models_config.py": "469e94f2bd731bff81e3b124480b3ccc0cd1c77e889a3b268be7401b88b548fb",
+    "webui/modules/sd_models_types.py": "287ffaea4d536b3469559e5cb0c7594b651f0319f410ab569162b8c7668d9fb9",
+    "webui/modules/sd_models_xl.py": "85d5d78e2b5ed96f501d6864ea556f127a43e92fb619a72603cd28caecce4bfe",
+    "webui/modules/sd_samplers.py": "cf6d402cddd19d4649a90287926075ad2eed8076c24058ddb2102e26caf88fb1",
+    "webui/modules/sd_samplers_cfg_denoiser.py": "76384a7ddc2ff277e9fe03a47c6e6988d6d9121ec5ba7e7e7f2658c919910383",
+    "webui/modules/sd_samplers_common.py": "a1df0bbb4f809aaad71a3db7757ac25e62ccf9985a759834efaea1b8ec1327da",
+    "webui/modules/sd_samplers_compvis.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "webui/modules/sd_samplers_extra.py": "7b33739736929aadbf30bb33f0b85fdf9b3ea248f3e53701b86ecd934ab457ba",
+    "webui/modules/sd_samplers_kdiffusion.py": "bcb42befef5d7ba7f49824c31e4e172769f5ed886395a079eaa43342a0722238",
+    "webui/modules/sd_samplers_lcm.py": "ff2785550c8acb6ac6ee2311ac6a5b116a729820e83181d1f12eb8f28b2a696d",
+    "webui/modules/sd_samplers_timesteps.py": "62f83dda19530f70f8ce1a71f3c7e3be7c497e339c17965351df9a061c3e1e17",
+    "webui/modules/sd_samplers_timesteps_impl.py": "5e3690739db4b09d38a3d3cdad92ad774ef0207c3708a1c038723ad4caa1ae20",
+    "webui/modules/sd_schedulers.py": "0b433a9a2a51348e324ba4343a3a11cf47481497e36e00e1aa14daa55a8a662f",
+    "webui/modules/sd_unet.py": "81f0b6deb5ba5ae07b558c38322da06b8571db51fd3c5bedcb240b69795c1e2c",
+    "webui/modules/sd_vae.py": "b0da05f91329f84cd40897cac38d2abd4b7caa50208be7ed2082e90522f09193",
+    "webui/modules/sd_vae_approx.py": "d12d7be446800123dc5f88d44e9d8e4c8525a681fcd25e355dc54a8aabc67232",
+    "webui/modules/sd_vae_taesd.py": "1499a4b742d8c251bdfb21d20f7121ba0321b22308f804d5307f7ca77e78d523",
+    "webui/modules/shared.py": "cbcf3f81c45ec0327725358a488471c6a9b21147a4777de29640de4c57b3655f",
+    "webui/modules/shared_cmd_options.py": "159ae8f9e10215e8975ab3bfca42c9f37ea804dab03769b035a82a966330ea94",
+    "webui/modules/shared_gradio_themes.py": "7aeccc9942f9298114c420759ea0a0993206e452515e63c4c162ded221f2ad61",
+    "webui/modules/shared_init.py": "40a74ad56d7d80e25feacbd2ad676c673a9d9a3ca04eea4d215d95461b086a81",
+    "webui/modules/shared_items.py": "c24f7ea40979b90ca41865b6bce43f685b1a6a2787c6a2259fb406f327b21b20",
+    "webui/modules/shared_options.py": "2b7f12055f73aa137a84911b0ffd9f311c04514c29fa743db139bd4af334681f",
+    "webui/modules/shared_state.py": "84019825537c6b0221a23bc424c2e8913c32350810a97a9be87f0372d9fd6c60",
+    "webui/modules/shared_total_tqdm.py": "b774de97366bad7687f3fa91289af920693f40b90bb9b512c6b66320406a276b",
+    "webui/modules/styles.py": "76a55fa257476e8bf0d85224caea4cc51c1b146aa21b7c80ec2ada6a38c0d04e",
+    "webui/modules/sub_quadratic_attention.py": "49823c85eac0728288e30fbce48a4ad1345963bd9ae002c1f7eff705c66610b7",
+    "webui/modules/sysinfo.py": "6e87cfa86549155eb5923c54a50ef01e84c4f0658c9717672d171ea76c5d1814",
+    "webui/modules/textual_inversion/autocrop.py": "784c7f75fe9f4c503c93c9a296d0494fe714f47724d02eee3e6427a5aaac225d",
+    "webui/modules/textual_inversion/dataset.py": "cd34456ae8ecf0728bf91ce8df581cebcd1873a4a4255256f40abd9668da7379",
+    "webui/modules/textual_inversion/image_embedding.py": "a850f8194ffe705fdb0df90bf3ddd231e893f88bbe3e860e5267b02561f6fa68",
+    "webui/modules/textual_inversion/learn_schedule.py": "f9c6af3c8714c7056f1c857c098c9196b43940e2e995ac8a30a1579516a1ecce",
+    "webui/modules/textual_inversion/saving_settings.py": "2841d1125ef6b129abe47a2fffbbfd5c73b1c9ce00a6c06af96871f9bf5ce39d",
+    "webui/modules/textual_inversion/test_embedding.png": "ceb3de4098040013be6ce7169b0c0e67c2de86a8cfb43d02b16013f6af2d352e",
+    "webui/modules/textual_inversion/textual_inversion.py": "3179c2b6b2e84e3a6d97a9c9c9316c4cb6085a99af93498966f4a53dce385941",
+    "webui/modules/textual_inversion/ui.py": "16e4defc00db69c2055dadce1b4f87fc2749d986e14f5b2bcc2cf9ba20a7b4ea",
+    "webui/modules/timer.py": "92be9a57778761bd10737d185e7538d760ffa2b075628778c41ecf722646c226",
+    "webui/modules/torch_utils.py": "9a10024afa04dc9286a9de355e1480f40c3ba873e71c5a378b84c25bbbb44d43",
+    "webui/modules/txt2img.py": "f8fc68fd38dc02a063d142bd1160489999912baf35182296ae8f107a6a446524",
+    "webui/modules/ui.py": "55109fae42fbb0728b3032b8ada8d5ec3864b18347e09dd8679c02ac0a9a9e7e",
+    "webui/modules/ui_checkpoint_merger.py": "942a25601d7892ed14649549644dbea460bb3d928dae49781d6f8df96bb0f880",
+    "webui/modules/ui_common.py": "1e2e7fd6d283910683a19c39a86a0533008209b4a12b06034884e7e7066de66f",
+    "webui/modules/ui_components.py": "76606c6b3f104929d355d5a1d2b2cf3dcdccb3c2280cc5081cb49bb9248a340d",
+    "webui/modules/ui_extensions.py": "bd36d3d542d7c885d802640f62572bbf55d7a97c22e02d90be1a27f4eb0a2fda",
+    "webui/modules/ui_extra_networks.py": "af297afa3975452a62158d944b3066065b1d8b18e336cfd2a74c88d4604b57ed",
+    "webui/modules/ui_extra_networks_checkpoints.py": "283aec03077bbda48b7b2f68a6e26c59a0e5c001d25c18116e9d0eed2c727996",
+    "webui/modules/ui_extra_networks_checkpoints_user_metadata.py": "539dbe01bb8c0bf60484d41f67c50885281716284935c829761c89ae3b6bd5fb",
+    "webui/modules/ui_extra_networks_hypernets.py": "ed285be4e1d60c5e63a5665ac053c93d627e3acc091297bf5183f73a2b3ab6bc",
+    "webui/modules/ui_extra_networks_textual_inversion.py": "e2312c35ded639b4eee2eca3a2b824a570d7c88b5b539def84ec50a81ada1d93",
+    "webui/modules/ui_extra_networks_user_metadata.py": "322d8429449bb10236b8851afd1a6005594ab109b8b921c4080b38ff2f04b2ae",
+    "webui/modules/ui_gradio_extensions.py": "7d0262384b124cca294150aab9d0485c48da443fd1df06570dac31844d606c37",
+    "webui/modules/ui_loadsave.py": "502926f5c2f9b112cae3b10c84d49a84e4596f79f3bac58581daa4e2f248018e",
+    "webui/modules/ui_postprocessing.py": "520e25ce84acb849bc6d73a20963aab47f1a31e1849f68fd45a2f27432ce97af",
+    "webui/modules/ui_prompt_styles.py": "11ffff46200472066701857d54c40e9a01d333ee1068d19ec7d53983bb9cbd11",
+    "webui/modules/ui_settings.py": "b2caa2e2fc2c48f225d97bf78670271171b483e172fdc3f2c7504fc13a9f1591",
+    "webui/modules/ui_tempdir.py": "9937da0d892182de2fa93e51d8d271da3f76171991eaa277b7e8f905ef0c9cf5",
+    "webui/modules/ui_toprow.py": "4b90b502379a554e41eb66f7641280a2be387bdc48fb5b658337abacb2f84506",
+    "webui/modules/upscaler.py": "03e9a0bcb51a28fd05c1a402077b041470cc7775b6672e26379df2d2873d1eec",
+    "webui/modules/upscaler_utils.py": "97d28fd5229a98e5275a0968236bcf8f98fafb9ea2b0a056d70fedd1c75ca6ee",
+    "webui/modules/util.py": "2dcd62d3532ff9d713b3eac2e0f26c2e04f320ec6b0908fb3b2f4e2813120b01",
+    "webui/modules/xlmr.py": "59186d4d32a906b4db99e1b8ace1b5071a4ba7486e5b235e799f532f77fa04fc",
+    "webui/modules/xlmr_m18.py": "cf1a3e87a2a2b667469cf5ab445f9cab3ce20c702761751f430e760bd1710b13",
+    "webui/modules/xpu_specific.py": "4154a013f74baa89b0adb3f35984df1118ef3d6f2f69b183498ddf0fcbc2f69d"
+  },
+  "target_shapes": {
+    "diffusion_model_input_blocks_0_0": [
+      320,
+      4,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_10_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_10_0_in_layers_0": [
+      1280
+    ],
+    "diffusion_model_input_blocks_10_0_in_layers_2": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_10_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_input_blocks_10_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_11_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_11_0_in_layers_0": [
+      1280
+    ],
+    "diffusion_model_input_blocks_11_0_in_layers_2": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_11_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_input_blocks_11_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_1_0_emb_layers_1": [
+      320,
+      1280
+    ],
+    "diffusion_model_input_blocks_1_0_in_layers_0": [
+      320
+    ],
+    "diffusion_model_input_blocks_1_0_in_layers_2": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_1_0_out_layers_0": [
+      320
+    ],
+    "diffusion_model_input_blocks_1_0_out_layers_3": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_1_1_norm": [
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_proj_in": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_1_1_proj_out": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn1_to_k": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn1_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn1_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn1_to_v": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn2_to_k": [
+      320,
+      768
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn2_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn2_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_attn2_to_v": [
+      320,
+      768
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_ff_net_0_proj": [
+      2560,
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_ff_net_2": [
+      320,
+      1280
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_norm1": [
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_norm2": [
+      320
+    ],
+    "diffusion_model_input_blocks_1_1_transformer_blocks_0_norm3": [
+      320
+    ],
+    "diffusion_model_input_blocks_2_0_emb_layers_1": [
+      320,
+      1280
+    ],
+    "diffusion_model_input_blocks_2_0_in_layers_0": [
+      320
+    ],
+    "diffusion_model_input_blocks_2_0_in_layers_2": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_2_0_out_layers_0": [
+      320
+    ],
+    "diffusion_model_input_blocks_2_0_out_layers_3": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_2_1_norm": [
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_proj_in": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_2_1_proj_out": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn1_to_k": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn1_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn1_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn1_to_v": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn2_to_k": [
+      320,
+      768
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn2_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn2_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_attn2_to_v": [
+      320,
+      768
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_ff_net_0_proj": [
+      2560,
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_ff_net_2": [
+      320,
+      1280
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_norm1": [
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_norm2": [
+      320
+    ],
+    "diffusion_model_input_blocks_2_1_transformer_blocks_0_norm3": [
+      320
+    ],
+    "diffusion_model_input_blocks_3_0_op": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_4_0_emb_layers_1": [
+      640,
+      1280
+    ],
+    "diffusion_model_input_blocks_4_0_in_layers_0": [
+      320
+    ],
+    "diffusion_model_input_blocks_4_0_in_layers_2": [
+      640,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_4_0_out_layers_0": [
+      640
+    ],
+    "diffusion_model_input_blocks_4_0_out_layers_3": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_4_0_skip_connection": [
+      640,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_4_1_norm": [
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_proj_in": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_4_1_proj_out": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn1_to_k": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn1_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn1_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn1_to_v": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn2_to_k": [
+      640,
+      768
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn2_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn2_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_attn2_to_v": [
+      640,
+      768
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_ff_net_0_proj": [
+      5120,
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_ff_net_2": [
+      640,
+      2560
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_norm1": [
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_norm2": [
+      640
+    ],
+    "diffusion_model_input_blocks_4_1_transformer_blocks_0_norm3": [
+      640
+    ],
+    "diffusion_model_input_blocks_5_0_emb_layers_1": [
+      640,
+      1280
+    ],
+    "diffusion_model_input_blocks_5_0_in_layers_0": [
+      640
+    ],
+    "diffusion_model_input_blocks_5_0_in_layers_2": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_5_0_out_layers_0": [
+      640
+    ],
+    "diffusion_model_input_blocks_5_0_out_layers_3": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_5_1_norm": [
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_proj_in": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_5_1_proj_out": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn1_to_k": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn1_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn1_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn1_to_v": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn2_to_k": [
+      640,
+      768
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn2_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn2_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_attn2_to_v": [
+      640,
+      768
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_ff_net_0_proj": [
+      5120,
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_ff_net_2": [
+      640,
+      2560
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_norm1": [
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_norm2": [
+      640
+    ],
+    "diffusion_model_input_blocks_5_1_transformer_blocks_0_norm3": [
+      640
+    ],
+    "diffusion_model_input_blocks_6_0_op": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_7_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_0_in_layers_0": [
+      640
+    ],
+    "diffusion_model_input_blocks_7_0_in_layers_2": [
+      1280,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_7_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_input_blocks_7_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_7_0_skip_connection": [
+      1280,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_7_1_norm": [
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_proj_in": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_7_1_proj_out": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn1_to_k": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn1_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn1_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn1_to_v": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn2_to_k": [
+      1280,
+      768
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn2_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn2_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_attn2_to_v": [
+      1280,
+      768
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_ff_net_0_proj": [
+      10240,
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_ff_net_2": [
+      1280,
+      5120
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_norm1": [
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_norm2": [
+      1280
+    ],
+    "diffusion_model_input_blocks_7_1_transformer_blocks_0_norm3": [
+      1280
+    ],
+    "diffusion_model_input_blocks_8_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_0_in_layers_0": [
+      1280
+    ],
+    "diffusion_model_input_blocks_8_0_in_layers_2": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_8_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_input_blocks_8_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_input_blocks_8_1_norm": [
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_proj_in": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_8_1_proj_out": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn1_to_k": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn1_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn1_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn1_to_v": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn2_to_k": [
+      1280,
+      768
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn2_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn2_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_attn2_to_v": [
+      1280,
+      768
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_ff_net_0_proj": [
+      10240,
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_ff_net_2": [
+      1280,
+      5120
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_norm1": [
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_norm2": [
+      1280
+    ],
+    "diffusion_model_input_blocks_8_1_transformer_blocks_0_norm3": [
+      1280
+    ],
+    "diffusion_model_input_blocks_9_0_op": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_middle_block_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_0_in_layers_0": [
+      1280
+    ],
+    "diffusion_model_middle_block_0_in_layers_2": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_middle_block_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_middle_block_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_middle_block_1_norm": [
+      1280
+    ],
+    "diffusion_model_middle_block_1_proj_in": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_middle_block_1_proj_out": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn1_to_k": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn1_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn1_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn1_to_v": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn2_to_k": [
+      1280,
+      768
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn2_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn2_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_attn2_to_v": [
+      1280,
+      768
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_ff_net_0_proj": [
+      10240,
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_ff_net_2": [
+      1280,
+      5120
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_norm1": [
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_norm2": [
+      1280
+    ],
+    "diffusion_model_middle_block_1_transformer_blocks_0_norm3": [
+      1280
+    ],
+    "diffusion_model_middle_block_2_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_middle_block_2_in_layers_0": [
+      1280
+    ],
+    "diffusion_model_middle_block_2_in_layers_2": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_middle_block_2_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_middle_block_2_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_out_0": [
+      320
+    ],
+    "diffusion_model_out_2": [
+      4,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_0_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_0_0_in_layers_0": [
+      2560
+    ],
+    "diffusion_model_output_blocks_0_0_in_layers_2": [
+      1280,
+      2560,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_0_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_output_blocks_0_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_0_0_skip_connection": [
+      1280,
+      2560,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_10_0_emb_layers_1": [
+      320,
+      1280
+    ],
+    "diffusion_model_output_blocks_10_0_in_layers_0": [
+      640
+    ],
+    "diffusion_model_output_blocks_10_0_in_layers_2": [
+      320,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_10_0_out_layers_0": [
+      320
+    ],
+    "diffusion_model_output_blocks_10_0_out_layers_3": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_10_0_skip_connection": [
+      320,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_10_1_norm": [
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_proj_in": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_10_1_proj_out": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn1_to_k": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn1_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn1_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn1_to_v": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn2_to_k": [
+      320,
+      768
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn2_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn2_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_attn2_to_v": [
+      320,
+      768
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_ff_net_0_proj": [
+      2560,
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_ff_net_2": [
+      320,
+      1280
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_norm1": [
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_norm2": [
+      320
+    ],
+    "diffusion_model_output_blocks_10_1_transformer_blocks_0_norm3": [
+      320
+    ],
+    "diffusion_model_output_blocks_11_0_emb_layers_1": [
+      320,
+      1280
+    ],
+    "diffusion_model_output_blocks_11_0_in_layers_0": [
+      640
+    ],
+    "diffusion_model_output_blocks_11_0_in_layers_2": [
+      320,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_11_0_out_layers_0": [
+      320
+    ],
+    "diffusion_model_output_blocks_11_0_out_layers_3": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_11_0_skip_connection": [
+      320,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_11_1_norm": [
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_proj_in": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_11_1_proj_out": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn1_to_k": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn1_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn1_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn1_to_v": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn2_to_k": [
+      320,
+      768
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn2_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn2_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_attn2_to_v": [
+      320,
+      768
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_ff_net_0_proj": [
+      2560,
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_ff_net_2": [
+      320,
+      1280
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_norm1": [
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_norm2": [
+      320
+    ],
+    "diffusion_model_output_blocks_11_1_transformer_blocks_0_norm3": [
+      320
+    ],
+    "diffusion_model_output_blocks_1_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_1_0_in_layers_0": [
+      2560
+    ],
+    "diffusion_model_output_blocks_1_0_in_layers_2": [
+      1280,
+      2560,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_1_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_output_blocks_1_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_1_0_skip_connection": [
+      1280,
+      2560,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_2_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_2_0_in_layers_0": [
+      2560
+    ],
+    "diffusion_model_output_blocks_2_0_in_layers_2": [
+      1280,
+      2560,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_2_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_output_blocks_2_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_2_0_skip_connection": [
+      1280,
+      2560,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_2_1_conv": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_3_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_0_in_layers_0": [
+      2560
+    ],
+    "diffusion_model_output_blocks_3_0_in_layers_2": [
+      1280,
+      2560,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_3_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_output_blocks_3_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_3_0_skip_connection": [
+      1280,
+      2560,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_3_1_norm": [
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_proj_in": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_3_1_proj_out": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn1_to_k": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn1_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn1_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn1_to_v": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn2_to_k": [
+      1280,
+      768
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn2_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn2_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_attn2_to_v": [
+      1280,
+      768
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_ff_net_0_proj": [
+      10240,
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_ff_net_2": [
+      1280,
+      5120
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_norm1": [
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_norm2": [
+      1280
+    ],
+    "diffusion_model_output_blocks_3_1_transformer_blocks_0_norm3": [
+      1280
+    ],
+    "diffusion_model_output_blocks_4_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_0_in_layers_0": [
+      2560
+    ],
+    "diffusion_model_output_blocks_4_0_in_layers_2": [
+      1280,
+      2560,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_4_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_output_blocks_4_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_4_0_skip_connection": [
+      1280,
+      2560,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_4_1_norm": [
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_proj_in": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_4_1_proj_out": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn1_to_k": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn1_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn1_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn1_to_v": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn2_to_k": [
+      1280,
+      768
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn2_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn2_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_attn2_to_v": [
+      1280,
+      768
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_ff_net_0_proj": [
+      10240,
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_ff_net_2": [
+      1280,
+      5120
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_norm1": [
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_norm2": [
+      1280
+    ],
+    "diffusion_model_output_blocks_4_1_transformer_blocks_0_norm3": [
+      1280
+    ],
+    "diffusion_model_output_blocks_5_0_emb_layers_1": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_0_in_layers_0": [
+      1920
+    ],
+    "diffusion_model_output_blocks_5_0_in_layers_2": [
+      1280,
+      1920,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_5_0_out_layers_0": [
+      1280
+    ],
+    "diffusion_model_output_blocks_5_0_out_layers_3": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_5_0_skip_connection": [
+      1280,
+      1920,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_5_1_norm": [
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_proj_in": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_5_1_proj_out": [
+      1280,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn1_to_k": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn1_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn1_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn1_to_v": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn2_to_k": [
+      1280,
+      768
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn2_to_out_0": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn2_to_q": [
+      1280,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_attn2_to_v": [
+      1280,
+      768
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_ff_net_0_proj": [
+      10240,
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_ff_net_2": [
+      1280,
+      5120
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_norm1": [
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_norm2": [
+      1280
+    ],
+    "diffusion_model_output_blocks_5_1_transformer_blocks_0_norm3": [
+      1280
+    ],
+    "diffusion_model_output_blocks_5_2_conv": [
+      1280,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_6_0_emb_layers_1": [
+      640,
+      1280
+    ],
+    "diffusion_model_output_blocks_6_0_in_layers_0": [
+      1920
+    ],
+    "diffusion_model_output_blocks_6_0_in_layers_2": [
+      640,
+      1920,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_6_0_out_layers_0": [
+      640
+    ],
+    "diffusion_model_output_blocks_6_0_out_layers_3": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_6_0_skip_connection": [
+      640,
+      1920,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_6_1_norm": [
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_proj_in": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_6_1_proj_out": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn1_to_k": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn1_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn1_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn1_to_v": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn2_to_k": [
+      640,
+      768
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn2_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn2_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_attn2_to_v": [
+      640,
+      768
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_ff_net_0_proj": [
+      5120,
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_ff_net_2": [
+      640,
+      2560
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_norm1": [
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_norm2": [
+      640
+    ],
+    "diffusion_model_output_blocks_6_1_transformer_blocks_0_norm3": [
+      640
+    ],
+    "diffusion_model_output_blocks_7_0_emb_layers_1": [
+      640,
+      1280
+    ],
+    "diffusion_model_output_blocks_7_0_in_layers_0": [
+      1280
+    ],
+    "diffusion_model_output_blocks_7_0_in_layers_2": [
+      640,
+      1280,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_7_0_out_layers_0": [
+      640
+    ],
+    "diffusion_model_output_blocks_7_0_out_layers_3": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_7_0_skip_connection": [
+      640,
+      1280,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_7_1_norm": [
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_proj_in": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_7_1_proj_out": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn1_to_k": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn1_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn1_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn1_to_v": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn2_to_k": [
+      640,
+      768
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn2_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn2_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_attn2_to_v": [
+      640,
+      768
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_ff_net_0_proj": [
+      5120,
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_ff_net_2": [
+      640,
+      2560
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_norm1": [
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_norm2": [
+      640
+    ],
+    "diffusion_model_output_blocks_7_1_transformer_blocks_0_norm3": [
+      640
+    ],
+    "diffusion_model_output_blocks_8_0_emb_layers_1": [
+      640,
+      1280
+    ],
+    "diffusion_model_output_blocks_8_0_in_layers_0": [
+      960
+    ],
+    "diffusion_model_output_blocks_8_0_in_layers_2": [
+      640,
+      960,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_8_0_out_layers_0": [
+      640
+    ],
+    "diffusion_model_output_blocks_8_0_out_layers_3": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_8_0_skip_connection": [
+      640,
+      960,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_8_1_norm": [
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_proj_in": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_8_1_proj_out": [
+      640,
+      640,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn1_to_k": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn1_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn1_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn1_to_v": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn2_to_k": [
+      640,
+      768
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn2_to_out_0": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn2_to_q": [
+      640,
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_attn2_to_v": [
+      640,
+      768
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_ff_net_0_proj": [
+      5120,
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_ff_net_2": [
+      640,
+      2560
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_norm1": [
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_norm2": [
+      640
+    ],
+    "diffusion_model_output_blocks_8_1_transformer_blocks_0_norm3": [
+      640
+    ],
+    "diffusion_model_output_blocks_8_2_conv": [
+      640,
+      640,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_9_0_emb_layers_1": [
+      320,
+      1280
+    ],
+    "diffusion_model_output_blocks_9_0_in_layers_0": [
+      960
+    ],
+    "diffusion_model_output_blocks_9_0_in_layers_2": [
+      320,
+      960,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_9_0_out_layers_0": [
+      320
+    ],
+    "diffusion_model_output_blocks_9_0_out_layers_3": [
+      320,
+      320,
+      3,
+      3
+    ],
+    "diffusion_model_output_blocks_9_0_skip_connection": [
+      320,
+      960,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_9_1_norm": [
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_proj_in": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_9_1_proj_out": [
+      320,
+      320,
+      1,
+      1
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn1_to_k": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn1_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn1_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn1_to_v": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn2_to_k": [
+      320,
+      768
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn2_to_out_0": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn2_to_q": [
+      320,
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_attn2_to_v": [
+      320,
+      768
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_ff_net_0_proj": [
+      2560,
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_ff_net_2": [
+      320,
+      1280
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_norm1": [
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_norm2": [
+      320
+    ],
+    "diffusion_model_output_blocks_9_1_transformer_blocks_0_norm3": [
+      320
+    ],
+    "diffusion_model_time_embed_0": [
+      1280,
+      320
+    ],
+    "diffusion_model_time_embed_2": [
+      1280,
+      1280
+    ],
+    "transformer_text_model_embeddings_position_embedding": [
+      77,
+      768
+    ],
+    "transformer_text_model_embeddings_token_embedding": [
+      49408,
+      768
+    ],
+    "transformer_text_model_encoder_layers_0_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_0_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_0_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_0_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_0_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_0_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_0_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_0_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_10_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_10_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_10_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_10_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_10_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_10_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_10_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_10_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_11_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_11_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_11_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_11_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_11_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_11_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_11_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_11_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_1_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_1_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_1_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_1_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_1_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_1_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_1_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_1_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_2_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_2_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_2_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_2_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_2_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_2_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_2_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_2_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_3_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_3_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_3_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_3_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_3_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_3_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_3_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_3_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_4_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_4_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_4_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_4_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_4_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_4_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_4_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_4_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_5_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_5_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_5_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_5_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_5_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_5_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_5_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_5_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_6_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_6_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_6_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_6_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_6_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_6_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_6_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_6_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_7_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_7_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_7_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_7_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_7_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_7_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_7_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_7_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_8_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_8_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_8_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_8_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_8_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_8_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_8_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_8_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_9_layer_norm1": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_9_layer_norm2": [
+      768
+    ],
+    "transformer_text_model_encoder_layers_9_mlp_fc1": [
+      3072,
+      768
+    ],
+    "transformer_text_model_encoder_layers_9_mlp_fc2": [
+      768,
+      3072
+    ],
+    "transformer_text_model_encoder_layers_9_self_attn_k_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_9_self_attn_out_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_9_self_attn_q_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_encoder_layers_9_self_attn_v_proj": [
+      768,
+      768
+    ],
+    "transformer_text_model_final_layer_norm": [
+      768
+    ]
+  }
+}

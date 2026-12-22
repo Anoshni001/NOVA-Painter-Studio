@@ -1,5 +1,13 @@
 # Changelog
 
+## V0.2 · UX-V01F development snapshot
+
+P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with
+the shared viewer and Crystal Garden UI. See [scope and next steps](crystal-garden/VALIDATION.md).
+Pending owner UAT. Keep production and frozen baselines unchanged.
+
+## Historical P17 record
+
 ## P17 - 2026-12-18
 
 - Added Emerald Mask Studio.

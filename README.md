@@ -6,6 +6,12 @@ NOVA Painter Studio is an independent exploratory software
 project combining existing image generation technologies
 through a unified desktop interface.
 
+## Crystal Garden development snapshot
+
+The current integration lives in [crystal-garden](crystal-garden/). Start with the
+[validation notes](crystal-garden/VALIDATION.md) for scope, limitations and setup.
+The P17 tree stays available for comparison. Human acceptance is pending.
+
 ## Project philosophy
 
 Built out of curiosity, shared in the spirit of discovery.
@@ -35,6 +41,11 @@ paused, resumed, redirected, or discontinued at any time.
 - Generation activity indicators.
 - Graceful local Stop behavior.
 
+- P18 Enhancement with Quick scaling, Real-ESRGAN and image adjustments.
+- P19 Face Studio with GFPGAN, CodeFormer, CPU swap, FaceID and Hybrid.
+- P20 Model Studio with registry discovery, checkpoint selection and LoRA presets.
+- Crystal Garden and Emerald Night themes with a shared image viewer.
+
 ## Architecture
 
 The desktop application uses Rust, Tao, Wry, and WebView2.
@@ -59,7 +70,8 @@ Performance and compatibility may differ on other systems.
 ## Development status
 
 Version: 0.2
-Accepted checkpoint: P17
+Historical baseline: P17
+Current candidate: UX-V01F
 Status: Experimental development baseline
 
 This repository is not yet a self-contained portable release.
@@ -68,6 +80,12 @@ Existing source contains environment-specific integration
 assumptions that must be resolved before general deployment.
 
 ## Source layout
+
+- crystal-garden/Studio/ - current Rust desktop, WebView2 UI and Python adapters
+- crystal-garden/Face/, Model/ and Registry/ - worker contracts and discovery
+- crystal-garden/components/ and freeze/ - upstream components and pinned worker sources
+
+### Historical P17 layout
 
 - painter-studio-v02/src/ - desktop application and interface
 - painter-studio-v02/ - Python adapters and build files
@@ -80,9 +98,9 @@ A previously configured Rust toolchain, Windows development
 environment, WebView2 runtime, and compatible dependencies
 are required.
 
-From the painter-studio-v02 directory:
+From crystal-garden/Studio with the pinned dependencies cached:
 
-    cargo build --release --offline
+    cargo build --release --locked --offline
 
 This command assumes the required Rust dependencies are
 already cached locally.

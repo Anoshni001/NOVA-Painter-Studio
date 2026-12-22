@@ -1,0 +1,37 @@
+/* P16-HF01 · shared canvas controls */
+.compare-tools{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+#trans .compare-tools{margin-right:auto}
+#trans .compare-tools button,#bar .compare-tools button{font-size:12px;padding:6px 8px}
+#ttools{flex-wrap:wrap;gap:5px}
+#tcanvas{position:relative}
+.compare-view{position:absolute;inset:0;background:var(--bg);z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:2px;overflow:hidden;touch-action:none;cursor:grab;user-select:none}
+#tcanvas .compare-view{inset:8px;border-radius:10px}
+.compare-view .pane{position:relative;overflow:hidden;background:radial-gradient(ellipse,var(--c),var(--bg))}
+.compare-view img{position:absolute;left:50%;top:50%;pointer-events:none;max-width:none;max-height:none}
+.compare-view .tag{position:absolute;top:11px;left:11px;border-radius:20px;background:#08201ce3;color:white;border:1px solid #ffffff47;padding:5px 12px;font-size:12px;pointer-events:none}
+.compare-view .right{left:auto;right:11px;background:#006349ed}
+.compare-view[data-mode=slide] .pane,.compare-view[data-mode=before] .pane,.compare-view[data-mode=after] .pane{position:absolute;inset:0}
+.compare-view[data-mode=slide] .second{clip-path:inset(0 0 0 var(--split))}
+.compare-view[data-mode=before] .second,.compare-view[data-mode=after] .first,.compare-view[data-mode=before] .right,.compare-view[data-mode=after] .left{display:none}
+.compare-view .divider{position:absolute;left:var(--split);inset-block:0;transform:translateX(-50%);width:32px;cursor:ew-resize;touch-action:none;display:grid;place-items:center}
+.divider:before{content:'';width:2px;position:absolute;inset-block:0;background:#f7d98d;box-shadow:0 0 6px #0008}
+.divider:after{content:'‹ ›';display:grid;place-items:center;position:relative;width:30px;height:38px;border-radius:18px;background:#0c392f;color:#ffe2a0;border:1px solid currentColor;font-size:19px;box-shadow:0 2px 12px #0007}
+.divider:focus-visible:after{outline:2px solid white}
+.compare-hint{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font-size:12px;background:var(--p);padding:5px 9px;border-radius:8px;color:var(--gold);white-space:nowrap}
+#tvisual:has(.activity:not([hidden])){grid-template-rows:minmax(0,1fr) auto auto auto}
+.activity{border:1px solid var(--edge);border-radius:12px;background:linear-gradient(112deg,var(--on),var(--p) 80%);padding:10px 13px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 14px;align-items:center;min-width:0}
+.activity .activity-line{display:flex;align-items:center;gap:10px;font-size:13px;min-width:0}
+.activity b{color:var(--mint);white-space:nowrap}
+.activity time{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:600}
+.activity .phase{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.activity button{grid-column:2;grid-row:1/3;border-color:var(--gold);color:var(--gold)}
+.activity .track{height:5px;border-radius:9px;overflow:hidden;background:var(--edge)}
+.activity:not([hidden]) .track:after{display:block;content:'';height:100%;width:45%;background:linear-gradient(90deg,transparent,#21c592,#a7ffdc,#18c284,transparent);animation:emerald-run 2.1s ease-in-out infinite alternate}
+@keyframes emerald-run{from{transform:translateX(-12%)}to{transform:translateX(134%)}}
+#tstop,.active #elapsed,.active #ttime{display:none}
+@media(max-width:1150px){#trans #ttools button,#bar button,#bar .compare-tools button{padding:5px 6px;font-size:12px}.activity{padding:7px;gap:6px}.activity .activity-line{gap:5px;font-size:12px}.activity button{padding:7px;font-size:12px}}
+@media(max-height:680px){body.active center section:has(#strip),body.active #tstrip{display:none}body.active center{grid-template-rows:minmax(0,1fr) auto}body.active #tvisual:has(.activity:not([hidden])){grid-template-rows:minmax(0,1fr) auto auto}}
+
+.activity .phase{white-space:normal;line-height:1.25}
+.activity .track{background:linear-gradient(90deg,#19b78122,var(--edge),#19b78122)}
+@media(max-width:1000px){.activity .activity-line{flex-wrap:wrap}.activity .phase{flex-basis:100%;order:3}.activity .activity-line time{margin-left:auto}}

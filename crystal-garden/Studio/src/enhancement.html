@@ -1,0 +1,29 @@
+<div id="upstudio">
+<div class="row uhead">
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M15 4Q16 17 29 18Q16 19 15 32Q14 19 1 18Q14 17 15 4Z"/><path d="M28 1Q28 8 35 8Q28 8 28 15Q28 8 21 8Q28 8 28 1Z"/></svg>
+<div class=grow><strong>Enhancement</strong><small>Upscale and refine · Local processing</small></div>
+<input hidden type=file id=ufile accept="image/png,image/jpeg">
+<button id=uopen>＋ Open Image</button><button id=ugallery>▧　Gallery</button>
+</div>
+<article id=uvisual>
+<div class="row utbar"><span id=uspacer class=push></span><button id=ufit>Fit</button><button id=uone title="Load full image on demand · up to 15 MiB per view">100%</button><button id=uminus aria-label="Zoom out">−</button><button id=uplus aria-label="Zoom in">＋</button></div>
+<div id=ucanvas><div id=uempty><svg viewBox="0 0 84 66" width="84" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="12" width="58" height="44" rx="8"/><circle cx="25" cy="26" r="4"/><path d="M9 48L23 36L33 44L47 29L66 47M59 6H74V21M74 6L58 22"/></svg><strong>Choose an image</strong><p>Open a local PNG or JPEG, or select a Gallery result.</p><small>No transparency · 15 MiB local import · 25 MP maximum</small></div></div>
+<div id=uresult><div class=row><b id=usaved class=grow>No result yet</b><button id=usend>Use Result</button><button id=ufolder>Open Folder</button><button id=usave>Save As</button></div><small id=utiming></small></div>
+</article>
+<section id=uside>
+<div id=uform>
+<div class="row uline"><b>Source</b><button class=push id=uclear>Clear</button></div>
+<div class="row usource"><img id=uthumb alt="" hidden><div class=grow><b id=uname>No image selected</b><small id=udims>—</small></div></div>
+<div class="row uline"><b>Processing</b><span id=uchip class=push>CPU</span><button id=urefresh title="Refresh backend capabilities">↻</button></div>
+<select id=umode aria-label="Processing mode"></select>
+<div id=umodelrow><label for=umodel>AI model</label><select id=umodel></select></div>
+<small id=uavailability></small>
+<div class="row uline"><b>Scale</b><div class="row push" id=uscales></div></div>
+<div id=uoutput><small>Target size</small><b id=utarget>—</b></div>
+<div id=ufilters><div class="row uline"><b>Adjustments</b><button class=push id=uneutral>Neutral</button><button id=ubalanced>Balanced</button></div><div id=usliders></div><small>Applied once when you run. The viewer shows the last saved result.</small></div>
+<p id=uwarning role=alert></p>
+</div>
+<div id=uactions class=row><button id=ureset>Reset</button><button id=uapply class=grow>✧　Apply</button></div>
+</section>
+<div class="row ufoot"><span role=status id=ustatus>Ready</span><small id=uelapsed class=push></small></div>
+</div>

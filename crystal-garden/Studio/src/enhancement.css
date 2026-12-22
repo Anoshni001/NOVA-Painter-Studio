@@ -1,0 +1,42 @@
+#upstudio{display:none}
+.upview main{grid-template-columns:182px minmax(0,1fr);gap:12px}
+.upview.fold main{grid-template-columns:68px minmax(0,1fr)}
+.upview center,.upview aside,.upview #recent{display:none}
+.upview #upstudio{min-width:0;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,28vw,408px);grid-template-rows:auto minmax(0,1fr) auto;gap:10px}
+.uhead,.ufoot{grid-column:1/-1;padding:2px 6px}.uhead svg,.uhead strong,#uwarning{color:var(--gold)}
+#upstudio small{display:block;line-height:1.5}
+#upstudio button{padding:7px 10px;font-size:13px}#upstudio .row{gap:6px}
+#upstudio #uopen,#upstudio #usave:not(:disabled){border-color:var(--gold)}
+#uvisual{padding:10px}
+#ucanvas{position:relative;isolation:isolate;min-height:0;flex:1;overflow:hidden;display:grid;place-items:center;border-radius:10px;background:radial-gradient(ellipse at 50% 45%,var(--on),var(--bg) 83%)}
+#uempty{text-align:center;padding:18px}#uempty svg{display:block;color:var(--mint);margin:0 auto 15px}#uempty p{color:var(--mut);margin:9px 0}
+#uvisual .utbar{flex-wrap:wrap}
+#uvisual .utbar button{font-size:12px;padding:6px 8px}
+#uvisual .compare-view .tag{font-size:11px;padding:5px 9px}
+#uresult{padding:1px 3px}#usaved,#uname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;font-size:13px}#uname{display:block}
+#utiming:not(:empty){margin-top:5px;font-variant-numeric:tabular-nums}
+#uside{display:flex;flex-direction:column;padding:0;overflow:hidden}
+#uform{padding:0 16px 12px;overflow:auto;scrollbar-width:thin;flex:1}
+#uform .uline{margin:13px 0 8px}
+#uform .uline button{padding:4px 9px;font-size:12px}
+#uform #uscales button{padding:6px 13px}
+#upstudio button.on{color:var(--mint);border-color:var(--mint)}
+.usource{border:1px solid var(--edge);padding:8px 10px;border-radius:10px;background:var(--bg)}
+#uthumb{width:48px;height:48px;object-fit:contain;margin-right:6px}
+#uchip{font-weight:600;font-size:11px;border-radius:18px;padding:4px 10px;color:var(--mint);background:var(--on)}
+#uform select{padding:8px;font-size:13px}
+#uavailability{margin-top:6px}
+#uoutput{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:9px;background:var(--on)}
+#utarget{color:var(--mint);font-variant-numeric:tabular-nums}
+#usliders label{margin:6px 0;display:grid;grid-template-columns:64px minmax(0,1fr) 44px;align-items:center;gap:8px;font-weight:400}
+#usliders input{accent-color:#12b880;cursor:pointer;margin:0;padding:0}
+#usliders output{text-align:center;font-variant-numeric:tabular-nums;background:var(--bg);padding:4px;border-radius:6px;color:var(--mint)}
+#uwarning{font-size:12px;margin:7px 0}
+#uactions{padding:12px;border-top:1px solid var(--edge)}
+#upstudio #uapply{background:linear-gradient(135deg,#097f5c,#065039);border-color:#7ddfb1;color:white;font-weight:600;font-size:16px;padding:10px}
+#ustatus{overflow-wrap:anywhere;color:var(--mint);font-size:13px}
+#ustatus.warn{color:var(--gold)}
+#upstudio #uelapsed{white-space:nowrap}
+#gallery .gactions{gap:5px}#gallery .gactions button{padding:8px 10px!important}
+@media(max-width:1120px){.upview main{grid-template-columns:67px minmax(0,1fr)}.upview nav span{display:none}#uvisual .utbar button,#uresult button{padding:5px;font-size:11px}#uresult .row{flex-wrap:wrap}#usaved{flex-basis:100%}}
+@media(max-height:700px){.upview #upstudio{gap:5px}.uhead small{display:none!important}#uvisual{gap:6px;padding:6px}}

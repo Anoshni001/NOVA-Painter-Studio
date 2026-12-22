@@ -13,7 +13,7 @@ or commercial obligation.
 - P16: Emerald Transformation and Compare.
 - P17: Emerald Mask Studio.
 
-## Planned
+## Integrated in the UX-V01F candidate
 
 ### P18 - Emerald Enhancement
 
@@ -23,7 +23,9 @@ or commercial obligation.
 - Optional denoising, sharpening, detail, and color controls.
 - Before-and-after comparison.
 
-### P19 - Face Restoration
+### P19 - Face Studio
+
+- CPU face swap, FaceID generation and Hybrid.
 
 - Optional facial restoration.
 - Identity-preservation evaluation.
@@ -37,6 +39,13 @@ or commercial obligation.
 - Compatibility validation.
 - External model storage.
 - Model provenance tracking.
+
+## Crystal Garden review
+
+- UX-V01A through F completed local checks. Human UAT remains open.
+- Review GPU responsiveness and desktop integration before promotion.
+
+## Remaining release work
 
 ### P21 - User Guide and Portable Release
 

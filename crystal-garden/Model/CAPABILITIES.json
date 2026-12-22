@@ -1,0 +1,195 @@
+{
+  "version": "1.0",
+  "engines": [
+    "Bonsai",
+    "Indrema"
+  ],
+  "checkpoints": {
+    "Indrema": "sha256:d5946614cdef5c34587726d77a0230a0c193e1162f904ce7bc1e9634b37a2d7d",
+    "Bonsai": "sha256:a3a7df8a90374fea24afce3b36f00b4c728d0254717143d61f912a7b3070e7ac"
+  },
+  "policy": {
+    "max_generic": 2,
+    "max_with_faceid": 1,
+    "min_strength": -1,
+    "max_strength": 1,
+    "timeout_s": 1500,
+    "allow_unverified": false
+  },
+  "resources": {
+    "sequential": true,
+    "lowvram": true,
+    "device": "CUDA",
+    "precision": "FP32",
+    "cancel": false
+  },
+  "pre04": [
+    {
+      "faceid": false,
+      "pairs": []
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:47aaaf0d2945ca937151d61304946dd229b3f072140b85484bc93e38f2a6e2f7",
+          0.5
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:47aaaf0d2945ca937151d61304946dd229b3f072140b85484bc93e38f2a6e2f7",
+          1
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:47aaaf0d2945ca937151d61304946dd229b3f072140b85484bc93e38f2a6e2f7",
+          -0.5
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": []
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:ad0e9db6815fb74cda34ae93ba99be932b0fe3ca67a769c056c88b58eec8a12b",
+          0.7
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:18623a88fe42c00b391586da0d8cb31232eba405d7f2ced6aab17c8ee597f2f4",
+          0.7
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": []
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:0304bb42819790cf63f4125ac70cee60fda682cc5aa4bfb512bb9e3b1746e9b0",
+          0.5
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": []
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:dc9de8c8bae899466df0340a29ff79cf86765a8be77975ee57eb438bbcfea433",
+          0.5
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": []
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:2a34be3767e63676626422ce76df2e898a536aa431198e6fe5cccca473b724d9",
+          0.5
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:cfb1b39fb6638b82f33e9da9e3dc25bea0b05786e999dce47e5dd20525861956",
+          0.7
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:ad54ea1cc79131d0c361af18c1e2f62f7cb15971ac708d488e31824e1663883a",
+          0.5
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": []
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:1fead5422d1033d67702c54e910a01d780d4ac57b4bc631e71e30d4b360aa29f",
+          0.8
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:0304bb42819790cf63f4125ac70cee60fda682cc5aa4bfb512bb9e3b1746e9b0",
+          0.5
+        ],
+        [
+          "sha256:47aaaf0d2945ca937151d61304946dd229b3f072140b85484bc93e38f2a6e2f7",
+          0.5
+        ]
+      ]
+    },
+    {
+      "faceid": false,
+      "pairs": [
+        [
+          "sha256:2a34be3767e63676626422ce76df2e898a536aa431198e6fe5cccca473b724d9",
+          0.5
+        ],
+        [
+          "sha256:ad54ea1cc79131d0c361af18c1e2f62f7cb15971ac708d488e31824e1663883a",
+          0.5
+        ]
+      ]
+    },
+    {
+      "faceid": true,
+      "pairs": []
+    },
+    {
+      "faceid": true,
+      "pairs": [
+        [
+          "sha256:47aaaf0d2945ca937151d61304946dd229b3f072140b85484bc93e38f2a6e2f7",
+          0.5
+        ]
+      ]
+    }
+  ],
+  "bonsai_native_only": true,
+  "faceid": "Plus V2 SD15 0.8 + companion 0.6",
+  "specialized_disabled": [
+    "sha256:64b98437383537cd968fda6f87a05c33160ece9c79ff4757949a1e212ff78361"
+  ]
+}

@@ -1,0 +1,32 @@
+<div id="face" class="extraPage" hidden>
+<div class="unHead"><div><small>PORTRAIT WORKSPACE</small><h2>Face Studio</h2></div><span>Local processing　·　PNG</span><button id="fgallery">▧　Gallery</button></div>
+<div id="fview"><div class="fbar row"><button id="ffit">Fit</button><button id="factual">1:1</button><button id="fin">＋</button><button id="fout">−</button></div>
+<div id="fcanvas"><div id="fempty"><div>◎</div><h2>Choose a portrait</h2><p>One clear face per image gives the best results.</p></div><img id="fpic" hidden></div>
+<div class="row fbar"><span id="fstatus" role="status">Ready</span><time id="ftime">00:00</time></div></div>
+<div class="panel" id="fpanel">
+<label>Operation<select id="fmode"><option value="restore">Face restoration</option><option value="swap">Face swap</option><option value="faceid">FaceID generation</option><option value="hybrid">Hybrid · FaceID + swap</option></select></label>
+<label><span id="fslabel">Input portrait</span><input id="fsource" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<label>Target image<input id="ftarget" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<label>Prompt<textarea id="fprompt" rows="3" placeholder="Describe the new portrait"></textarea></label>
+<label>Negative prompt<textarea id="fneg" rows="2"></textarea></label>
+<label>Seed<input id="fseed" type="number" value="42" min="0" max="4294967295"></label>
+<label>Swap strength · CPU<input id="fstrength" type="number" value="100" min="0" max="100"></label>
+<label><input id="fpost" type="checkbox"> Restore after swap</label>
+<label>Restoration model<select id="fmodel"><option value="gfpgan_v14">GFPGAN v1.4</option><option value="codeformer">CodeFormer</option></select></label>
+<label>Device · FP32<select id="fdevice"><option value="auto">Auto</option><option value="cpu">CPU</option><option value="cuda">CUDA</option></select></label>
+<label>Restoration strength (%)<input id="frestore" type="number" min="0" max="100" value="100"></label>
+<label>Fidelity (0–1)<input id="ffidelity" type="number" min="0" max="1" step="0.05" value="1"></label>
+<label hidden><input type="checkbox" id="faceLora"> Apply Model Studio LoRA</label><small id="fpolicy"></small><button class="primary" id="frun">Apply</button></div></div>
+<div id="models" class="extraPage" hidden>
+<div class="unHead"><div><small>LOCAL REGISTRY</small><h2>Model Studio</h2><p>Checkpoint · LoRA · Face Models · Upscalers · Smart Mask</p></div><span id="mstatus" role="status"></span><button id="mscan">↻　Refresh</button></div>
+<div class="collection"><div id=categories class="row uxrow"></div>
+<div class="row uxrow"><input id=searchModels placeholder="Search library"><select id=mfilter><option value="">All states</option><option>RUNTIME_VERIFIED</option><option>STATIC_COMPATIBLE</option><option>MISSING</option><option>INVALID</option><option>INCOMPATIBLE</option></select><button id=addLo>Add LoRA</button><button id=openModelsFolder>Folder</button><button id=unhide>Restore hidden</button></div>
+<div id="catalog"></div></div><dialog id=importer><h2 id=importTitle>Add LoRA</h2><p>Local .safetensors only. A verified copy is stored in Model/Library. Originals stay in place.</p><p>Only AniThing can run. Review usage rights before importing.</p><button id=ifile>Choose file</button><button id=idir>Import Folder</button><button id=iCancel>Cancel</button></dialog>
+<div class="panel" id="mpanel"><label class="cphead">Indrema checkpoint<select id="checkpoint"></select></label><small id="cpinfo"></small><div id="cpbrief"></div><hr>
+<h3>Active LoRA</h3><input id=presetName placeholder="Combination name"><select id=combinations></select><div class="row uxrow"><button id=saveCombo>Save</button><button id=loadCombo>Load</button><button id=clearCombo>Reset</button></div><div id="mactive"></div><small class="limits">Up to two adapters in Generate · Original, or one with FaceID. Strength ranges from −1 to 1. Zero is inactive. Workers unload after each run.</small>
+<label><input type="checkbox" id="experimental"> Allow unverified combinations</label>
+<small>Session only. Static compatibility does not guarantee success. Review permissions before use. Hyper-SD15 stays disabled.</small>
+<small>Bonsai Image · Native only. Indrema preferences stay saved.</small></div><div id="mfooter"><button id="muse" class="primary">Use in Generate　→</button></div></div>
+
+<dialog id="viewer"><div class="row uxrow"><button id=vprev>Previous</button><button id=vnext>Next</button><button id=vfit>Fit</button><button id=vactual>1:1</button><button id=vfull>Fullscreen</button><button id=vcopy>Copy</button><button id=vsave>Save As</button><button id=vstar>Favorite</button><button id=vclose>Close</button></div><div id=vstage></div><div id=vmeta></div></dialog>
+<dialog id=removeDialog><p>Hide selected works from the library? Original files stay intact.</p><button id=confirmRemove>Hide selected</button><button id=cancelRemove>Cancel</button></dialog>
