@@ -1,3 +1,29 @@
+## Source code licensing
+
+Original NOVA software contributions are licensed under
+the Apache License, Version 2.0, to the extent that the
+respective copyright holders may grant those rights.
+
+- [Apache License 2.0](LICENSE)
+- [NOTICE](NOTICE)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Credits and acknowledgments](CREDITS.md)
+
+Third-party components retain their respective licenses.
+
+Model weights, external runtimes, compiled caches,
+application binaries and personal data are outside
+this source-only licensing declaration.
+
+Public source readiness remains subject to final audit.
+Combined application redistribution is not authorized
+by this declaration.
+
+The accepted V0.2 Emerald Studio technical baseline
+remains frozen. This licensing update is administrative.
+
+---
+
 # NOVA Painter Studio
 
 ## V0.2 Emerald Studio - 2026-12-22
