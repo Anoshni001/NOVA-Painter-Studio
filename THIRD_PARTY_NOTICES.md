@@ -27,6 +27,15 @@ equivalence was therefore not established.
 The original Prism license and attribution documents
 remain preserved.
 
+### AUTOMATIC1111 source in the Registry
+
+Registry source under separate license:
+crystal-garden/Registry/tensor_check.py contains code from
+AUTOMATIC1111 Stable Diffusion WebUI (GNU AGPL version 3).
+The Apache license does not relicense that portion.
+License review remains OPEN. Details:
+crystal-garden/Registry/SOURCES_AND_LICENSES.md
+
 ### Graphic asset provenance
 
 The project owner confirmed that the NOVA application

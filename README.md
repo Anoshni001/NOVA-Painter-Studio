@@ -55,7 +55,7 @@ No public distribution is authorized.
 The following records describe earlier checkpoints.
 Their pending items are not the current release status.
 
-**V0.2 · Crystal Garden · Development preview · Awaiting owner UAT**
+**V0.2 · Crystal Garden · Development preview · Historical entry: owner UAT has since passed (10/10)**
 
 [Changes](CHANGELOG.md) | [Project status](PROJECT-STATE.md) | [UAT checklist](crystal-garden/HUMAN_UAT.md) | [Resume development](RESUME.md)
 
@@ -73,7 +73,7 @@ through a unified desktop interface.
 
 The current integration lives in [crystal-garden](crystal-garden/). Start with the
 [validation notes](crystal-garden/VALIDATION.md) for scope, limitations and setup.
-The P17 tree stays available for comparison. Human acceptance is pending.
+The P17 tree stays available for comparison. Owner UAT passed on 2026-12-22.
 
 ## Project philosophy
 
@@ -134,8 +134,8 @@ Performance and compatibility may differ on other systems.
 
 Version: 0.2
 Historical baseline: P17
-Current candidate: UX-V01F
-Status: Experimental development baseline
+Current checkpoint: TC03
+Status: Technically accepted, owner UAT passed, official freeze pending
 
 This repository is not yet a self-contained portable release.
 
@@ -190,8 +190,12 @@ See CREDITS.md and THIRD_PARTY_NOTICES.md.
 
 ## Licensing status
 
-The license for original NOVA application code has not yet
-been selected.
+Original NOVA application code is licensed under Apache-2.0.
+See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Exception under review: crystal-garden/Registry/tensor_check.py contains
+code from AUTOMATIC1111 Stable Diffusion WebUI (AGPL-3.0). See
+[Registry sources](crystal-garden/Registry/SOURCES_AND_LICENSES.md).
 
 Upstream software and model terms remain separate and
 are not replaced by this project's documentation.

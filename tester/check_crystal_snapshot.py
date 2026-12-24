@@ -20,7 +20,7 @@ for name in ("Studio/src/garden.css", "Studio/src/main.rs", "Studio/Cargo.lock",
 for p in sorted(files):
     assert p.suffix.lower() in {
         "", ".md", ".txt", ".csv", ".py", ".js", ".rs", ".rc", ".res",
-        ".ico", ".html", ".css", ".toml", ".lock", ".json"
+        ".ico", ".html", ".css", ".toml", ".lock", ".json", ".cmd"
     } or p.parent == source / "Studio/notices", p
     assert not set(p.relative_to(source).parts) & {
         "Profile", "jobs", "gallery", "target", "state.json",
