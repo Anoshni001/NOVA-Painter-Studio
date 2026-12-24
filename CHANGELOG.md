@@ -1,5 +1,19 @@
 # Changelog
 
+## Hotfix HF01 - 2026-12-24
+
+Status: Pending Windows verification and owner acceptance.
+The accepted V0.2 Emerald Studio record below is unchanged.
+
+- Create missing lock files so jobs can start from a fresh clone.
+- Resolve MobileSAM and Real-ESRGAN from the configured models root.
+- Allow Launch.cmd in the static snapshot check.
+- Align README licensing and UAT status.
+- Record the AUTOMATIC1111 source of Registry/tensor_check.py.
+  Its license review remains OPEN.
+- Add tester/test_fresh_clone.py. The resize job passed on Linux with a
+  stand-in for the Windows lock module. No model inference was run.
+
 ## V0.2 Emerald Studio - 2026-12-22
 
 Current checkpoint: TC03.
