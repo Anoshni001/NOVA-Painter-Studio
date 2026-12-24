@@ -22,7 +22,17 @@ must be supplied separately.
 
 Cross-PC portability is not verified.
 Third-party redistribution rights remain OPEN.
-No public distribution is authorized.
+No distribution of the combined application, binaries, models
+or runtimes is authorized. Original NOVA source is public under
+Apache-2.0, with the exceptions listed in NOTICE.
+
+## Continue from here
+
+1. Read [current status](PROJECT-STATE.md), [setup](DEPENDENCIES.md) and the HF01 entry in [changes](CHANGELOG.md).
+2. Work on a separate branch. main and development/crystal-garden held the same source on 2026-12-24.
+3. Run `python -B tester/check_crystal_snapshot.py` and `python -B tester/test_fresh_clone.py` at the repository root.
+4. Build in crystal-garden/Studio with `cargo build --release --locked --offline`.
+5. Record test results separately. Merge, freeze and release need owner approval.
 
 ## Historical documentation
 
@@ -43,7 +53,7 @@ Keep main, personal work and the P17 baseline intact. No merge, freeze or releas
 
 P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with
 the shared viewer and Crystal Garden UI. See [scope and next steps](crystal-garden/VALIDATION.md).
-Pending owner UAT. Keep production and frozen baselines unchanged.
+Superseded: owner UAT passed 10/10 on 2026-12-22. Keep production and frozen baselines unchanged.
 
 ## Historical P17 record
 
@@ -59,14 +69,13 @@ Read these files before making changes:
 6. MODEL_MANIFEST.json
 7. THIRD_PARTY_NOTICES.md
 
-## Current baseline
+## P17 baseline
 
 NOVA Painter Studio version 0.2, checkpoint P17.
 
 The accepted P17 application is frozen locally.
 
-The next planned functional checkpoint is P18,
-Emerald Enhancement.
+P18 to P20 have since been integrated in crystal-garden.
 
 ## Existing validation
 

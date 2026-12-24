@@ -49,4 +49,4 @@ Keep production data and private paths out of issue reports.
 For each item record PASS, FAIL, BLOCKED or NOT TESTED with the build commit,
 theme, window size, display scaling, expected result and observed behavior.
 Report the smallest reproducible sequence. Redact personal images and paths.
-Owner approval is pending. A completed checklist does not publish a release.
+Owner approval was pending when this template was written. A completed checklist does not publish a release.

@@ -135,9 +135,10 @@ No model redistribution authorization is asserted.
 
 ## Original NOVA code
 
-The original application license remains undecided.
+Historical entry, superseded on 2026-12-22: Apache-2.0 now applies to
+original NOVA code. At the time of this audit it was undecided.
 
-A final review is planned before public distribution.
+A final review is planned before distributing the combined application.
 This includes the relationship between original code,
 upstream-derived code, external engines, and bundled
 components.

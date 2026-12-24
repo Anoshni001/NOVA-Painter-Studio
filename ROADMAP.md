@@ -22,7 +22,16 @@ must be supplied separately.
 
 Cross-PC portability is not verified.
 Third-party redistribution rights remain OPEN.
-No public distribution is authorized.
+No distribution of the combined application, binaries, models
+or runtimes is authorized. Original NOVA source is public under
+Apache-2.0, with the exceptions listed in NOTICE.
+
+## Next steps
+
+- Verify hotfix HF01 on Windows, then decide on merging.
+- Complete the independent NOVA visual review and the official freeze decision.
+- Resolve license and provenance reviews, including Registry/tensor_check.py.
+- Continue with the remaining P21 work below.
 
 ## Historical documentation
 
@@ -31,7 +40,8 @@ Their pending items are not the current release status.
 
 ## Next decision · UX-V01F
 
-Complete [owner review](crystal-garden/HUMAN_UAT.md), address reproducible defects,
+Owner review passed on 2026-12-22. See the
+[UAT record](crystal-garden/HUMAN_UAT.md). Address reproducible defects
 and verify favorites after relocation. Review external dependencies and licensing
 before considering a release candidate. No publication date is set.
 
@@ -77,14 +87,14 @@ or commercial obligation.
 
 ## Crystal Garden review
 
-- UX-V01A through F completed local checks. Human UAT remains open.
+- UX-V01A through F completed local checks. Owner UAT passed on 2026-12-22.
 - Review GPU responsiveness and desktop integration before promotion.
 
 ## Remaining release work
 
 ### P21 - User Guide and Portable Release
 
-- Integrated usage instructions.
+- Integrated usage instructions. Help & Guide and About are in the app.
 - Clean end-user interface.
 - Portable Windows application packaging.
 - External model configuration.

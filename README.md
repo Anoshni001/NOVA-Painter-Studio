@@ -1,30 +1,8 @@
-## Source code licensing
-
-Original NOVA software contributions are licensed under
-the Apache License, Version 2.0, to the extent that the
-respective copyright holders may grant those rights.
-
-- [Apache License 2.0](LICENSE)
-- [NOTICE](NOTICE)
-- [Third-party notices](THIRD_PARTY_NOTICES.md)
-- [Credits and acknowledgments](CREDITS.md)
-
-Third-party components retain their respective licenses.
-
-Model weights, external runtimes, compiled caches,
-application binaries and personal data are outside
-this source-only licensing declaration.
-
-Public source readiness remains subject to final audit.
-Combined application redistribution is not authorized
-by this declaration.
-
-The accepted V0.2 Emerald Studio technical baseline
-remains frozen. This licensing update is administrative.
-
----
-
 # NOVA Painter Studio
+
+A local-first image generation and editing application for Windows.
+
+[Changes](CHANGELOG.md) | [Project status](PROJECT-STATE.md) | [Owner UAT](crystal-garden/HUMAN_UAT.md) | [Resume development](RESUME.md)
 
 ## V0.2 Emerald Studio - 2026-12-22
 
@@ -48,28 +26,17 @@ must be supplied separately.
 
 Cross-PC portability is not verified.
 Third-party redistribution rights remain OPEN.
-No public distribution is authorized.
+No distribution of the combined application, binaries, models
+or runtimes is authorized. Original NOVA source is public under
+Apache-2.0, with the exceptions listed in NOTICE.
 
-## Historical documentation
-
-The following records describe earlier checkpoints.
-Their pending items are not the current release status.
-
-**V0.2 · Crystal Garden · Development preview · Historical entry: owner UAT has since passed (10/10)**
-
-[Changes](CHANGELOG.md) | [Project status](PROJECT-STATE.md) | [UAT checklist](crystal-garden/HUMAN_UAT.md) | [Resume development](RESUME.md)
-
-Use the development/crystal-garden branch for this review. The snapshot
-contains source and notices. Model weights, personal galleries and a Windows
-installer are outside this repository.
-
-A local-first image generation and editing application for Windows.
+## About
 
 NOVA Painter Studio is an independent exploratory software
 project combining existing image generation technologies
 through a unified desktop interface.
 
-## Crystal Garden development snapshot
+## Crystal Garden
 
 The current integration lives in [crystal-garden](crystal-garden/). Start with the
 [validation notes](crystal-garden/VALIDATION.md) for scope, limitations and setup.
@@ -188,20 +155,30 @@ maintainers of the technologies it integrates.
 
 See CREDITS.md and THIRD_PARTY_NOTICES.md.
 
-## Licensing status
+## Licensing
 
-Original NOVA application code is licensed under Apache-2.0.
-See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Original NOVA software contributions are licensed under
+the Apache License, Version 2.0, to the extent that the
+respective copyright holders may grant those rights.
+
+- [Apache License 2.0](LICENSE)
+- [NOTICE](NOTICE)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Credits and acknowledgments](CREDITS.md)
+
+Third-party components retain their respective licenses.
+
+Model weights, external runtimes, compiled caches,
+application binaries and personal data are outside
+this source-only licensing declaration.
+
+This source repository is public. Its final source audit is still open.
+Combined application redistribution is not authorized
+by this declaration.
 
 Exception under review: crystal-garden/Registry/tensor_check.py contains
 code from AUTOMATIC1111 Stable Diffusion WebUI (AGPL-3.0). See
 [Registry sources](crystal-garden/Registry/SOURCES_AND_LICENSES.md).
-
-Upstream software and model terms remain separate and
-are not replaced by this project's documentation.
-
-No general redistribution permission for model weights
-is implied by this repository.
 
 ## Disclaimer
 
