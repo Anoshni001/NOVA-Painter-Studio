@@ -11,7 +11,8 @@ Summary only. [PROJECT-STATE.md](PROJECT-STATE.md) holds the current status.
 Current checkpoint: TC03.
 
 Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
+Official freeze: complete, confirmed by the owner on 2026-12-24.
+Published source checkpoint: tag v0.2-emerald (d2bfada).
 
 - TC01 technical acceptance: 11/11 PASS.
 - TC02 technical acceptance: 18/18 PASS.
@@ -104,7 +105,7 @@ Performance and compatibility may differ on other systems.
 Version: 0.2
 Historical baseline: P17
 Current checkpoint: TC03
-Status: Technically accepted, owner UAT passed, official freeze pending
+Status: Technically accepted, owner UAT passed, officially frozen
 
 This repository is not yet a self-contained portable release.
 

@@ -8,6 +8,7 @@ The accepted V0.2 Emerald Studio test results below are unchanged.
 - Create missing lock files so jobs can start from a fresh clone.
 - Resolve MobileSAM and Real-ESRGAN from the configured models root.
 - Allow Launch.cmd in the static snapshot check.
+- Record the V0.2 official freeze, confirmed by the owner.
 - Resolve conflicting license, UAT, freeze, branch and roadmap statements.
 - Clarify the distribution line in the V0.2 record: source and combined
   application are separate.
@@ -23,7 +24,8 @@ The accepted V0.2 Emerald Studio test results below are unchanged.
 Current checkpoint: TC03.
 
 Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
+Official freeze was pending when this entry was written. The owner
+confirmed it as complete on 2026-12-24.
 
 - TC01 technical acceptance: 11/11 PASS.
 - TC02 technical acceptance: 18/18 PASS.

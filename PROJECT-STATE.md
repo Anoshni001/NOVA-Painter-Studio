@@ -3,15 +3,16 @@
 This file is the reference for current status. Update it first, then the
 short summary in README.md. Dated entries elsewhere are history.
 
-Hotfix HF01 (2026-12-24) is not covered by the results below. It still
-needs a Windows check. See [CHANGELOG.md](CHANGELOG.md).
+Hotfix HF01 (2026-12-24) is maintenance after the freeze. The results
+below do not cover it, and it still needs a Windows check. See [CHANGELOG.md](CHANGELOG.md).
 
 ## V0.2 Emerald Studio - 2026-12-22
 
 Current checkpoint: TC03.
 
 Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
+Official freeze: complete, confirmed by the owner on 2026-12-24.
+Published source checkpoint: tag v0.2-emerald (d2bfada).
 
 - TC01 technical acceptance: 11/11 PASS.
 - TC02 technical acceptance: 18/18 PASS.
