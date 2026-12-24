@@ -1,11 +1,31 @@
 # Changelog
 
+## Hotfix HF01 - 2026-12-24
+
+Status: Pending Windows verification and owner acceptance.
+The accepted V0.2 Emerald Studio test results below are unchanged.
+
+- Create missing lock files so jobs can start from a fresh clone.
+- Resolve MobileSAM and Real-ESRGAN from the configured models root.
+- Allow Launch.cmd in the static snapshot check.
+- Record the V0.2 official freeze, confirmed by the owner.
+- Resolve conflicting license, UAT, freeze, branch and roadmap statements.
+- Clarify the distribution line in the V0.2 record: source and combined
+  application are separate.
+- Keep current status in PROJECT-STATE.md instead of five copies.
+- Correct Help and About text. The desktop host must be rebuilt.
+- Record the AUTOMATIC1111 source of Registry/tensor_check.py.
+  Its license review remains OPEN.
+- Add tester/test_fresh_clone.py. The resize job passed on Linux with a
+  stand-in for the Windows lock module. No model inference was run.
+
 ## V0.2 Emerald Studio - 2026-12-22
 
 Current checkpoint: TC03.
 
 Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
+Official freeze was pending when this entry was written. The owner
+confirmed it as complete on 2026-12-24.
 
 - TC01 technical acceptance: 11/11 PASS.
 - TC02 technical acceptance: 18/18 PASS.
@@ -22,7 +42,9 @@ must be supplied separately.
 
 Cross-PC portability is not verified.
 Third-party redistribution rights remain OPEN.
-No public distribution is authorized.
+No distribution of the combined application, binaries, models
+or runtimes is authorized. Original NOVA source is public under
+Apache-2.0, with the exceptions listed in NOTICE.
 
 ## Historical documentation
 
@@ -38,13 +60,13 @@ Their pending items are not the current release status.
 - Added a static source check and example runtime configuration files.
 - Preserved the historical P17 source and the December 20 integration report.
 
-The offline host build passed. [Human review](crystal-garden/HUMAN_UAT.md) remains open.
+The offline host build passed. [Human review](crystal-garden/HUMAN_UAT.md) was open at this point and passed on 2026-12-22.
 
 ## V0.2 · UX-V01F development snapshot
 
 P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with
 the shared viewer and Crystal Garden UI. See [scope and next steps](crystal-garden/VALIDATION.md).
-Pending owner UAT. Keep production and frozen baselines unchanged.
+Superseded: owner UAT passed 10/10 on 2026-12-22. Keep production and frozen baselines unchanged.
 
 ## Historical P17 record
 

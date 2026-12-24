@@ -14,7 +14,8 @@
 - Require owner authorization for new development and final freeze.
 
 TC03 technical acceptance and owner UAT are complete.
-Official freeze remains a separate owner decision.
+The owner confirmed the V0.2 official freeze on 2026-12-24.
+Changes after it are maintenance and need owner authorization.
 
 ## Historical reference
 

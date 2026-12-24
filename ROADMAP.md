@@ -1,28 +1,14 @@
 # Project Roadmap
 
-## V0.2 Emerald Studio - 2026-12-22
+Current status, test results and distribution limits are kept in one place:
+[PROJECT-STATE.md](PROJECT-STATE.md).
 
-Current checkpoint: TC03.
+## Next steps
 
-Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
-
-- TC01 technical acceptance: 11/11 PASS.
-- TC02 technical acceptance: 18/18 PASS.
-- TC03 technical acceptance: 18/18 PASS.
-- Owner Human UAT: 10/10 PASS, including native Open Image Cancel.
-- Eleven application workspaces accepted.
-- Same-PC local packaging and source recovery verified.
-- Gallery, History and favorite recovery verified.
-- Independent final NOVA visual review remains outstanding.
-
-The repository is a source archive, not a standalone installer.
-External models, runtimes and verified Bonsai cache assets
-must be supplied separately.
-
-Cross-PC portability is not verified.
-Third-party redistribution rights remain OPEN.
-No public distribution is authorized.
+- Verify hotfix HF01 on Windows.
+- Complete the independent NOVA visual review.
+- Resolve license and provenance reviews, including Registry/tensor_check.py.
+- Continue with the remaining P21 work below.
 
 ## Historical documentation
 
@@ -31,7 +17,8 @@ Their pending items are not the current release status.
 
 ## Next decision · UX-V01F
 
-Complete [owner review](crystal-garden/HUMAN_UAT.md), address reproducible defects,
+Owner review passed on 2026-12-22. See the
+[UAT record](crystal-garden/HUMAN_UAT.md). Address reproducible defects
 and verify favorites after relocation. Review external dependencies and licensing
 before considering a release candidate. No publication date is set.
 
@@ -77,14 +64,14 @@ or commercial obligation.
 
 ## Crystal Garden review
 
-- UX-V01A through F completed local checks. Human UAT remains open.
+- UX-V01A through F completed local checks. Owner UAT passed on 2026-12-22.
 - Review GPU responsiveness and desktop integration before promotion.
 
 ## Remaining release work
 
 ### P21 - User Guide and Portable Release
 
-- Integrated usage instructions.
+- Integrated usage instructions. Help & Guide and About are in the app.
 - Clean end-user interface.
 - Portable Windows application packaging.
 - External model configuration.

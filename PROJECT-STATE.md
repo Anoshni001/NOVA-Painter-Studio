@@ -1,11 +1,18 @@
 # Current Project State
 
+This file is the reference for current status. Update it first, then the
+short summary in README.md. Dated entries elsewhere are history.
+
+Hotfix HF01 (2026-12-24) is maintenance after the freeze. The results
+below do not cover it, and it still needs a Windows check. See [CHANGELOG.md](CHANGELOG.md).
+
 ## V0.2 Emerald Studio - 2026-12-22
 
 Current checkpoint: TC03.
 
 Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
+Official freeze: complete, confirmed by the owner on 2026-12-24.
+Published source checkpoint: tag v0.2-emerald (d2bfada).
 
 - TC01 technical acceptance: 11/11 PASS.
 - TC02 technical acceptance: 18/18 PASS.
@@ -22,7 +29,9 @@ must be supplied separately.
 
 Cross-PC portability is not verified.
 Third-party redistribution rights remain OPEN.
-No public distribution is authorized.
+No distribution of the combined application, binaries, models
+or runtimes is authorized. Original NOVA source is public under
+Apache-2.0, with the exceptions listed in NOTICE.
 
 ## Historical documentation
 
@@ -46,7 +55,7 @@ The December 20 entry below records the repository before the source update.
 
 P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with
 the shared viewer and Crystal Garden UI. See [scope and next steps](crystal-garden/VALIDATION.md).
-Pending owner UAT. Keep production and frozen baselines unchanged.
+Superseded: owner UAT passed 10/10 on 2026-12-22. Keep production and frozen baselines unchanged.
 
 ## Historical P17 record
 
@@ -119,7 +128,7 @@ from technical acceptance.
 
 ## Integration work in progress — 2026-12-20
 
-The accepted P17 baseline remains unchanged. P18–P21 integration is an isolated local candidate, not an accepted release. This repository still contains the P17 source baseline, not the integrated candidate.
+The accepted P17 baseline remains unchanged. P18–P21 integration is an isolated local candidate, not an accepted release. On that date this repository contained only the P17 source baseline. The integrated source was added on 2026-12-22.
 
 P18, P19 and P20 integration gates passed in the local candidate. P20 included verified real LoRA activations with and without FaceID; some registry checks were simulated.
 
@@ -131,4 +140,4 @@ Recovery probes restored fixture files and Gallery previews, but favorites did n
 
 Standalone dependency closure, relocation, licensing/provenance and redistribution permissions remain open. A local candidate EXE exists; a portable RC has not been verified.
 
-Human UAT and freeze have not been performed. No production replacement or release was made. Local evidence and working drafts remain in outputs/Unified_20261220_205143; they are not included in this repository.
+As of 2026-12-20, human UAT and freeze had not been performed. Owner UAT passed on 2026-12-22. No production replacement or release was made. Local evidence and working drafts remain in outputs/Unified_20261220_205143; they are not included in this repository.

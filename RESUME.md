@@ -1,28 +1,15 @@
 # Project Resumption Guide
 
-## V0.2 Emerald Studio - 2026-12-22
+Current status, test results and distribution limits are kept in one place:
+[PROJECT-STATE.md](PROJECT-STATE.md).
 
-Current checkpoint: TC03.
+## Continue from here
 
-Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
-
-- TC01 technical acceptance: 11/11 PASS.
-- TC02 technical acceptance: 18/18 PASS.
-- TC03 technical acceptance: 18/18 PASS.
-- Owner Human UAT: 10/10 PASS, including native Open Image Cancel.
-- Eleven application workspaces accepted.
-- Same-PC local packaging and source recovery verified.
-- Gallery, History and favorite recovery verified.
-- Independent final NOVA visual review remains outstanding.
-
-The repository is a source archive, not a standalone installer.
-External models, runtimes and verified Bonsai cache assets
-must be supplied separately.
-
-Cross-PC portability is not verified.
-Third-party redistribution rights remain OPEN.
-No public distribution is authorized.
+1. Read [current status](PROJECT-STATE.md), [setup](DEPENDENCIES.md) and the HF01 entry in [changes](CHANGELOG.md).
+2. Start from main and work on a separate branch.
+3. Run `python -B tester/check_crystal_snapshot.py` and `python -B tester/test_fresh_clone.py` at the repository root.
+4. Build in crystal-garden/Studio with `cargo build --release --locked --offline`.
+5. Record test results separately. Merge, freeze and release need owner approval.
 
 ## Historical documentation
 
@@ -43,7 +30,7 @@ Keep main, personal work and the P17 baseline intact. No merge, freeze or releas
 
 P18 Enhancement, P19 Face Studio and P20 Model Studio are integrated with
 the shared viewer and Crystal Garden UI. See [scope and next steps](crystal-garden/VALIDATION.md).
-Pending owner UAT. Keep production and frozen baselines unchanged.
+Superseded: owner UAT passed 10/10 on 2026-12-22. Keep production and frozen baselines unchanged.
 
 ## Historical P17 record
 
@@ -59,14 +46,13 @@ Read these files before making changes:
 6. MODEL_MANIFEST.json
 7. THIRD_PARTY_NOTICES.md
 
-## Current baseline
+## P17 baseline
 
 NOVA Painter Studio version 0.2, checkpoint P17.
 
 The accepted P17 application is frozen locally.
 
-The next planned functional checkpoint is P18,
-Emerald Enhancement.
+P18 to P20 have since been integrated in crystal-garden.
 
 ## Existing validation
 
