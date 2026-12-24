@@ -5,7 +5,7 @@ Current status, test results and distribution limits are kept in one place:
 
 ## Next steps
 
-- Verify hotfix HF01 on Windows, then decide on merging.
+- Verify hotfix HF01 on Windows.
 - Complete the independent NOVA visual review.
 - Resolve license and provenance reviews, including Registry/tensor_check.py.
 - Continue with the remaining P21 work below.
