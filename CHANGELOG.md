@@ -11,6 +11,7 @@ The accepted V0.2 Emerald Studio test results below are unchanged.
 - Resolve conflicting license, UAT, freeze, branch and roadmap statements.
 - Clarify the distribution line in the V0.2 record: source and combined
   application are separate.
+- Keep current status in PROJECT-STATE.md instead of five copies.
 - Correct Help and About text. The desktop host must be rebuilt.
 - Record the AUTOMATIC1111 source of Registry/tensor_check.py.
   Its license review remains OPEN.

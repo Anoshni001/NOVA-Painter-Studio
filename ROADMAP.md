@@ -1,30 +1,7 @@
 # Project Roadmap
 
-## V0.2 Emerald Studio - 2026-12-22
-
-Current checkpoint: TC03.
-
-Status: Technically accepted and owner UAT passed.
-Official freeze and repository promotion remain pending.
-
-- TC01 technical acceptance: 11/11 PASS.
-- TC02 technical acceptance: 18/18 PASS.
-- TC03 technical acceptance: 18/18 PASS.
-- Owner Human UAT: 10/10 PASS, including native Open Image Cancel.
-- Eleven application workspaces accepted.
-- Same-PC local packaging and source recovery verified.
-- Gallery, History and favorite recovery verified.
-- Independent final NOVA visual review remains outstanding.
-
-The repository is a source archive, not a standalone installer.
-External models, runtimes and verified Bonsai cache assets
-must be supplied separately.
-
-Cross-PC portability is not verified.
-Third-party redistribution rights remain OPEN.
-No distribution of the combined application, binaries, models
-or runtimes is authorized. Original NOVA source is public under
-Apache-2.0, with the exceptions listed in NOTICE.
+Current status, test results and distribution limits are kept in one place:
+[PROJECT-STATE.md](PROJECT-STATE.md).
 
 ## Next steps
 

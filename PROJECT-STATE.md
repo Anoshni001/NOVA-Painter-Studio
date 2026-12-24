@@ -1,5 +1,11 @@
 # Current Project State
 
+This file is the reference for current status. Update it first, then the
+short summary in README.md. Dated entries elsewhere are history.
+
+Hotfix HF01 (2026-12-24) is not covered by the results below. It still
+needs a Windows check. See [CHANGELOG.md](CHANGELOG.md).
+
 ## V0.2 Emerald Studio - 2026-12-22
 
 Current checkpoint: TC03.

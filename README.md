@@ -6,6 +6,8 @@ A local-first image generation and editing application for Windows.
 
 ## V0.2 Emerald Studio - 2026-12-22
 
+Summary only. [PROJECT-STATE.md](PROJECT-STATE.md) holds the current status.
+
 Current checkpoint: TC03.
 
 Status: Technically accepted and owner UAT passed.
