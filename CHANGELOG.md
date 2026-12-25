@@ -1,6 +1,17 @@
 # Changelog
 
+## Restore accepted application code - 2026-12-25
+
+- Restore the application code to the accepted V0.2 build by reverting the
+  HF01 code changes. HF01 had no accepted executable.
+- A fresh clone again lacks the lock files HF01 created, and the MobileSAM
+  and Real-ESRGAN defaults point to C:\NOVA\MODELS again.
+- Keep the HF01 license notices and document corrections.
+- Remove tester/test_fresh_clone.py, which tested the reverted code.
+
 ## Hotfix HF01 - 2026-12-24
+
+Code changes reverted on 2026-12-25 (see above).
 
 Status: Pending Windows verification and owner acceptance.
 The accepted V0.2 Emerald Studio test results below are unchanged.

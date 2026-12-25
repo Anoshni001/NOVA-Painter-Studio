@@ -28,7 +28,7 @@ function helpCenter(){
  sections('Help & Guide',topics,true)
 }
 function creditsCenter(){
- sections('About',{Application:'NOVA Painter Studio 0.2 · Emerald Studio\nCrystal Garden · Local build\n\nWindows · Rust · Tao · Wry · WebView2 · Python',Contributors:'Ard · NOVA · Codex · Skydive\nTencent ARC and Xintao Wang · GFPGAN\nShangchen Zhou and contributors · CodeFormer',Dependencies:about,'Model authors':'Tencent AI Lab · IP-Adapter FaceID\nInsightFace · InSwapper and buffalo_l\nPrismML · Bonsai\nAniThing and user LoRA authors require provenance review.',Sources:about.split('\n').filter(s=>s.includes('/')).join('\n'),Licenses:'See NOTICE, Studio/notices and SOURCES_AND_LICENSES.md in Face and Registry. Code licenses and model terms are separate. No redistribution clearance.',Research:'Face models remain restricted. Research references and upstream product names do not imply endorsement.'})
+ sections('About',{Application:'NOVA Painter Studio 0.2 · Emerald Studio\nCrystal Garden · Local integration candidate\n\nWindows · Rust · Tao · Wry · WebView2 · Python',Contributors:'Ard · NOVA · Codex · Skydive\nTencent ARC and Xintao Wang · GFPGAN\nShangchen Zhou and contributors · CodeFormer',Dependencies:about,'Model authors':'Tencent AI Lab · IP-Adapter FaceID\nInsightFace · InSwapper and buffalo_l\nPrismML · Bonsai\nAniThing and user LoRA authors require provenance review.',Sources:about.split('\n').filter(s=>s.includes('/')).join('\n'),Licenses:'See notices and SOURCES_AND_LICENSES.md. Code licenses and model terms are separate. No redistribution clearance.',Research:'Face models remain restricted. Research references and upstream product names do not imply endorsement.'})
 }
 function readableHistory(){
  if(!openDesk('History'))return

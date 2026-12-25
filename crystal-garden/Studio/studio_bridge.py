@@ -25,7 +25,6 @@ PAINTER = ROOT.parent
 sys.path.insert(0,str(ROOT))
 API = ROOT / 'painter_api.py'
 from runtime_paths import IND as LAB, CPU as PY
-import runtime_locks
 
 H01 = PAINTER / 'outputs' / 'P08_Human_20261215_003911' / 'H01_Portrait.png'
 NO_WINDOW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
@@ -238,7 +237,6 @@ def main():
         print(result.stdout.strip(),flush=True)
         return
     if sys.argv[1]!='run' or len(sys.argv)!=3: raise ValueError('Invalid bridge command')
-    runtime_locks.ensure(PAINTER)
     with (PAINTER/'painter-studio-v01'/'studio.lock').open('a+b') as lock:
         if lock.tell()==0: lock.write(b'0'); lock.flush()
         lock.seek(0)

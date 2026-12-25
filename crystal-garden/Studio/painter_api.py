@@ -28,7 +28,6 @@ PAINTER = ROOT.parent
 sys.path.insert(0,str(ROOT))
 import editor_adapter as editor
 import enhancement_adapter as enhancement
-import runtime_locks
 JOB_ROOT = ROOT / "jobs"
 
 FREEZE = PAINTER / "freeze" / "P11_20261215_015536"
@@ -828,7 +827,6 @@ def main():
 
     job = validate_job(read_json(sys.argv[2]))
 
-    runtime_locks.ensure(PAINTER)
     lock_path = PAINTER / "painter-api-v01" / "painter.lock"
 
     with lock_path.open("a+b") as lock:
