@@ -5,9 +5,9 @@ Current status, test results and distribution limits are kept in one place:
 
 ## Continue from here
 
-1. Read [current status](PROJECT-STATE.md), [setup](DEPENDENCIES.md) and the HF01 entry in [changes](CHANGELOG.md).
+1. Read [current status](PROJECT-STATE.md), [setup](DEPENDENCIES.md) and the latest entry in [changes](CHANGELOG.md).
 2. Start from main and work on a separate branch.
-3. Run `python -B tester/check_crystal_snapshot.py` and `python -B tester/test_fresh_clone.py` at the repository root.
+3. Run `python -B tester/check_crystal_snapshot.py` at the repository root.
 4. Build in crystal-garden/Studio with `cargo build --release --locked --offline`.
 5. Record test results separately. Merge, freeze and release need owner approval.
 

@@ -5,12 +5,12 @@ import hashlib
 from pathlib import Path
 from PIL import Image, ImageDraw
 
-from runtime_paths import IND, MODELS as MODEL_ROOT
-MODELS = MODEL_ROOT/'SmartMask/MobileSAM'
+MODELS = Path(r'C:\NOVA\MODELS\SmartMask\MobileSAM')
 PINS = {
     'mobile_sam_image_encoder.onnx':'580F5FB648EA1062C0AABC26217AED56921985F03F0CBBD852BBA81D760CC749',
     'sam_mask_decoder_single.onnx':'93915FC7C993AB9D59AB8C9CCD3BCE37F7509C81AB4150A74ABD4D2ABBD8570D'
 }
+from runtime_paths import IND
 SCRIPT = IND/'webui/scripts/outpainting_mk_2.py'
 SCRIPT_PIN = 'BFD85341194DB35709B0D82B36857BEE8B75411CFE39F49D97AD08E6E0822AB9'
 MK2_ARGS = [None,128,8,['left','right'],1.0,0.05]

@@ -18,9 +18,7 @@ MobileSAM · github.com/ChaoningZhang/MobileSAM · ONNX by Acly
 OpenCV · opencv.org
 SQLite · Public domain · sqlite.org · Python sqlite3 / PSF · Local inference
 
-NOVA original code · Apache-2.0
-Registry LoRA check includes AUTOMATIC1111 code · AGPL-3.0 · review open
-PrismML · Bonsai Image Demo · Apache-2.0
+PrismML · Bonsai Image Demo · Apache-2.0 (unverified)
 Local 4B weights · registry records Apache-2.0; provenance and permissions unverified
 github.com/PrismML-Eng/Bonsai-Image-Demo
 Indrema · AUTOMATIC1111 · AGPL-3.0
@@ -210,7 +208,7 @@ Select restoration, swap, FaceID or Hybrid. Supply the requested portrait and ta
 
 MODEL STUDIO & ADDING MODELS
 Refresh scans configured local roots. Review availability, compatibility, provenance and license. Select an Indrema checkpoint and adapters, then Use in Generate.
-LoRA collection: the LoRA root set in Registry/REGISTRY_CONFIG.json. Add compatible files you may use, then Refresh. Static checks do not guarantee success.
+LoRA collection: C:/NOVA/MODELS/LoRA/SD15. Add compatible files you may use, then Refresh. See Registry/REGISTRY_CONFIG.json for roots. Static checks do not guarantee success.
 Indrema Original supports two active adapters, FaceID one. Strength is -1 to 1; zero is inactive. LoRA requires 512 x 512 and 24 steps. Unverified combinations are session-only; Hyper-SD15 is disabled.
 
 PERFORMANCE & TROUBLESHOOTING

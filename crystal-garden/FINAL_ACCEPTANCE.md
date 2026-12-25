@@ -26,9 +26,9 @@ Accepted executable SHA-256:
 
 3796e8e951af74bb25ad38d97152dbcecf2a8bf34edf0187c4307918d3cd8da1
 
-Source for this executable: tag v0.2-emerald (d2bfada), not current main.
-Hotfix HF01 later changed the embedded Help and About text and several
-Python adapters, and it has no accepted executable yet.
+Source for this executable: tag v0.2-emerald (d2bfada). Hotfix HF01 code
+changes were reverted on 2026-12-25, so the application code matches the
+accepted build again. Documents and license notices are newer than the tag.
 
 A read-only check on the owner's PC on 2026-12-25 matched this hash and
 found the pre-HF01 text in the executable. The tag was not rebuilt to

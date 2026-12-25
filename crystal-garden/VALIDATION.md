@@ -56,8 +56,8 @@ Build the host from Studio as described in the root README. Review the Windows
 paths in Studio/runtime_paths.py, Face/baseline.py and the adapters. Copy
 Face/LOCAL_PATHS.example.json to Face/LOCAL_PATHS.json and
 Registry/REGISTRY_CONFIG.example.json to Registry/REGISTRY_CONFIG.json.
-Replace all example paths with existing authorized installations. Studio model
-folders follow the models root. Preserved Face worker defaults still assume the original NOVA directory convention. Review the
+Replace all example paths with existing authorized installations. The MobileSAM
+and Real-ESRGAN adapters default to C:\NOVA\MODELS. Preserved Face worker defaults still assume the original NOVA directory convention. Review the
 [face runtime inventory](Face/RUNTIME_MANIFEST.json) and root DEPENDENCIES.md.
 Keep the pinned worker bytes intact. Place the built host beside studio_bridge.py
 in a disposable copy with its sibling directories intact. Keep generated data

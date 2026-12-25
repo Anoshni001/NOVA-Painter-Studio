@@ -3,8 +3,8 @@
 This file is the reference for current status. Update it first, then the
 short summary in README.md. Dated entries elsewhere are history.
 
-Hotfix HF01 (2026-12-24) is maintenance after the freeze. The results
-below do not cover it, and it still needs a Windows check. See [CHANGELOG.md](CHANGELOG.md).
+Hotfix HF01 (2026-12-24) code changes were reverted on 2026-12-25 so the
+application code matches the accepted build. See [CHANGELOG.md](CHANGELOG.md).
 
 ## V0.2 Emerald Studio - 2026-12-22
 

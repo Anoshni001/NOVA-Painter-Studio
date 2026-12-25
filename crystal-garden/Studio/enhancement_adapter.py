@@ -30,15 +30,7 @@ def digest(path):
         return hashlib.file_digest(f, "sha256").hexdigest().upper()
 
 def model_dir():
-    override = os.environ.get("NOVA_UPSCALE_MODELS")
-    if override:
-        return Path(override)
-    # The GPU worker runs this file directly in isolated mode.
-    here = str(Path(__file__).resolve().parent)
-    if here not in sys.path:
-        sys.path.insert(0, here)
-    from runtime_paths import MODELS
-    return MODELS/"Upscale/Real-ESRGAN"
+    return Path(os.environ.get("NOVA_UPSCALE_MODELS", r"C:\NOVA\MODELS\Upscale\Real-ESRGAN"))
 
 def gpu_python():
     override = os.environ.get("NOVA_UPSCALE_PYTHON")
