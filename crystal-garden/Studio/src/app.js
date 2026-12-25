@@ -18,6 +18,7 @@ MobileSAM · github.com/ChaoningZhang/MobileSAM · ONNX by Acly
 OpenCV · opencv.org
 SQLite · Public domain · sqlite.org · Python sqlite3 / PSF · Local inference
 
+Registry LoRA check includes AUTOMATIC1111 code · AGPL-3.0 · review open
 PrismML · Bonsai Image Demo · Apache-2.0 (unverified)
 Local 4B weights · registry records Apache-2.0; provenance and permissions unverified
 github.com/PrismML-Eng/Bonsai-Image-Demo
