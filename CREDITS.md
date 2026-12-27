@@ -136,10 +136,11 @@ Contributors graph rather than displaying NOVA as a separate account.
 Claude's commits use an identity linked to the GitHub account
 @claude, which is why Claude appears separately in the graph.
 
-Where supported and configured, subsequent ChatGPT-assisted
-changes may include a GitHub co-author trailer to test whether
-GitHub recognizes a separate integration identity. This does not
-rewrite or alter the historical P17 commit attribution.
+Subsequent ChatGPT-assisted changes can use OpenAI's GitHub
+connector co-author identity, which GitHub recognizes under the
+Codex bot account. This records the ChatGPT/GitHub connector
+collaboration without rewriting or altering the historical P17
+commit attribution.
 
 This is an explanation of the repository's existing commit metadata,
 not a claim that NOVA has a separate personal GitHub account. The
