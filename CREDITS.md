@@ -110,17 +110,35 @@ with WanGP and existing local AI environments.
 These acknowledgments do not imply that every experimental
 project is a direct runtime dependency.
 
-## NOVA project
+## Project direction and AI-assisted collaboration
 
-Project direction, requirements, integration decisions,
-experimentation, and acceptance: Ard / NOVA.
+Project direction, requirements, design decisions,
+integration priorities, experimentation, and acceptance:
+Ard / NOVA.
 
 AI-assisted development and technical collaboration:
-ChatGPT (OpenAI), Claude (Anthropic), and Codex (OpenAI).
 
-These tools assisted the project workflow; this acknowledgment
-does not imply that they are human authors, legal rights holders,
-or GitHub commit contributors.
+- NOVA (ChatGPT, OpenAI): contributed to the project from the
+  initial P17 development baseline, including planning, technical
+  design, implementation collaboration, documentation, and review.
+- Claude (Anthropic): contributed implementation and repository
+  commits, including the later P22 Final work.
+- Codex (OpenAI): contributed implementation, code changes,
+  and technical verification during subsequent development.
+
+### GitHub contribution attribution note
+
+The initial P17 commit records the author as "Ard / NOVA",
+using the email associated with the Anoshni001 GitHub account.
+GitHub therefore associates those commits with Anoshni001 in its
+Contributors graph rather than displaying NOVA as a separate account.
+
+Claude's commits use an identity linked to the GitHub account
+@claude, which is why Claude appears separately in the graph.
+
+This is an explanation of the repository's existing commit metadata,
+not a claim that NOVA has a separate GitHub account. The historical
+commit record is preserved as-is.
 
 No upstream endorsement or affiliation is implied.
 
