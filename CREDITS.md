@@ -112,12 +112,18 @@ project is a direct runtime dependency.
 
 ## NOVA project
 
-Project development, experimentation, integration,
-and testing: Ard / NOVA.
+Project direction, requirements, integration decisions,
+experimentation, and acceptance: Ard / NOVA.
 
-Development assistance: ChatGPT and Codex.
+AI-assisted development and technical collaboration:
+ChatGPT (OpenAI), Claude (Anthropic), and Codex (OpenAI).
+
+These tools assisted the project workflow; this acknowledgment
+does not imply that they are human authors, legal rights holders,
+or GitHub commit contributors.
 
 No upstream endorsement or affiliation is implied.
+
 ## Crystal Garden additions
 
 Integration by Ard, NOVA, Codex and Skydive. Crystal landscape vectors and
